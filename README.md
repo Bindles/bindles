@@ -25,13 +25,13 @@ AI-assisted contributions; PR bodies disclose the assistance.
 | --- | --- | --- | --- | --- | --- |
 | [381](https://github.com/rust-cli/anstyle/pull/381) | `rust-cli/anstyle` | Remove unnecessary `unsafe` from OSC dispatch (`#300`) | cleanup | 22 `anstyle-parse` tests | open, no check-runs |
 | [358](https://github.com/dtolnay/semver/pull/358) | `dtolnay/semver` | Implement `PartialEq`/`Eq` for `Error` (`#326`) | API | 20 + 4 tests, targeted error test | open, CI running |
-| [880](https://github.com/tokio-rs/bytes/pull/880) | `tokio-rs/bytes` | Optional `StableDeref`/`CloneStableDeref` for `Bytes` (`#874`) | API/feature | 125 tests; no_std check | open, no check-runs |
+| [880](https://github.com/tokio-rs/bytes/pull/880) | `tokio-rs/bytes` | Optional `StableDeref`/`CloneStableDeref` for `Bytes` (`#874`) | API/feature | 124 tests (incl. clone address); no_std check | open, no check-runs |
 | [777](https://github.com/rust-lang/hashbrown/pull/777) | `rust-lang/hashbrown` | Document the duplicate-hash panic (`#775`) | docs | `cargo check` | open, CI running |
 | [1271](https://github.com/toml-rs/toml/pull/1271) | `toml-rs/toml` | Document repeated key-prefix formatting loss (`#1214`) | docs | `cargo check -p toml_edit` | open, no check-runs |
-| [457](https://github.com/indexmap-rs/indexmap/pull/457) | `indexmap-rs/indexmap` | Add insertion-order README example (`#326`) | docs | `cargo check` | open, no check-runs |
+| [457](https://github.com/indexmap-rs/indexmap/pull/457) | `indexmap-rs/indexmap` | Add insertion-order README example (`#326`) | docs | example compiled against local crate | open, no check-runs |
 | [72](https://github.com/withoutboats/heck/pull/72) | `withoutboats/heck` | Document number handling in word boundaries (`#58`) | docs | 19 doc tests | open, no check-runs |
 | [73](https://github.com/withoutboats/heck/pull/73) | `withoutboats/heck` | Add `ToSpaceCase`/`AsSpaceCase` (`#69`) | API | 127 tests, 18 doc tests | open, no check-runs |
-| [3139](https://github.com/serde-rs/serde/pull/3139) | `serde-rs/serde` | Cap quoted strings in `Unexpected::Str` errors (`#3125`) | bug fix | 66 `test_de_error` tests | open, CI running |
+| [3139](https://github.com/serde-rs/serde/pull/3139) | `serde-rs/serde` | Cap quoted strings in `Unexpected::Str` errors (`#3125`) | bug fix | 67 `test_de_error` tests; multibyte boundary | open, CI running |
 | [1248](https://github.com/pest-parser/pest/pull/1248) | `pest-parser/pest` | Document `PUSH_LITERAL` in `pest_derive` (`#1242`) | docs | `cargo doc -p pest -p pest_derive` | open, no check-runs |
 
 Outcome: 18 open, one merged, one closed. No maintainer reviews have been posted on the open PRs
