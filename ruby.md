@@ -21,7 +21,8 @@ Five upstream Ruby pull requests, one for each issue. Every commit is authored a
   body close, and a page with no body tag. The repository tests were added, but the full Jekyll test
   bundle was not installed locally.
 - Meilisearch: both specs stub the HTTP calls. No Meilisearch server was available locally. The
-  render-template payload follows the documented object schema.
+  render-template payload follows the documented object schema, and its sample uses the
+  documentation key `post_render_template_1`.
 - Redis: a focused local check confirmed the unsubscribe no-op and that block-less subscribe still
   raises. The existing pub/sub tests were updated, but the full suite needs a Redis server, which is
   not available locally.
