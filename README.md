@@ -1,7 +1,8 @@
-# Rust contributions — December 2026
+# Upstream contributions — December 2026
 
-Twenty-three upstream pull requests (sixteen open, one merged, six closed) plus one scoped major
-contribution. Every commit is authored as `bindles <bindles@users.noreply.github.com>`. Batch 2's
+The Rust batch contains twenty-three upstream pull requests (sixteen open, one merged, six closed)
+plus one scoped major contribution. The five Ruby pull requests are recorded in
+[ruby.md](ruby.md). Every commit is authored as `bindles <bindles@users.noreply.github.com>`. Batch 2's
 open PRs are in repositories that permit AI-assisted contributions; two early batch-2 PRs were
 closed by a maintainer as AI-policy violations and are listed below. Batch 1's walkdir PR predates
 that policy check and is in a repository whose maintainer disallows autonomous agents; it remains
