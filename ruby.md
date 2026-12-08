@@ -18,7 +18,7 @@ issue. Every commit is authored as `bindles <bindles@users.noreply.github.com>`.
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
 | [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths | standalone path-builder, multi-file read, and packager update/remove checks; syntax | open, 45 checks passing |
-| [565](https://github.com/rails/sprockets-rails/pull/565) | [#519](https://github.com/rails/sprockets-rails/issues/519) | `rails/sprockets-rails` | Warn when no asset resolver is configured | new warning test passed on Ruby 3.2; syntax | open, 9 baseline failures |
+| [565](https://github.com/rails/sprockets-rails/pull/565) | [#519](https://github.com/rails/sprockets-rails/issues/519) | `rails/sprockets-rails` | Warn when no asset resolver is configured | warning test; base control run; CI dependency and isolation fixes | open, 12 checks passing |
 | [627](https://github.com/rails/jbuilder/pull/627) | [#428](https://github.com/rails/jbuilder/issues/428) | `rails/jbuilder` | Document callable `key_format!` examples | standalone example produced `{"userId":1,"id":2}` | open, 25 checks passing |
 
 ## Notes on checks
@@ -37,8 +37,9 @@ issue. Every commit is authored as `bindles <bindles@users.noreply.github.com>`.
 - Importmap: standalone checks cover the default-first path helper, reading two files, and updating
   or removing a pin in the file that defines it. The command tests boot a dummy Rails app and need
   the full test bundle; Nokogiri cannot build locally, so CI ran them. All 45 checks pass.
-- Sprockets: the new warning test passed on Ruby 3.2. Nine jobs fail in existing quiet-assets and
-  dependency setup tests, not in the new assertion.
+- Sprockets: a no-change control PR showed 8 of the 9 failing jobs also fail on `master`.
+  The PR pins JSON below 3 for Sprockets 3, loads `logger` before ActiveSupport, fixes the
+  `BroadcastLogger` test, and isolates the shared railtie test cache. All 12 checks pass.
 - Jbuilder: the README example was run directly and produces unchanged `id` plus camelized
   `userId`.
 
