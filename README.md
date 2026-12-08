@@ -1,8 +1,8 @@
 # Upstream contributions — December 2026
 
 The Rust batch contains twenty-three upstream pull requests (sixteen open, one merged, six closed)
-plus one scoped major contribution. The five Ruby pull requests are recorded in
-[ruby.md](ruby.md). Every commit is authored as `bindles <bindles@users.noreply.github.com>`. Batch 2's
+plus one scoped major contribution. The five Ruby pull requests and three Rails-ecosystem pull
+requests are recorded in [ruby.md](ruby.md). Every commit is authored as `bindles <bindles@users.noreply.github.com>`. Batch 2's
 open PRs are in repositories that permit AI-assisted contributions; two early batch-2 PRs were
 closed by a maintainer as AI-policy violations and are listed below. Batch 1's walkdir PR predates
 that policy check and is in a repository whose maintainer disallows autonomous agents; it remains
@@ -66,9 +66,10 @@ check-runs. The two policy closures were not reopened.
 - The executable coverage in the open batch is concentrated in semver's error equality and heck's
   space-case API; the remaining open PRs are documentation changes requested by their issues.
 
-## Ruby batch
+## Ruby and Rails batch
 
-Five Ruby upstream pull requests from December 2026 are recorded in [ruby.md](ruby.md).
+Five Ruby upstream pull requests and three Rails-ecosystem pull requests from December 2026 are
+recorded in [ruby.md](ruby.md).
 
 ## Major contribution
 

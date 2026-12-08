@@ -1,9 +1,9 @@
-# Ruby contributions — December 2026
+# Ruby and Rails contributions — December 2026
 
-Five upstream Ruby pull requests, one for each issue. Every commit is authored as
-`bindles <bindles@users.noreply.github.com>`.
+Five upstream Ruby pull requests and three upstream Rails-ecosystem pull requests, one for each
+issue. Every commit is authored as `bindles <bindles@users.noreply.github.com>`.
 
-## Batch
+## Ruby batch
 
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,14 @@ Five upstream Ruby pull requests, one for each issue. Every commit is authored a
 | [725](https://github.com/meilisearch/meilisearch-ruby/pull/725) | [#703](https://github.com/meilisearch/meilisearch-ruby/issues/703) | `meilisearch/meilisearch-ruby` | Add `render_template` client method | 2 specs, HTTP stubs | open |
 | [726](https://github.com/meilisearch/meilisearch-ruby/pull/726) | [#707](https://github.com/meilisearch/meilisearch-ruby/issues/707) | `meilisearch/meilisearch-ruby` | Add foreign keys settings methods | 4 specs, HTTP stubs | open |
 | [1420](https://github.com/redis/redis-rb/pull/1420) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Make unsubscribe commands no-ops when not subscribed | focused split check; pub/sub tests updated | open |
+
+## Rails batch
+
+| PR | Issue | Repository | Change | Local checks | GitHub status |
+| --- | --- | --- | --- | --- | --- |
+| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths | standalone path-builder, multi-file read, and packager update/remove checks; syntax | open, 45 checks passing |
+| [565](https://github.com/rails/sprockets-rails/pull/565) | [#519](https://github.com/rails/sprockets-rails/issues/519) | `rails/sprockets-rails` | Warn when no asset resolver is configured | new warning test passed on Ruby 3.2; syntax | open, 9 baseline failures |
+| [627](https://github.com/rails/jbuilder/pull/627) | [#428](https://github.com/rails/jbuilder/issues/428) | `rails/jbuilder` | Document callable `key_format!` examples | standalone example produced `{"userId":1,"id":2}` | open, 25 checks passing |
 
 ## Notes on checks
 
@@ -26,6 +34,13 @@ Five upstream Ruby pull requests, one for each issue. Every commit is authored a
 - Redis: a focused local check confirmed the unsubscribe no-op and that block-less subscribe still
   raises. The existing pub/sub tests were updated, but the full suite needs a Redis server, which is
   not available locally.
+- Importmap: standalone checks cover the default-first path helper, reading two files, and updating
+  or removing a pin in the file that defines it. The command tests boot a dummy Rails app and need
+  the full test bundle; Nokogiri cannot build locally, so CI ran them. All 45 checks pass.
+- Sprockets: the new warning test passed on Ruby 3.2. Nine jobs fail in existing quiet-assets and
+  dependency setup tests, not in the new assertion.
+- Jbuilder: the README example was run directly and produces unchanged `id` plus camelized
+  `userId`.
 
 ## AI disclosure
 
