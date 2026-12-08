@@ -65,6 +65,10 @@ check-runs. The two policy closures were not reopened.
 - The executable coverage in the open batch is concentrated in semver's error equality and heck's
   space-case API; the remaining open PRs are documentation changes requested by their issues.
 
+## Ruby batch
+
+Five Ruby upstream pull requests from December 2026 are recorded in [ruby.md](ruby.md).
+
 ## Major contribution
 
 [Typed context iteration for `anyhow`](docs/major-contribution.md) is a design and roadmap for
