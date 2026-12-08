@@ -51,7 +51,8 @@ check-runs.
 - `hashbrown`, `toml`, and `indexmap` are documentation-only; each affected crate checks cleanly.
 - `heck` has two separate PRs: number-boundary docs and the space-case API.
 - `pest` copies the `PUSH_LITERAL` documentation into the derive crate and fixes the `it's` typo in
-  the `pest` copy.
+  the `pest` copy. The issue author has a branch for the same change and was credited in the PR;
+  this PR may be closed in their favor.
 
 ## Major contribution
 
