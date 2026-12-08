@@ -17,7 +17,7 @@ issue. Every commit is authored as `bindles <bindles@users.noreply.github.com>`.
 
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
-| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths | standalone path-builder, multi-file read, and packager update/remove checks; syntax | open, 45 checks passing |
+| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths | standalone path-builder, missing-path, duplicate-pin, and packager update/remove checks; syntax | open, 45 checks passing |
 | [565](https://github.com/rails/sprockets-rails/pull/565) | [#519](https://github.com/rails/sprockets-rails/issues/519) | `rails/sprockets-rails` | Warn when no asset resolver is configured | warning test; base control run; CI dependency and isolation fixes | open, 12 checks passing |
 | [627](https://github.com/rails/jbuilder/pull/627) | [#428](https://github.com/rails/jbuilder/issues/428) | `rails/jbuilder` | Document callable `key_format!` examples | standalone example produced `{"userId":1,"id":2}` | open, 25 checks passing |
 
