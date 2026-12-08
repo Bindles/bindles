@@ -39,7 +39,8 @@ issue. Every commit is authored as `bindles <bindles@users.noreply.github.com>`.
   the full test bundle; Nokogiri cannot build locally, so CI ran them. All 45 checks pass.
 - Sprockets: a no-change control PR showed 8 of the 9 failing jobs also fail on `master`.
   The PR pins JSON below 3 for Sprockets 3, loads `logger` before ActiveSupport, fixes the
-  `BroadcastLogger` test, and isolates the shared railtie test cache. All 12 checks pass.
+  `BroadcastLogger` test, and uses a per-test memory cache with separate asset prefixes. All 12
+  checks pass.
 - Jbuilder: the README example was run directly and produces unchanged `id` plus camelized
   `userId`.
 
