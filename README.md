@@ -13,7 +13,7 @@ game tools, and I contribute fixes to open-source libraries I use.
 [Contribution record](#contribution-record) ·
 [Apps and tools](#apps-and-tools-bindlez-account) ·
 [Games](#games-and-game-tools) · [Learning](#learning-and-practice) ·
-[Earlier work](#earlier-work-2023-to-2025)
+[Quality](#quality) · [Earlier work](#earlier-work-2023-to-2025)
 
 ## Start here
 
@@ -40,6 +40,8 @@ model providers), **rapidhub** (a Fortnite UEFN island in Verse) and **coderX**
 | [Zeta blog post](https://github.com/Bindles/zeta/blob/main/docs/BLOG.md) | Why I built it, how the prompt stays fast, and what is still missing |
 | [bindlez.github.io](https://bindlez.github.io/) | The projects site for my `bindlez` account |
 | [Codefield preview](https://bindlez.github.io/codefield-learning/) | A learning workspace you can open in the browser |
+| [FairyCodex](https://bindlez.github.io/fairycodex/) | The fairy reroll planner, running as a single page |
+| [BDO Vision demos](https://bindlez.github.io/bdo-vision/) | A gallery of the BDO Vision tools, with sample data |
 
 ## Contribution record
 
@@ -88,6 +90,14 @@ The three I would show first:
 | [coding-problems-proj-euler-leetcode](https://github.com/Bindles/coding-problems-proj-euler-leetcode) | LeetCode and Project Euler solutions in several languages, plus notes |
 | [leetcode-auto](https://github.com/Bindles/leetcode-auto) | Commits each solved LeetCode problem as I solve it |
 | [leetcode-elixir](https://github.com/Bindles/leetcode-elixir) | The same practice in Elixir |
+
+## Quality
+
+Every public project is scored out of 100 on nine checks: README, run steps,
+demo link, live site, description, topics, license, tests and CI. The scorecard
+lists the result for each project and the exact fix for each gap.
+
+[Read the scorecard](QUALITY.md) · [Run the check](tools/score.sh)
 
 ## Earlier work, 2023 to 2025
 
