@@ -55,9 +55,10 @@ The three I would show first:
 | [knuth-eye](https://github.com/bindlez/knuth-eye) | Finds the critical 3% of slow code in a flamegraph | JavaScript |
 | [codefield-learning](https://github.com/bindlez/codefield-learning) | The Codefield learning workspace: editor, exercises, Ruby in WebAssembly, notes | JavaScript |
 | [coderX](https://github.com/Bindles/coderX) | The Codefield coding workspace and the mobile-first voice coding roadmap | Docs, archives |
-| [fairycodex](https://github.com/bindlez/fairycodex) | A Codex-themed reference site | HTML |
-| [keyless](https://github.com/bindlez/keyless) | Experiments in running without a key | Rust |
-| [bdo-vision](https://github.com/bindlez/bdo-vision) | Screen reading for Black Desert Online: what the game shows, in a form a tool can use | HTML, C# |
+| [fairycodex](https://github.com/bindlez/fairycodex) | A Black Desert Online fairy planner: skill wishlist, exact roll probabilities and a record of each reroll (version 36.1) | HTML |
+| [keyless](https://github.com/bindlez/keyless) | One keyboard and mouse across two Windows PCs: discovery, per-user installers and a portable setup folder | Rust |
+| [bdo-vision](https://github.com/bindlez/bdo-vision) | A Black Desert Online companion: craft planner, recipe search, inventory reading and timers | HTML |
+| [bdo-companion](https://github.com/bindlez/bdo-companion) | A local C# bridge that serves the BDO Vision planner on `127.0.0.1` | C# |
 | [bridgebooking](https://github.com/bindlez/bridgebooking) | A booking app built with Ruby on Rails | Ruby |
 | [zeta-1.0.0](https://github.com/bindlez/zeta-1.0.0) | The first public copy of Zeta. The active repository is [Bindles/zeta](https://github.com/Bindles/zeta). | PowerShell |
 
@@ -67,8 +68,7 @@ The three I would show first:
 |---|---|
 | [rapidhub](https://github.com/Bindles/rapidhub) | A Fortnite UEFN island: 20 players duel across 10 Zero Build courts while 12 fight in warmup. Written in Verse. |
 | [doubloon](https://github.com/bindlez/doubloon) | A Fortnite screen companion, in Rust |
-| [bdo-vision](https://github.com/bindlez/bdo-vision) | Screen reading for Black Desert Online |
-| [aos-build-lab](https://github.com/bindlez/aos-build-lab) | Arena of Solare build lab: crystals, add-ons and a matchup test |
+| [aos-build-lab](https://github.com/bindlez/aos-build-lab) | Arena of Solare build lab: two specs, four loadouts, crystals, add-ons and a head-to-head test |
 
 ## Learning and practice
 
