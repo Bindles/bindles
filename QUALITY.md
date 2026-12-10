@@ -1,11 +1,18 @@
 # Quality scorecard
 
-Every public project, scored the same way. The score is out of 100 and it is
-measured by a script, not by opinion: [`tools/score.sh`](tools/score.sh).
+Every public project with code, scored the same way. The score is out of 100
+and a script measures it: [`tools/score.sh`](tools/score.sh).
 
 ```sh
-bash tools/score.sh
+bash tools/score.sh <owner>/<repo> ...
 ```
+
+The script reads the GitHub API. It checks that a test folder or a test file
+exists in the file tree; it does not take the README's word for it.
+
+Scope: the 16 public repositories with code that I keep current. The 40+
+repositories from 2023 and 2024 are not scored. They are learning work and old
+layouts; they stay public as history, not as a portfolio.
 
 ## The nine checks
 
@@ -18,64 +25,69 @@ bash tools/score.sh
 | Description | 10 | The repository has a one-line description |
 | Topics | 10 | Three or more topics |
 | License | 10 | A recognized license file |
-| Tests | 15 | A `test`/`tests`/`spec` folder, or the README names the test command |
+| Tests | 15 | A `tests`, `test` or `spec` folder, or a test file, in the repository |
 | CI | 10 | At least one GitHub Actions workflow |
 
-A project under 70 has a gap a visitor will notice. A project under 50 is not
-ready to show.
+Under 70: a visitor will notice the gap. Under 50: not ready to show.
 
 ## Score on 10 December 2026
 
-| Project | Score | What is missing |
-|---|---|---|
-| `bindlez/bdo-vision` | **100** | — |
-| `bindles/zeta` | **90** | CI for the PowerShell tests |
-| `bindlez/codefield-learning` | **90** | CI |
-| `bindlez/fairycodex` | **90** | CI for `smoke_test.py` |
-| `bindlez/bindlez.github.io` | **80** | Run steps |
-| `bindles/iron` | **75** | Live demo of the blog app |
-| `bindles/ironauth` | **75** | GitHub Pages for its docs |
-| `bindlez/fuel` | **75** | GitHub Pages (it is an installable web app) |
-| `bindlez/doubloon` | **75** | Live demo (needs Windows and a screen) |
-| `bindlez/bridgebooking` | **70** | Live demo (needs a database) |
-| `bindlez/knuth-eye` | **65** | CI |
-| `bindlez/zeta-1.0.0` | **65** | Nothing to add: it is an archive |
-| `bindles/codefield` | **60** | Demo link, CI |
-| `bindlez/keyless` | **60** | Demo, CI |
-| `bindlez/aos-build-lab` | **60** | Demo, CI |
-| `bindles/contributions` | **55** | Demo, CI (it is a record, not an app) |
-| `bindlez/bdo-companion` | **45** | License (blocked by branch protection), tests, demo |
+| Project | README 10 | Run 5 | Demo link 5 | Live site 25 | Description 10 | Topics 10 | License 10 | Tests 15 | CI 10 | Score |
+|---|---|---|---|---|---|---|---|---|---|---|
+| bindles/iron | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
+| bindles/ironauth | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
+| bindles/zeta | yes | yes | yes | yes | yes | yes | yes | yes | no | **90** |
+| bindles/contributions | yes | no | no | no | yes | yes | yes | no | no | **40** |
+| bindlez/fuel | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
+| bindlez/codefield-learning | yes | yes | yes | yes | yes | yes | yes | yes | no | **90** |
+| bindlez/doubloon | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
+| bindlez/knuth-eye | yes | yes | yes | no | yes | yes | yes | yes | no | **65** |
+| bindlez/bdo-vision | yes | yes | yes | yes | yes | yes | yes | yes | yes | **100** |
+| bindlez/keyless | yes | yes | no | no | yes | yes | yes | no | no | **45** |
+| bindlez/fairycodex | yes | yes | yes | yes | yes | yes | yes | no | no | **75** |
+| bindlez/bridgebooking | yes | yes | no | no | yes | yes | yes | yes | yes | **70** |
+| bindlez/aos-build-lab | yes | yes | no | no | yes | yes | yes | no | no | **45** |
+| bindlez/bdo-companion | yes | yes | no | no | yes | yes | no | no | yes | **45** |
+| bindlez/zeta-1.0.0 | yes | yes | yes | no | yes | yes | yes | yes | no | **65** |
+| bindlez/bindlez.github.io | yes | no | yes | yes | yes | yes | yes | no | yes | **80** |
 
-## What changed in this pass
+Average: 69. Best: `bdo-vision`, 100. Weakest: `contributions`, 40 — it is a
+record, not an app, so it cannot earn the demo and test points.
 
-- **`fairycodex`**: a README (what it does, the eight tabs, how to open it, the
-  data rules, the limits), a license, a description, six topics and a live site
-  at <https://bindlez.github.io/fairycodex/>.
+## What this pass added
+
+- **`fairycodex`**: a README, a license, a description, six topics and a live
+  site at <https://bindlez.github.io/fairycodex/>.
 - **`bdo-vision`**: a demo gallery at <https://bindlez.github.io/bdo-vision/>,
-  a root page, a demo link and a run block in the README, a license, a
-  description and six topics.
+  a run block and a demo link at the top of the README, a license, six topics.
 - **`bridgebooking`**: the Rails placeholder README replaced with the routes,
   the models, the run steps, the test commands and the deploy note.
 - **`bindlez.github.io`**: a README that lists every demo on the site.
 - **`zeta-1.0.0`**: marked as an archive that points at the active project.
 - **Licenses** added to `fuel`, `codefield-learning`, `aos-build-lab`,
-  `codefield`, `keyless`, `contributions` and `bindlez.github.io`.
-- **Descriptions and topics** added to `iron`, `ironauth`, `codefield`, `fuel`,
+  `keyless`, `contributions` and `bindlez.github.io`.
+- **Descriptions and topics** added to `iron`, `ironauth`, `fuel`,
   `codefield-learning`, `aos-build-lab`, `bdo-companion`, `zeta-1.0.0` and
   `bindlez.github.io`.
 
-## What is left, and why
+## The five biggest gaps, in order
 
-| Gap | Why it is not done | The fix |
-|---|---|---|
-| No live demo for `iron` | The demo is a Rust server with a database. It needs a host that runs a long-lived process. | Deploy `examples/blog` to a small VPS, Fly.io or Railway, then set the repository homepage. |
-| No live demo for `bridgebooking` | Same reason: a Rails app with SQLite. | Deploy with the Kamal setup in the repository. |
-| No live demo for `fuel`, `doubloon`, `keyless`, `bdo-vision` app | They are desktop programs. A browser page cannot run them. | Ship a signed build, or record a 30-second clip and link it. |
-| `bdo-companion` has no license | `main` is protected: the push needs a pull request and the "Native Windows build" check. | Open a pull request that adds `LICENSE`, let the check pass, then merge. |
-| Some projects have no CI | The workflow has to be written and watched once. | Start with `zeta` (`tests/Verify.ps1`), `knuth-eye` (`npm test`) and `fairycodex` (`smoke_test.py`). |
-| `CONTRIBUTIONS.md` says 37 open | The file is a snapshot. GitHub now reports 29 open and 51 closed. | Regenerate the table from `gh pr list` before the next application. |
+1. **`iron` and `ironauth` have no live site.** Both are servers, so GitHub
+   Pages cannot run them. A small VPS or Fly.io machine would fix it and add 25
+   points to each.
+2. **Four projects have no CI.** `zeta` (`tests/Verify.ps1`), `knuth-eye`
+   (`npm test`), `fairycodex` (no test suite yet) and `codefield-learning`.
+   `zeta` is the one to fix first: it has 51 checks and no badge.
+3. **`bdo-companion` has no license.** `main` is protected: the change needs a
+   pull request and the "Native Windows build" check. Open the pull request, let
+   the check pass, merge.
+4. **`keyless` has no tests and no CI.** The code is Rust; `cargo test` plus a
+   Windows workflow is a day's work.
+5. **`CONTRIBUTIONS.md` says 37 open.** The live count is 29 open and 51 closed.
+   Regenerate the table from `gh pr list` before the next application.
 
 ## The rule from now on
 
-A project is publishable when it scores 70 or more. A project is worth pinning
-when it scores 90 or more. No new repository goes public under 70.
+- A project is publishable at 70 or more.
+- A project is worth pinning at 90 or more.
+- No new public repository starts under 70.
