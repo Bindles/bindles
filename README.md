@@ -7,6 +7,14 @@ game tools, and I contribute fixes to open-source libraries I use.
 **Portfolio** [bindles.github.io](https://bindles.github.io/) ·
 **Projects site** [bindlez.github.io](https://bindlez.github.io/)
 
+## Map
+
+[Start here](#start-here) · [Websites and writing](#websites-and-writing) ·
+[Contribution record](#contribution-record) ·
+[Apps and tools](#apps-and-tools-bindlez-account) ·
+[Games](#games-and-game-tools) · [Learning](#learning-and-practice) ·
+[Earlier work](#earlier-work-2023-to-2025)
+
 ## Start here
 
 Five projects that show what I do. Each one has a README you can read in a
