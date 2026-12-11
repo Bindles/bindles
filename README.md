@@ -39,6 +39,8 @@ model providers), **rapidhub** (a Fortnite UEFN island in Verse) and **coderX**
 | [bindles.github.io/zeta](https://bindles.github.io/zeta/) | The Zeta project page: what it does, the numbers, how to install it |
 | [Zeta blog post](https://github.com/Bindles/zeta/blob/main/docs/BLOG.md) | Why I built it, how the prompt stays fast, and what is still missing |
 | [bindlez.github.io](https://bindlez.github.io/) | The projects site for my `bindlez` account |
+| [knuth-eye live atlas](https://knuth-eye-x8hmgc.freebuff.site/demo/) | The interactive CPU profile demo: critical set, coverage, timeline, hot lines and quality |
+| [knuth-eye launch note](https://knuth-eye-x8hmgc.freebuff.site/blog/) | Why a flamegraph needs a second act, and how the profile atlas works |
 | [Codefield preview](https://bindlez.github.io/codefield-learning/) | A learning workspace you can open in the browser |
 | [FairyCodex](https://bindlez.github.io/fairycodex/) | The fairy reroll planner, running as a single page |
 | [BDO Vision demos](https://bindlez.github.io/bdo-vision/) | A gallery of the BDO Vision tools, with sample data |
@@ -66,7 +68,7 @@ The three I would show first:
 |---|---|---|
 | [fuel](https://github.com/bindlez/fuel) | A local-first calorie and training tracker that opens instantly and works offline | TypeScript |
 | [doubloon](https://github.com/bindlez/doubloon) | A Fortnite companion that reads your screen: chests, passes and the honest odds. No injection, no game memory touched. | Rust, Win32 |
-| [knuth-eye](https://github.com/bindlez/knuth-eye) | Finds the critical 3% of slow code in a flamegraph | JavaScript |
+| [knuth-eye](https://github.com/bindlez/knuth-eye) | Finds the critical 3% of slow code, with an interactive profile atlas, quality notes and a reproducible bundle ([live demo](https://knuth-eye-x8hmgc.freebuff.site/demo/)) | JavaScript |
 | [fairycodex](https://github.com/bindlez/fairycodex) | A Black Desert Online fairy planner: skill wishlist, exact roll probabilities and a record of each reroll (version 36.1) | HTML |
 | [keyless](https://github.com/bindlez/keyless) | One keyboard and mouse across two Windows PCs: discovery, per-user installers and a portable setup folder | Rust |
 | [bdo-vision](https://github.com/bindlez/bdo-vision) | A Black Desert Online companion: craft planner, recipe search, inventory reading and timers | HTML |
