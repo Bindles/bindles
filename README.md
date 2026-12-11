@@ -17,7 +17,7 @@ game tools, and I contribute fixes to open-source libraries I use.
 
 ## Start here
 
-Three public projects that show what I do. Each one has a README you can read
+Four public projects that show what I do. Each one has a README you can read
 in a minute, a way to run it, and tests.
 
 | Project | What it is | Stack |
@@ -25,6 +25,7 @@ in a minute, a way to run it, and tests.
 | **[iron](https://github.com/Bindles/iron)** | A web framework that takes Rails' conventions to Rust: `resources` routing, controllers with filters, an ActiveRecord-shaped ORM, migrations, ERB views, sessions and CSRF. A demo blog app runs with `cargo run -p blog`. 2,088 tests and doc examples pass on CI. | Rust, tokio, axum |
 | **[ironauth](https://github.com/Bindles/ironauth)** | Devise-shaped authentication for Go's `net/http`: Argon2id passwords, sessions, CSRF, password recovery, lockout, remember-me, magic links and two-factor. | Go |
 | **[zeta](https://github.com/Bindles/zeta)** | The oh-my-zsh of PowerShell: 6 themes, 10 plugins, 20 prompt segments, a frecency `z` jump, a Git Bash handoff and a Windows Terminal profile. A prompt takes 2.05 ms on PowerShell 7. | PowerShell, Rust |
+| **[knuth-eye](https://github.com/Bindles/knuth-eye)** | A CPU profile atlas: find the critical 3% of slow code, see the 97% coverage set, inspect hot lines and save a reproducible report bundle. [Live demo](https://knuth-eye-x8hmgc.freebuff.site/demo/). | JavaScript |
 
 Not public yet, in progress: **lyra-voice** (a voice SDK: push-to-talk, wake word,
 command routing, dictation), **brain** (one local gateway in front of several
@@ -68,7 +69,6 @@ The three I would show first:
 |---|---|---|
 | [fuel](https://github.com/bindlez/fuel) | A local-first calorie and training tracker that opens instantly and works offline | TypeScript |
 | [doubloon](https://github.com/bindlez/doubloon) | A Fortnite companion that reads your screen: chests, passes and the honest odds. No injection, no game memory touched. | Rust, Win32 |
-| [knuth-eye](https://github.com/bindlez/knuth-eye) | Finds the critical 3% of slow code, with an interactive profile atlas, quality notes and a reproducible bundle ([live demo](https://knuth-eye-x8hmgc.freebuff.site/demo/)) | JavaScript |
 | [fairycodex](https://github.com/bindlez/fairycodex) | A Black Desert Online fairy planner: skill wishlist, exact roll probabilities and a record of each reroll (version 36.1) | HTML |
 | [keyless](https://github.com/bindlez/keyless) | One keyboard and mouse across two Windows PCs: discovery, per-user installers and a portable setup folder | Rust |
 | [bdo-vision](https://github.com/bindlez/bdo-vision) | A Black Desert Online companion: craft planner, recipe search, inventory reading and timers | HTML |
