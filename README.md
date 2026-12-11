@@ -10,6 +10,7 @@ game tools, and I contribute fixes to open-source libraries I use.
 ## Map
 
 [Start here](#start-here) · [Websites and writing](#websites-and-writing) ·
+[Skills](#skills) ·
 [Contribution record](#contribution-record) ·
 [Apps and tools](#apps-and-tools-bindlez-account) ·
 [Games](#games-and-game-tools) · [Learning](#learning-and-practice) ·
@@ -45,6 +46,14 @@ model providers), **rapidhub** (a Fortnite UEFN island in Verse) and **coderX**
 | [Codefield preview](https://bindlez.github.io/codefield-learning/) | A learning workspace you can open in the browser |
 | [FairyCodex](https://bindlez.github.io/fairycodex/) | The fairy reroll planner, running as a single page |
 | [BDO Vision demos](https://bindlez.github.io/bdo-vision/) | A gallery of the BDO Vision tools, with sample data |
+
+## Skills
+
+| Skill | What it does | Open |
+|---|---|---|
+| [parallel-delivery](https://github.com/Bindles/skills) | Turns independent work into file-disjoint cards, runs flat waves, integrates between waves, and verifies agent claims. | [SKILL.md](https://github.com/Bindles/skills/blob/main/parallel-delivery/SKILL.md) · [web copy](https://bindles.github.io/skills/) |
+
+It is a plain repository file. Freebuff does not auto-load it.
 
 ## Contribution record
 
