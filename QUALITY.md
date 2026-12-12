@@ -66,8 +66,9 @@ design. The table follows the output of `tools/score.sh` on 12 December 2026.
 
 - **The Rust ports**: mapped as `#rustports` in the README, with a row for
   `active-job`, `toggles`, `inbound-email` and the `rust-ports` site. All four
-  carry the `rustports` topic. The site got page tests and CI in this pass, so
-  it scores 75.
+  carry the `rustports` topic. The site got page tests and CI, so it scores 75.
+- **The Rust ports docs**: every crate and adapter has a detailed README, the
+  site has three guides and five posts, and each README links back to the map.
 - **`fairycodex`**: a README, a license, a description, six topics and a live
   site at <https://bindlez.github.io/fairycodex/>.
 - **`bdo-vision`**: a demo gallery at <https://bindlez.github.io/bdo-vision/>,

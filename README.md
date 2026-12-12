@@ -45,12 +45,13 @@ inbound mail path. Every repository has a README, a license, tests and CI.
 
 | Project | Version | What it is | Links |
 |---|---|---|---|
-| [active-job](https://github.com/Bindles/active-job) | 0.1.0 | ActiveJob-shaped jobs on Sidekiq's Redis wire format: retries, a dead set and a dashboard. | [README](https://github.com/Bindles/active-job#readme) · [overview](https://bindles-rust-ports-qr8ppo.freebuff.site/active-job) |
+| [active-job](https://github.com/Bindles/active-job) | 0.1.0 | ActiveJob-shaped jobs on Sidekiq's Redis wire format: retries, a dead set and a dashboard. | [README](https://github.com/Bindles/active-job#readme) · [guide](https://bindles-rust-ports-qr8ppo.freebuff.site/docs/active-job) · [overview](https://bindles-rust-ports-qr8ppo.freebuff.site/active-job) |
 | [toggles](https://github.com/Bindles/toggles) | 0.2.0 | Flipper-shaped flags: boolean, actor and percentage gates; memory, file, SQLite and Postgres. | [README](https://github.com/Bindles/toggles#readme) · [docs](https://bindles-rust-ports-qr8ppo.freebuff.site/docs/toggles) · [how and why](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/flags-without-a-service) |
 | [inbound-email](https://github.com/Bindles/inbound-email) | 0.1.0 | Action Mailbox-shaped inbound mail: Postmark and Mailgun webhooks, MIME parsing, address routes and storage. | [README](https://github.com/Bindles/inbound-email#readme) · [docs](https://bindles-rust-ports-qr8ppo.freebuff.site/docs/inbound-email) · [how and why](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/webhook-to-inbox) |
-| [rust-ports](https://github.com/Bindles/rust-ports) | — | The site: landing page, two docs guides and four posts. Page tests and CI. | [live site](https://bindles-rust-ports-qr8ppo.freebuff.site) · [docs](https://bindles-rust-ports-qr8ppo.freebuff.site/docs/) |
+| [rust-ports](https://github.com/Bindles/rust-ports) | — | The site: landing page, three docs guides and five posts. Page tests and CI. | [live site](https://bindles-rust-ports-qr8ppo.freebuff.site) · [docs](https://bindles-rust-ports-qr8ppo.freebuff.site/docs/) |
 
-The site is the front door. Blog posts: [why port Rails gems](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/why-rust-ports),
+The site is the front door. Blog posts: [the first finished set](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/rust-ports-launch),
+[why port Rails gems](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/why-rust-ports),
 [Sidekiq's wire format](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/sidekiq-wire-format),
 [toggles](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/flags-without-a-service) and
 [inbound-email](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/webhook-to-inbox).
