@@ -55,8 +55,12 @@ Under 70: a visitor will notice the gap. Under 50: not ready to show.
 | bindles/inbound-email | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
 | bindles/rust-ports | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
 
-Average: 70. Best: `bdo-vision`, 100. Weakest: `contributions`, 40 — it is a
+Average: 70.5. Best: `bdo-vision`, 100. Weakest: `contributions`, 40 — it is a
 record, not an app, so it cannot earn the demo and test points.
+
+"Live site" means GitHub Pages, because the script checks the Pages API.
+`rust-ports` is live on `freebuff.site`; the row does not get the 25 points, by
+design. The table follows the output of `tools/score.sh` on 12 December 2026.
 
 ## What this pass added
 

@@ -54,8 +54,9 @@ The site is the front door. Blog posts: [why port Rails gems](https://bindles-ru
 [Sidekiq's wire format](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/sidekiq-wire-format),
 [toggles](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/flags-without-a-service) and
 [inbound-email](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/webhook-to-inbox).
-All four repositories carry the `rustports` topic. Tests: 52 in active-job, 47
-in toggles, 54 in inbound-email (with provider features on).
+All four repositories carry the `rustports` topic: active-job, toggles,
+inbound-email and rust-ports. Each one has tests and CI in its own repository,
+and each README links back to this section.
 
 ## Websites and writing
 
