@@ -3,13 +3,17 @@
 Backend and developer tools, mostly Ruby/Rails and Rust. I also build games and
 game tools, and I contribute fixes to open-source libraries I use.
 
+The **#rustports** set turns Rails gems into small Rust crates. It is mapped
+below and tagged on GitHub.
+
 **Email** bindlez@gmail.com · **LinkedIn** [in/bindles](https://linkedin.com/in/bindles/) ·
 **Portfolio** [bindles.github.io](https://bindles.github.io/) ·
 **Projects site** [bindlez.github.io](https://bindlez.github.io/)
 
 ## Map
 
-[Start here](#start-here) · [Websites and writing](#websites-and-writing) ·
+[Start here](#start-here) · [Rust ports](#rust-ports-rustports) ·
+[Websites and writing](#websites-and-writing) ·
 [Skills](#skills) ·
 [Contribution record](#contribution-record) ·
 [Apps and tools](#apps-and-tools-bindlez-account) ·
@@ -32,6 +36,26 @@ Not public yet, in progress: **lyra-voice** (a voice SDK: push-to-talk, wake wor
 command routing, dictation), **brain** (one local gateway in front of several
 model providers), **rapidhub** (a Fortnite UEFN island in Verse) and **coderX**
 (the Codefield coding workspace and the voice coding roadmap).
+
+## Rust ports (#rustports)
+
+Tag: `#rustports`. This section belongs to the map (`bindles#map`). Rails
+shapes, rebuilt as small Rust crates: one job queue, one flag store, one
+inbound mail path. Every repository has a README, a license, tests and CI.
+
+| Project | Version | What it is | Links |
+|---|---|---|---|
+| [active-job](https://github.com/Bindles/active-job) | 0.1.0 | ActiveJob-shaped jobs on Sidekiq's Redis wire format: retries, a dead set and a dashboard. | [README](https://github.com/Bindles/active-job#readme) · [overview](https://bindles-rust-ports-qr8ppo.freebuff.site/active-job) |
+| [toggles](https://github.com/Bindles/toggles) | 0.2.0 | Flipper-shaped flags: boolean, actor and percentage gates; memory, file, SQLite and Postgres. | [README](https://github.com/Bindles/toggles#readme) · [docs](https://bindles-rust-ports-qr8ppo.freebuff.site/docs/toggles) · [how and why](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/flags-without-a-service) |
+| [inbound-email](https://github.com/Bindles/inbound-email) | 0.1.0 | Action Mailbox-shaped inbound mail: Postmark and Mailgun webhooks, MIME parsing, address routes and storage. | [README](https://github.com/Bindles/inbound-email#readme) · [docs](https://bindles-rust-ports-qr8ppo.freebuff.site/docs/inbound-email) · [how and why](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/webhook-to-inbox) |
+| [rust-ports](https://github.com/Bindles/rust-ports) | — | The site: landing page, two docs guides and four posts. Page tests and CI. | [live site](https://bindles-rust-ports-qr8ppo.freebuff.site) · [docs](https://bindles-rust-ports-qr8ppo.freebuff.site/docs/) |
+
+The site is the front door. Blog posts: [why port Rails gems](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/why-rust-ports),
+[Sidekiq's wire format](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/sidekiq-wire-format),
+[toggles](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/flags-without-a-service) and
+[inbound-email](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/webhook-to-inbox).
+All four repositories carry the `rustports` topic. Tests: 52 in active-job, 47
+in toggles, 54 in inbound-email (with provider features on).
 
 ## Websites and writing
 

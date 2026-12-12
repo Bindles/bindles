@@ -10,7 +10,7 @@ bash tools/score.sh <owner>/<repo> ...
 The script reads the GitHub API. It checks that a test folder or a test file
 exists in the file tree; it does not take the README's word for it.
 
-Scope: the 16 public repositories with code that I keep current. The 40+
+Scope: the 20 public repositories with code that I keep current. The 40+
 repositories from 2023 and 2024 are not scored. They are learning work and old
 layouts; they stay public as history, not as a portfolio.
 
@@ -30,7 +30,7 @@ layouts; they stay public as history, not as a portfolio.
 
 Under 70: a visitor will notice the gap. Under 50: not ready to show.
 
-## Score on 10 December 2026
+## Score on 12 December 2026
 
 | Project | README 10 | Run 5 | Demo link 5 | Live site 25 | Description 10 | Topics 10 | License 10 | Tests 15 | CI 10 | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -50,12 +50,20 @@ Under 70: a visitor will notice the gap. Under 50: not ready to show.
 | bindlez/bdo-companion | yes | yes | no | no | yes | yes | no | no | yes | **45** |
 | bindlez/zeta-1.0.0 | yes | yes | yes | no | yes | yes | yes | yes | no | **65** |
 | bindlez/bindlez.github.io | yes | no | yes | yes | yes | yes | yes | no | yes | **80** |
+| bindles/active-job | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
+| bindles/toggles | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
+| bindles/inbound-email | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
+| bindles/rust-ports | yes | yes | yes | no | yes | yes | yes | yes | yes | **75** |
 
-Average: 69. Best: `bdo-vision`, 100. Weakest: `contributions`, 40 — it is a
+Average: 70. Best: `bdo-vision`, 100. Weakest: `contributions`, 40 — it is a
 record, not an app, so it cannot earn the demo and test points.
 
 ## What this pass added
 
+- **The Rust ports**: mapped as `#rustports` in the README, with a row for
+  `active-job`, `toggles`, `inbound-email` and the `rust-ports` site. All four
+  carry the `rustports` topic. The site got page tests and CI in this pass, so
+  it scores 75.
 - **`fairycodex`**: a README, a license, a description, six topics and a live
   site at <https://bindlez.github.io/fairycodex/>.
 - **`bdo-vision`**: a demo gallery at <https://bindlez.github.io/bdo-vision/>,
