@@ -94,8 +94,10 @@ Redis tests skip when no server is running. Start one to include them:
 
 ```sh
 docker run --rm -p 6379:6379 redis:7
-REDIS_URL=redis://127.0.0.1/ cargo test --workspace
+ACTIVE_JOB_TEST_REDIS=redis://127.0.0.1/ cargo test --workspace
 ```
+
+CI runs a Redis 7 service, so a skip fails the active-job job.
 
 Then look inside the package, so no file is missing:
 
