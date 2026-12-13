@@ -97,7 +97,7 @@ It is a plain repository file. Freebuff does not auto-load it.
 
 [**contributions**](https://github.com/Bindles/contributions) lists every pull
 request I have open, with the branch, the diff size, the checks I ran and the
-result. **8 merged.** The open ones are in
+result. **32 merged.** The open ones are in
 [CONTRIBUTIONS.md](https://github.com/Bindles/contributions/blob/main/CONTRIBUTIONS.md#open-pull-requests).
 
 The three I would show first:
