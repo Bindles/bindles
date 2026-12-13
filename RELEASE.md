@@ -1,6 +1,6 @@
 # Release checklist for #rustports
 
-The three Rust ports are ready to publish. Nothing is on crates.io yet, so the
+The four Rust ports are ready to publish. Nothing is on crates.io yet, so the
 READMEs and the site install from git. This page is the one place to look when
 you publish. Follow it top to bottom; each step is one command or one edit.
 
@@ -20,6 +20,11 @@ Part of the [map](README.md#rust-ports-rustports).
 | — | `toggles-iron` | Bindles/toggles | 0.2.0 | **Never published.** `publish = false`; it takes `iron` from git. |
 | 1 | `inbound-email` | [Bindles/inbound-email](https://github.com/Bindles/inbound-email) | 0.1.0 | Base crate. |
 | 2 | `inbound-email-axum` | Bindles/inbound-email | 0.1.0 | Needs `inbound-email` first. |
+| 1 | `fictory-derive` | [Bindles/fictory](https://github.com/Bindles/fictory) | 0.1.0 | Proc macro. No deps on the other crates. |
+| 2 | `fictory` | Bindles/fictory | 0.1.0 | Its default `derive` feature needs `fictory-derive` on the index. |
+| 3 | `fictory-fake` | Bindles/fictory | 0.1.0 | Needs `fictory` first. |
+| 3 | `fictory-fixtures` | Bindles/fictory | 0.1.0 | Needs `fictory` first. |
+| — | `fictory-iron`, `fictory-sqlx`, `fictory-diesel` | Bindles/fictory | 0.1.0 | **Never published.** `publish = false`. |
 
 "First" means a crate that no other crate in its repository depends on. Publish
 each first crate before its adapters, and wait about a minute for the index to
@@ -101,6 +106,18 @@ cargo package -p <crate> --no-verify --allow-dirty --list
 The listing must contain `README.md`, `LICENSE`, `src/` and `tests/`.
 `LICENSE` comes from the repository root through `license-file`.
 
+A full `cargo package` or `cargo publish --dry-run` on an adapter fails while
+its base crate is not on the index:
+
+```text
+no matching package named `fictory` found
+location searched: crates.io index
+```
+
+That is expected, not a defect. Cargo drops the `path` and looks on crates.io.
+Use `cargo package --list` to check the adapter's files before the first
+publish, then run the dry run again after the base crate lands.
+
 ## Cargo metadata: already done
 
 These are set, so publishing does not need a metadata pass:
@@ -108,15 +125,19 @@ These are set, so publishing does not need a metadata pass:
 - `[workspace.package]` holds one version, edition 2021, `rust-version = "1.89"`,
   `license = "MIT"`, authors, repository and homepage.
 - Every crate sets `description`, `keywords` (5 or fewer) and `categories`.
-- Every crate sets `license-file = "../../LICENSE"`. The packed file is named
-  `LICENSE`, and the `license = "MIT"` field stays for the SPDX filter.
+- Every crate in active-job, toggles and inbound-email sets
+  `license-file = "../../LICENSE"`, so the packed file is named `LICENSE`. The
+  `license = "MIT"` field stays for the SPDX filter. The fictory crates carry
+  their own `LICENSE` file, so they need no `license-file`.
+- fictory sets `repository` and `homepage` in `[workspace.package]`, and every
+  crate inherits them.
 - Cross-crate deps carry both `path` and `version`. Cargo drops the `path` on
   publish and keeps the version, so the published crate resolves from the
   index.
 - `inbound-email` and `toggles-sqlx` set
   `[package.metadata.docs.rs] all-features = true`, so docs.rs builds the
   provider and store features.
-- `toggles-iron` sets `publish = false`.
+- `toggles-iron` and the three `fictory` adapters set `publish = false`.
 - The README is found by name. There is no `readme` key, and none is needed.
 
 ## Switch to version deps
@@ -143,6 +164,7 @@ Files to edit:
 | active-job | `README.md`, `crates/active-job/README.md`, `crates/active-job-redis/README.md`, `crates/active-job-axum/README.md` |
 | toggles | `README.md`, `crates/toggles/README.md`, `crates/toggles-axum/README.md`, `crates/toggles-sqlx/README.md`, `crates/toggles-admin/README.md` |
 | inbound-email | `README.md`, `crates/inbound-email/README.md`, `crates/inbound-email-axum/README.md` |
+| fictory | `README.md`, `crates/fictory-fixtures/README.md` (add the note to any other crate README that gains an install block) |
 
 Leave `crates/toggles-iron/README.md` on git. Leave the demo and example
 READMEs alone if they build from the workspace path.
