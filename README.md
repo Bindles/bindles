@@ -14,7 +14,7 @@ below and tagged on GitHub.
 
 **[Iron × Codefield](https://bindles.github.io/iron-core/)** · [Try a Ruby edit](https://bindles.github.io/iron-core/#demo) · [Specification](https://bindles.github.io/iron-core/#spec) · [Build journal](https://bindles.github.io/iron-core/#journal) · [Source and local tests](https://github.com/Bindles/iron/tree/codex/iron-core/tools/iron-core)
 
-My current experiment connects a visual programming workspace to Iron. A small Ruby method can drive a scene, become editable pseudocode and compile into a reloadable Rust handler. The public board separates verified slices from open research.
+My current experiment connects a visual programming workspace to Iron. A small Ruby method can drive a [scene](https://bindles.github.io/iron-core/#demo-7), become editable [UP Lang](https://github.com/Bindles/iron/blob/codex/iron-core/tools/iron-core/UP.md) and compile into a reloadable Rust handler. The public board separates verified experiments from open research.
 
 [Start here](#start-here) · [Rust ports](#rust-ports-rustports) ·
 [Websites and writing](#websites-and-writing) ·
