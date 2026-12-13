@@ -66,6 +66,11 @@ All five repositories carry the `rustports` topic: active-job, toggles,
 inbound-email, fictory and rust-ports. Each one has tests and CI in its own
 repository, and each README links back to this section.
 
+**Not on crates.io yet.** The install docs use git dependencies. The metadata
+is ready, and the publish steps are in the [release checklist](RELEASE.md):
+name checks, one dry run per crate, publish order, the version-dependency
+switch and the map and site updates.
+
 ## Websites and writing
 
 | Site | What is on it |
@@ -141,7 +146,8 @@ Every public project is scored out of 100 on nine checks: README, run steps,
 demo link, live site, description, topics, license, tests and CI. The scorecard
 lists the result for each project and the exact fix for each gap.
 
-[Read the scorecard](QUALITY.md) · [Run the check](tools/score.sh)
+[Read the scorecard](QUALITY.md) · [Run the check](tools/score.sh) ·
+[Release checklist for the Rust ports](RELEASE.md)
 
 ## Earlier work, 2023 to 2025
 
