@@ -97,14 +97,19 @@ It is a plain repository file. Freebuff does not auto-load it.
 
 [**contributions**](https://github.com/Bindles/contributions) lists every pull
 request I have open, with the branch, the diff size, the checks I ran and the
-result. **32 merged.** The open ones are in
+result. **38 merged.** The open ones are in
 [CONTRIBUTIONS.md](https://github.com/Bindles/contributions/blob/main/CONTRIBUTIONS.md#open-pull-requests).
 
-The three I would show first:
+A few I would show first:
 
+- [BaaRai/ARTEX #1493](https://github.com/BaaRai/ARTEX/pull/1493) and
+  [#1496](https://github.com/BaaRai/ARTEX/pull/1496) — a sandbox call that ends
+  on its own context no longer pauses the task as a runner outage, and a legacy
+  single-host scope row is promoted on approval. Both merged. #1497
+  (seed-budget floor) is open with all checks passing.
 - [rails/importmap-rails #339](https://github.com/rails/importmap-rails/pull/339) —
   the CLI read one importmap file and ignored the rest. I also diagnosed a test
-  engine that loaded its routes twice and failed 34 CI jobs. All 30 checks pass.
+  engine that loaded its routes twice and failed 34 CI jobs. All 45 checks pass.
 - [tokio-rs/bytes #881](https://github.com/tokio-rs/bytes/pull/881) — added
   `Bytes::try_slice`, which returns `None` where `slice` panics. 1,330 tests pass.
 - [erkamyaman/rust-anything #1541](https://github.com/erkamyaman/rust-anything/pull/1541), [#1784](https://github.com/erkamyaman/rust-anything/pull/1784) —
