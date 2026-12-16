@@ -83,12 +83,17 @@ design. The table follows the output of `tools/score.sh` on 12 December 2026.
   `codefield-learning`, `aos-build-lab`, `bdo-companion`, `zeta-1.0.0` and
   `bindlez.github.io`.
 
-- **Publication pass (16 December 2026)**: 72 new single-crate repositories
-  (37 Rails gems, 35 Python packages) published with README, LICENSE,
-  description, topics, CI, guide, how-and-why post and source archive. The
-  `rust-ports` site now has 162 pages including `/map`, and the README map has
-  a row for every crate plus the site. Name overlaps with unrelated newer repos
-  use `wisper-rs`, `interactor-rs` and `dotenv-rs`.
+- **Publication pass (16 December 2026)**: 98 Rust ports
+  (63 Rails gems, 35 Python packages) documented on the
+  shared site and map with README, LICENSE, guide, how-and-why post and source
+  archive. All 63 Rails ports are live in GitHub source repositories
+  (standalone, or in `rails-ports` for the newest batch); 11 of
+  35 Python ports are live as standalone repositories, and the other
+  24 await GitHub's limit of 10 new repositories per UTC hour (see
+  `docs/PUBLICATION.md` in the `rails-ports` workspace). The `rust-ports` site
+  has 214 pages including `/map`, and the README map has a row for
+  every crate plus the site. Name overlaps with unrelated newer repos use
+  `wisper-rs`, `interactor-rs` and `dotenv-rs`.
 
 ## The five biggest gaps, in order
 
