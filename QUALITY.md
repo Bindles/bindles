@@ -86,13 +86,11 @@ design. The table follows the output of `tools/score.sh` on 12 December 2026.
 - **Publication pass (16 December 2026)**: 106 newly documented Rust
   ports (67 Rails gems including 6 extra Rails ports, and 39
   Python packages), plus the four earlier guides, with README, guide, how-and-why
-  post, source archive and map entry. 60 Rails ports and
-  39 Python ports have live standalone repositories; the other
-  7 standalone repositories await
-  GitHub's repository creation limit and link their workspace source. Live
+  post, source archive and map entry. All 67 Rails ports and 39 Python ports
+  have live standalone repositories. Live
   standalone repositories carry MIT licenses and CI/sync workflows (see
   `docs/PUBLICATION.md` in the `rails-ports` workspace). All 111 ports,
-  including every pending straggler, are on the unified catalog
+  are on the unified catalog
   (`docs/PORT_CATALOG.md` and https://bindles-rust-ports-7k5h3q.freebuff.site/catalog). The `rust-ports` site has
   231 pages including `/map` and `/catalog`, and the README map has a row
   for every crate plus the site. Name overlaps with unrelated newer repos use

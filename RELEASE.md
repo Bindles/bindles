@@ -33,9 +33,7 @@ catch up between rounds.
 ## Publication crate repositories (100)
 
 The 61 Rails gems and 39 Python packages in the publication catalog
-are each a single-crate repository once created. 93 standalone
-repositories are live and 7 are pending GitHub's repository
-creation limit; pending entries link their workspace source below. All are
+are each a single-crate repository. All 100 standalone repositories are live. All are
 0.1.0, none has `publish = false`, and each README and guide installs from git
 until a crates.io release. Publish `inflector` before `friendly-id`, and
 `markupsafe` before `markdown`; replace the git dependency with a version
@@ -67,7 +65,7 @@ dependency at that point. The source archives on
 | 1 | `impressionist` | [https://github.com/Bindles/impressionist](https://github.com/Bindles/impressionist) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `inflector` | [https://github.com/Bindles/inflector](https://github.com/Bindles/inflector) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `interactor` | [https://github.com/Bindles/interactor-rs](https://github.com/Bindles/interactor-rs) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `jbuilder` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/crates/jbuilder) (pending; target `https://github.com/Bindles/jbuilder-rs`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `jbuilder` | [https://github.com/Bindles/jbuilder-rs](https://github.com/Bindles/jbuilder-rs) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `jwt-auth` | [https://github.com/Bindles/jwt-auth](https://github.com/Bindles/jwt-auth) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `lockbox` | [https://github.com/Bindles/lockbox](https://github.com/Bindles/lockbox) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `lograge` | [https://github.com/Bindles/lograge](https://github.com/Bindles/lograge) | 0.1.0 | Independent. No path dependencies. |
@@ -76,14 +74,14 @@ dependency at that point. The source archives on
 | 1 | `meta-tags` | [https://github.com/Bindles/meta-tags](https://github.com/Bindles/meta-tags) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `mobility` | [https://github.com/Bindles/mobility](https://github.com/Bindles/mobility) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `money` | [https://github.com/Bindles/money](https://github.com/Bindles/money) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `noticed` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/crates/noticed) (pending; target `https://github.com/Bindles/noticed`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `noticed` | [https://github.com/Bindles/noticed](https://github.com/Bindles/noticed) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `omniauth` | [https://github.com/Bindles/omniauth](https://github.com/Bindles/omniauth) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `pagy` | [https://github.com/Bindles/pagy](https://github.com/Bindles/pagy) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `paper-trail` | [https://github.com/Bindles/paper-trail](https://github.com/Bindles/paper-trail) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `public-activity` | [https://github.com/Bindles/public-activity](https://github.com/Bindles/public-activity) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `public-suffix` | [https://github.com/Bindles/public-suffix](https://github.com/Bindles/public-suffix) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `pundit` | [https://github.com/Bindles/pundit](https://github.com/Bindles/pundit) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `rack-cors` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/crates/rack-cors) (pending; target `https://github.com/Bindles/rack-cors`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `rack-cors` | [https://github.com/Bindles/rack-cors](https://github.com/Bindles/rack-cors) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `ransack` | [https://github.com/Bindles/ransack](https://github.com/Bindles/ransack) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `request-store` | [https://github.com/Bindles/request-store](https://github.com/Bindles/request-store) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `rolify` | [https://github.com/Bindles/rolify](https://github.com/Bindles/rolify) | 0.1.0 | Independent. No path dependencies. |
@@ -92,16 +90,16 @@ dependency at that point. The source archives on
 | 1 | `secure-headers` | [https://github.com/Bindles/secure-headers](https://github.com/Bindles/secure-headers) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `settings` | [https://github.com/Bindles/settings](https://github.com/Bindles/settings) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `state-machine` | [https://github.com/Bindles/state-machine](https://github.com/Bindles/state-machine) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `strong-migrations` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/crates/strong-migrations) (pending; target `https://github.com/Bindles/strong-migrations`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `strong-migrations` | [https://github.com/Bindles/strong-migrations](https://github.com/Bindles/strong-migrations) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `strong-password` | [https://github.com/Bindles/strong-password](https://github.com/Bindles/strong-password) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `timecop` | [https://github.com/Bindles/timecop](https://github.com/Bindles/timecop) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `truncate-html` | [https://github.com/Bindles/truncate-html](https://github.com/Bindles/truncate-html) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `turbo-rails` | [https://github.com/Bindles/turbo-rails](https://github.com/Bindles/turbo-rails) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `useragent` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/crates/useragent) (pending; target `https://github.com/Bindles/useragent`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `useragent` | [https://github.com/Bindles/useragent](https://github.com/Bindles/useragent) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `validation` | [https://github.com/Bindles/validation](https://github.com/Bindles/validation) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `vcard` | [https://github.com/Bindles/vcard](https://github.com/Bindles/vcard) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `vcr` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/crates/vcr) (pending; target `https://github.com/Bindles/vcr`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
-| 1 | `view-component` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/crates/view-component) (pending; target `https://github.com/Bindles/view-component`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `vcr` | [https://github.com/Bindles/vcr](https://github.com/Bindles/vcr) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `view-component` | [https://github.com/Bindles/view-component](https://github.com/Bindles/view-component) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `wisper` | [https://github.com/Bindles/wisper-rs](https://github.com/Bindles/wisper-rs) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `wizard` | [https://github.com/Bindles/wizard](https://github.com/Bindles/wizard) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `working-hours` | [https://github.com/Bindles/working-hours](https://github.com/Bindles/working-hours) | 0.1.0 | Independent. No path dependencies. |
@@ -162,8 +160,7 @@ stay at 0.1.0 and install from git until a later crates.io release.
 | `wisper (listeners)` | [https://github.com/Bindles/wisper](https://github.com/Bindles/wisper) | 0.1.0 | Single-crate repository, independent. |
 
 Each crate has a README, tests, CI or workspace tests, a guide, a how-and-why
-post and a source archive on <https://bindles-rust-ports-7k5h3q.freebuff.site/packages/>. Every port, pending
-straggler included, is also on the unified detailed catalog:
+post and a source archive on <https://bindles-rust-ports-7k5h3q.freebuff.site/packages/>. Every port is also on the unified detailed catalog:
 <https://bindles-rust-ports-7k5h3q.freebuff.site/catalog> and
 <https://github.com/Bindles/rails-ports/blob/main/docs/PORT_CATALOG.md>.
 
