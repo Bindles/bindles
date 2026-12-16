@@ -85,22 +85,21 @@ design. The table follows the output of `tools/score.sh` on 12 December 2026.
 
 - **Publication pass (16 December 2026)**: 106 newly documented Rust
   ports (67 Rails gems including 6 extra Rails ports, and 39
-  Python packages), plus the four earlier guides, with README, guide, how-and-why
-  post, source archive and map entry. All 67 Rails ports and 39 Python ports
+  Python packages), plus the 5 earlier Rust ports and the Go auth port,
+  with README, guide, map entry, archive and a how-and-why post where one exists.
+  All 67 Rails ports and 39 Python ports
   have live standalone repositories. Live
   standalone repositories carry MIT licenses and CI/sync workflows (see
-  `docs/PUBLICATION.md` in the `rails-ports` workspace). All 111 ports
+  `docs/PUBLICATION.md` in the `rails-ports` workspace). All 112 ports
   are on the unified catalog
   (`docs/PORT_CATALOG.md` and https://bindles-rust-ports-7k5h3q.freebuff.site/catalog). The `rust-ports` site has
-  231 pages including `/map` and `/catalog`, and the README map has a row
+  232 pages including `/map` and `/catalog`, and the README map has a row
   for every crate plus the site. Name overlaps with unrelated newer repos use
   `wisper-rs`, `interactor-rs`, `dotenv-rs` and `jbuilder-rs`.
 
 ## The five biggest gaps, in order
 
-1. **`iron` and `ironauth` have no live site.** Both are servers, so GitHub
-   Pages cannot run them. A small VPS or Fly.io machine would fix it and add 25
-   points to each.
+1. **`iron` and `ironauth` score 75 because the scorecard only counts GitHub Pages.** Both are live servers with their own sites (`iron.freebuff.site` and `ironauth.freebuff.site`); the 25-point check does not see those domains.
 2. **Four projects have no CI.** `zeta` (`tests/Verify.ps1`), `knuth-eye`
    (`npm test`), `fairycodex` (no test suite yet) and `codefield-learning`.
    `zeta` is the one to fix first: it has 51 checks and no badge.

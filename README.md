@@ -31,7 +31,7 @@ in a minute, a way to run it, and tests.
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[iron](https://github.com/Bindles/iron)** | A web framework that takes Rails' conventions to Rust: `resources` routing, controllers with filters, an ActiveRecord-shaped ORM, migrations, ERB views, sessions and CSRF. A demo blog app runs with `cargo run -p blog`. 2,088 tests and doc examples pass on CI. | Rust, tokio, axum |
+| **[iron](https://github.com/Bindles/iron)** | A web framework that takes Rails' conventions to Rust: `resources` routing, controllers with filters, an ActiveRecord-shaped ORM, migrations, ERB views, sessions and CSRF. A demo blog app runs with `cargo run -p blog`. Tests and doc examples cover the framework, ORM, auth, jobs and admin (the README records 3,971 tests and doc examples in 145 suites on 2026-12-14). | Rust, tokio, axum |
 | **[ironauth](https://github.com/Bindles/ironauth)** | Devise-shaped authentication for Go's `net/http`: Argon2id passwords, sessions, CSRF, password recovery, lockout, remember-me, magic links and two-factor. | Go |
 | **[zeta](https://github.com/Bindles/zeta)** | The oh-my-zsh of PowerShell: 6 themes, 10 plugins, 20 prompt segments, a frecency `z` jump, a Git Bash handoff and a Windows Terminal profile. A prompt takes 2.05 ms on PowerShell 7. | PowerShell, Rust |
 | **[knuth-eye](https://github.com/Bindles/knuth-eye)** | A CPU profile atlas: find the critical 3% of slow code, see the 97% coverage set, inspect hot lines and save a reproducible report bundle. [Live demo](https://knuth-eye-x8hmgc.freebuff.site/demo/). | JavaScript |
@@ -59,9 +59,10 @@ Site: <https://bindles-rust-ports-7k5h3q.freebuff.site> · [port map](https://bi
 | [active-job](https://github.com/Bindles/active-job) | 0.1.0 | ActiveJob-shaped jobs on Sidekiq's Redis wire format: retries, a dead set and a dashboard. | [README](https://github.com/Bindles/active-job#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/active-job) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/active-job) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/sidekiq-wire-format) |
 | [fictory](https://github.com/Bindles/fictory) | 0.1.0 | FactoryBot, fixtures and faker for Rust: typed factories, TOML fixtures and deterministic fake values. | [README](https://github.com/Bindles/fictory#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/fictory) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/fictory) |
 | [inbound-email](https://github.com/Bindles/inbound-email) | 0.1.0 | Action Mailbox-shaped inbound mail webhooks, MIME parsing, address routes and storage. | [README](https://github.com/Bindles/inbound-email#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/inbound-email) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/inbound-email) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/webhook-to-inbox) |
+| [iron](https://github.com/Bindles/iron) | 0.1.0 | Rails-shaped web framework on tokio and axum: resources routing, controllers, an ORM, migrations, ERB views, sessions, CSRF, auth, jobs, caching and admin. | [README](https://github.com/Bindles/iron#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/iron) · [overview](https://iron.freebuff.site) |
 | [ironauth](https://github.com/Bindles/ironauth) | v0.2.2 | Devise-shaped authentication layer for Go's net/http: registration, Argon2id passwords, sessions, CSRF, recovery, 2FA, API tokens and optional Google auth. | [README](https://github.com/Bindles/ironauth#readme) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/go-auth-port) |
 | [toggles](https://github.com/Bindles/toggles) | 0.2.0 | Flipper-shaped feature flags with boolean, actor and percentage gates and pluggable stores. | [README](https://github.com/Bindles/toggles#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/toggles) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/toggles) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/flags-without-a-service) |
-| [rust-ports](https://github.com/Bindles/rust-ports) | — | The site: landing page, port map, 110 guides, 112 posts, tests and CI. | [live site](https://bindles-rust-ports-7k5h3q.freebuff.site) · [map](https://bindles-rust-ports-7k5h3q.freebuff.site/map) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/) |
+| [rust-ports](https://github.com/Bindles/rust-ports) | — | The site: landing page, port map, 111 guides, 112 posts, tests and CI. | [live site](https://bindles-rust-ports-7k5h3q.freebuff.site) · [map](https://bindles-rust-ports-7k5h3q.freebuff.site/map) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/) |
 
 Blog posts: [the first finished set](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/rust-ports-launch),
 [why port Rails gems](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/why-rust-ports),
@@ -187,9 +188,9 @@ how-and-why posts listed below.
 | [transitions](https://github.com/Bindles/transitions) | 0.1.0 | State machines with triggers, conditions, unless, before/after/enter/exit callbacks shaped like python-transitions. | [README](https://github.com/Bindles/transitions#readme) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/transitions) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/transitions-how-and-why) |
 | [werkzeug](https://github.com/Bindles/werkzeug) | 0.1.0 | URL rule matching and building with converters, methods and redirects shaped like werkzeug's routing module. | [README](https://github.com/Bindles/werkzeug#readme) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/werkzeug) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/werkzeug-how-and-why) |
 
-The 112 repositories carry the `rustports` topic:
+The 113 repositories carry the `rustports` topic:
 the 67 Rails crate repositories, the 39 live Python
-crate repositories, the four earlier crate repositories, `ironauth` and
+crate repositories, the 5 earlier Rust repositories, `ironauth` and
 `rust-ports`. Each
 crate has tests and CI, and each README, guide and post links back to this
 section.
