@@ -47,17 +47,20 @@ Tag: `#rustports`. This section belongs to the map (`bindles#map`). Rails and
 Python shapes, rebuilt as small Rust crates, with a README, MIT license, tests,
 CI, a full docs guide, a how-and-why post and a map entry. 47 Rails crates have live standalone repositories; 20 Rails crates live in `rails-ports` under `crates/` until their standalone repositories are created.
 
-Site: <https://bindles-rust-ports-7k5h3q.freebuff.site> · [port map](https://bindles-rust-ports-7k5h3q.freebuff.site/map) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/) ·
-[blog](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/) · [Bindles map](https://bindles-rust-ports-7k5h3q.freebuff.site/map).
+Site: <https://bindles-rust-ports-7k5h3q.freebuff.site> · [port map](https://bindles-rust-ports-7k5h3q.freebuff.site/map) ·
+[unified catalog](https://bindles-rust-ports-7k5h3q.freebuff.site/catalog) ·
+[catalog Markdown](https://github.com/Bindles/rails-ports/blob/main/docs/PORT_CATALOG.md) ·
+[docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/) · [blog](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/) · [Bindles map](https://bindles-rust-ports-7k5h3q.freebuff.site/map).
 
 ### Earlier ports
 
 | Project | Version | What it is | Links |
 |---|---|---|---|
-| [active-job](https://github.com/Bindles/active-job) | 0.1.0 | ActiveJob-shaped jobs on Sidekiq's Redis wire format: retries, a dead set and a dashboard. | [README](https://github.com/Bindles/active-job#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/active-job) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/active-job) |
-| [toggles](https://github.com/Bindles/toggles) | 0.2.0 | Flipper-shaped flags: boolean, actor and percentage gates; memory, file, SQLite and Postgres. | [README](https://github.com/Bindles/toggles#readme) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/toggles) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/flags-without-a-service) |
-| [inbound-email](https://github.com/Bindles/inbound-email) | 0.1.0 | Action Mailbox-shaped inbound mail: Postmark and Mailgun webhooks, MIME parsing, address routes and storage. | [README](https://github.com/Bindles/inbound-email#readme) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/inbound-email) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/webhook-to-inbox) |
-| [fictory](https://github.com/Bindles/fictory) | 0.1.0 | FactoryBot, fixtures and faker for Rust: typed factories with overrides, TOML fixtures with named rows and references, and deterministic fake values. | [README](https://github.com/Bindles/fictory#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/fictory) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/fictory) |
+| [active-job](https://github.com/Bindles/active-job) | 0.1.0 | ActiveJob-shaped jobs on Sidekiq's Redis wire format: retries, a dead set and a dashboard. | [README](https://github.com/Bindles/active-job#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/active-job) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/active-job) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/sidekiq-wire-format) |
+| [fictory](https://github.com/Bindles/fictory) | 0.1.0 | FactoryBot, fixtures and faker for Rust: typed factories, TOML fixtures and deterministic fake values. | [README](https://github.com/Bindles/fictory#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/fictory) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/fictory) |
+| [inbound-email](https://github.com/Bindles/inbound-email) | 0.1.0 | Action Mailbox-shaped inbound mail webhooks, MIME parsing, address routes and storage. | [README](https://github.com/Bindles/inbound-email#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/inbound-email) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/inbound-email) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/webhook-to-inbox) |
+| [ironauth](https://github.com/Bindles/ironauth) | v0.2.2 | Devise-shaped authentication layer for Go's net/http: registration, Argon2id passwords, sessions, CSRF, recovery, 2FA, API tokens and optional Google auth. | [README](https://github.com/Bindles/ironauth#readme) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/go-auth-port) |
+| [toggles](https://github.com/Bindles/toggles) | 0.2.0 | Flipper-shaped feature flags with boolean, actor and percentage gates and pluggable stores. | [README](https://github.com/Bindles/toggles#readme) · [guide](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/toggles) · [overview](https://bindles-rust-ports-7k5h3q.freebuff.site/toggles) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/flags-without-a-service) |
 | [rust-ports](https://github.com/Bindles/rust-ports) | — | The site: landing page, port map, 110 guides, 112 posts, tests and CI. | [live site](https://bindles-rust-ports-7k5h3q.freebuff.site) · [map](https://bindles-rust-ports-7k5h3q.freebuff.site/map) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/) |
 
 Blog posts: [the first finished set](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/rust-ports-launch),

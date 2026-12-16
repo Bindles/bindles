@@ -171,7 +171,10 @@ repositories are pending GitHub's repository creation limit.
 | `view-component` | [https://github.com/Bindles/rails-ports/tree/main/crates/view-component](https://github.com/Bindles/rails-ports/tree/main/crates/view-component) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
 
 Each crate has a README, tests, CI or workspace tests, a guide, a how-and-why
-post and a source archive on <https://bindles-rust-ports-7k5h3q.freebuff.site/packages/>.
+post and a source archive on <https://bindles-rust-ports-7k5h3q.freebuff.site/packages/>. Every port, pending
+straggler included, is also on the unified detailed catalog:
+<https://bindles-rust-ports-7k5h3q.freebuff.site/catalog> and
+<https://github.com/Bindles/rails-ports/blob/main/docs/PORT_CATALOG.md>.
 
 ## Before the first release (once)
 

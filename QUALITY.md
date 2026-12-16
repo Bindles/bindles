@@ -91,10 +91,12 @@ design. The table follows the output of `tools/score.sh` on 12 December 2026.
   34 standalone repositories await
   GitHub's repository creation limit and link their workspace source. Live
   standalone repositories carry MIT licenses and CI/sync workflows (see
-  `docs/PUBLICATION.md` in the `rails-ports` workspace). The `rust-ports` site has
-  230 pages including `/map`, and the README map has a row for every crate
-  plus the site. Name overlaps with unrelated newer repos use `wisper-rs`,
-  `interactor-rs` and `dotenv-rs`.
+  `docs/PUBLICATION.md` in the `rails-ports` workspace). All 111 ports,
+  including every pending straggler, are on the unified catalog
+  (`docs/PORT_CATALOG.md` and https://bindles-rust-ports-7k5h3q.freebuff.site/catalog). The `rust-ports` site has
+  231 pages including `/map` and `/catalog`, and the README map has a row
+  for every crate plus the site. Name overlaps with unrelated newer repos use
+  `wisper-rs`, `interactor-rs` and `dotenv-rs`.
 
 ## The five biggest gaps, in order
 
