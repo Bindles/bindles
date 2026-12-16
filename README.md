@@ -176,11 +176,11 @@ how-and-why posts listed below.
 | [transitions](https://github.com/Bindles/transitions) | 0.1.0 | State machines with triggers, conditions, unless, before/after/enter/exit callbacks shaped like python-transitions. | [README](https://github.com/Bindles/transitions#readme) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/transitions) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/transitions-how-and-why) |
 | [werkzeug](https://github.com/Bindles/werkzeug) | 0.1.0 | URL rule matching and building with converters, methods and redirects shaped like werkzeug's routing module. | [README](https://github.com/Bindles/werkzeug#readme) · [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/werkzeug) · [how and why](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/werkzeug-how-and-why) |
 
-The 59 live standalone repositories carry the `rustports` topic:
-the 43 Rails crate repositories, the 11 live Python
+The 68 live standalone repositories carry the `rustports` topic:
+the 43 Rails crate repositories, the 20 live Python
 crate repositories, the four earlier crate repositories and `rust-ports`. Each
 crate has tests and CI, and each README, guide and post links back to this
-section. The other 24 Python standalone repositories await GitHub's limit of 10 new repositories per UTC hour (see `docs/PUBLICATION.md` in `rails-ports`); and 20 Rails crates live in `rails-ports` under `crates/`.
+section. The other 15 Python standalone repositories await GitHub's limit of 10 new repositories per UTC hour (see `docs/PUBLICATION.md` in `rails-ports`); and 20 Rails crates live in `rails-ports` under `crates/`.
 
 **Not on crates.io yet.** The install docs use git dependencies. The metadata
 is ready, and the publish steps are in the [release checklist](RELEASE.md):

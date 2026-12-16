@@ -87,9 +87,9 @@ design. The table follows the output of `tools/score.sh` on 12 December 2026.
   (63 Rails gems, 35 Python packages) documented on the
   shared site and map with README, LICENSE, guide, how-and-why post and source
   archive. All 63 Rails ports are live in GitHub source repositories
-  (standalone, or in `rails-ports` for the newest batch); 11 of
+  (standalone, or in `rails-ports` for the newest batch); 20 of
   35 Python ports are live as standalone repositories, and the other
-  24 await GitHub's limit of 10 new repositories per UTC hour (see
+  15 await GitHub's limit of 10 new repositories per UTC hour (see
   `docs/PUBLICATION.md` in the `rails-ports` workspace). The `rust-ports` site
   has 214 pages including `/map`, and the README map has a row for
   every crate plus the site. Name overlaps with unrelated newer repos use
