@@ -184,9 +184,10 @@ It is a plain repository file. Freebuff does not auto-load it.
 
 ## Contribution record
 
-[**contributions**](https://github.com/Bindles/contributions) lists every pull
-request I have open, with the branch, the diff size, the checks I ran and the
-result. **82 merged.** The open ones are in
+[**contributions**](https://github.com/Bindles/contributions) lists the pull
+requests I have open, with the issue, head commit and diff size. It also has
+notes and check results for selected work. **99 open, 82 merged.** The open
+list is in
 [CONTRIBUTIONS.md](https://github.com/Bindles/contributions/blob/main/CONTRIBUTIONS.md#open-pull-requests).
 
 A few I would show first:
