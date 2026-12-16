@@ -186,16 +186,21 @@ It is a plain repository file. Freebuff does not auto-load it.
 
 [**contributions**](https://github.com/Bindles/contributions) lists every pull
 request I have open, with the branch, the diff size, the checks I ran and the
-result. **38 merged.** The open ones are in
+result. **82 merged.** The open ones are in
 [CONTRIBUTIONS.md](https://github.com/Bindles/contributions/blob/main/CONTRIBUTIONS.md#open-pull-requests).
 
 A few I would show first:
 
-- [BaaRai/ARTEX #1493](https://github.com/BaaRai/ARTEX/pull/1493) and
-  [#1496](https://github.com/BaaRai/ARTEX/pull/1496) — a sandbox call that ends
-  on its own context no longer pauses the task as a runner outage, and a legacy
-  single-host scope row is promoted on approval. Both merged. #1497
-  (seed-budget floor) is open with all checks passing.
+- [BaaRai/ARTEX #1493](https://github.com/BaaRai/ARTEX/pull/1493),
+  [#1496](https://github.com/BaaRai/ARTEX/pull/1496) and
+  [#1497](https://github.com/BaaRai/ARTEX/pull/1497) — a sandbox call that ends
+  on its own context no longer pauses the task as a runner outage, a legacy
+  single-host scope row is promoted on approval, and seed intents get a
+  10-minute floor with transport timeouts kept as `sandbox_unavailable`. All
+  three merged.
+- [jpechaves/steam_api #197](https://github.com/jpechaves/steam_api/pull/197) —
+  the gemspec declares `json >= 2.0, < 4` and the metadata warnings are gone.
+  Merged after review.
 - [rails/importmap-rails #339](https://github.com/rails/importmap-rails/pull/339) —
   the CLI read one importmap file and ignored the rest. I also diagnosed a test
   engine that loaded its routes twice and failed 34 CI jobs. All 45 checks pass.
