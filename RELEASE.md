@@ -30,11 +30,11 @@ Part of the [map](README.md#rust-ports-rustports).
 each first crate before its adapters, and wait about a minute for the index to
 catch up between rounds.
 
-## Publication crate repositories (80)
+## Publication crate repositories (84)
 
-The 41 Rails gems and 39 Python packages in the publication catalog
-are each a single-crate repository once created. 74 standalone
-repositories are live and 6 are pending GitHub's repository
+The 45 Rails gems and 39 Python packages in the publication catalog
+are each a single-crate repository once created. 84 standalone
+repositories are live and 0 are pending GitHub's repository
 creation limit; pending entries link their workspace source below. All are
 0.1.0, none has `publish = false`, and each README and guide installs from git
 until a crates.io release. Publish `inflector` before `friendly-id`, and
@@ -47,8 +47,12 @@ dependency at that point. The source archives on
 | 1 | `accept-language` | [https://github.com/Bindles/accept-language](https://github.com/Bindles/accept-language) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `blueprinter` | [https://github.com/Bindles/blueprinter](https://github.com/Bindles/blueprinter) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `cancan` | [https://github.com/Bindles/cancan](https://github.com/Bindles/cancan) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `carrierwave` | [https://github.com/Bindles/carrierwave](https://github.com/Bindles/carrierwave) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `chronic-duration` | [https://github.com/Bindles/chronic-duration](https://github.com/Bindles/chronic-duration) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `counter-cache` | [https://github.com/Bindles/counter-cache](https://github.com/Bindles/counter-cache) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `data-uri` | [https://github.com/Bindles/data-uri](https://github.com/Bindles/data-uri) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `doorkeeper` | [https://github.com/Bindles/doorkeeper](https://github.com/Bindles/doorkeeper) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `dry-monads` | [https://github.com/Bindles/dry-monads](https://github.com/Bindles/dry-monads) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `email-address` | [https://github.com/Bindles/email-address](https://github.com/Bindles/email-address) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `fastimage` | [https://github.com/Bindles/fastimage](https://github.com/Bindles/fastimage) | 0.1.0 | Independent. No path dependencies. |
 | 2 | `friendly-id` | [https://github.com/Bindles/friendly-id](https://github.com/Bindles/friendly-id) | 0.1.0 | Publish `inflector` first; git dependency becomes a version pin. |
@@ -110,22 +114,22 @@ dependency at that point. The source archives on
 | 1 | `markupsafe` | [https://github.com/Bindles/markupsafe](https://github.com/Bindles/markupsafe) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `more-itertools` | [https://github.com/Bindles/more-itertools](https://github.com/Bindles/more-itertools) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `nanoid` | [https://github.com/Bindles/nanoid](https://github.com/Bindles/nanoid) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `num2words` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/num2words) (pending; target `https://github.com/Bindles/num2words`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `num2words` | [https://github.com/Bindles/num2words](https://github.com/Bindles/num2words) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `passlib` | [https://github.com/Bindles/passlib](https://github.com/Bindles/passlib) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `pyotp` | [https://github.com/Bindles/pyotp](https://github.com/Bindles/pyotp) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `pyphen` | [https://github.com/Bindles/pyphen](https://github.com/Bindles/pyphen) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `requests` | [https://github.com/Bindles/requests](https://github.com/Bindles/requests) | 0.1.0 | Independent. Uses `serde_json` from crates.io. |
 | 1 | `schedule` | [https://github.com/Bindles/schedule](https://github.com/Bindles/schedule) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `semver-lite` | [https://github.com/Bindles/semver-lite](https://github.com/Bindles/semver-lite) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `shortuuid` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/shortuuid) (pending; target `https://github.com/Bindles/shortuuid`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
-| 1 | `slugify` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/slugify) (pending; target `https://github.com/Bindles/slugify`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `shortuuid` | [https://github.com/Bindles/shortuuid](https://github.com/Bindles/shortuuid) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `slugify` | [https://github.com/Bindles/slugify](https://github.com/Bindles/slugify) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `tabulate` | [https://github.com/Bindles/tabulate](https://github.com/Bindles/tabulate) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `tenacity` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/tenacity) (pending; target `https://github.com/Bindles/tenacity`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
-| 1 | `titlecase` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/titlecase) (pending; target `https://github.com/Bindles/titlecase`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
-| 1 | `transitions` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/transitions) (pending; target `https://github.com/Bindles/transitions`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. Uses `serde_json` from crates.io. |
+| 1 | `tenacity` | [https://github.com/Bindles/tenacity](https://github.com/Bindles/tenacity) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `titlecase` | [https://github.com/Bindles/titlecase](https://github.com/Bindles/titlecase) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `transitions` | [https://github.com/Bindles/transitions](https://github.com/Bindles/transitions) | 0.1.0 | Independent. Uses `serde_json` from crates.io. |
 | 1 | `werkzeug` | [https://github.com/Bindles/werkzeug](https://github.com/Bindles/werkzeug) | 0.1.0 | Independent. No path dependencies. |
 
-## Additional Rails ports (26)
+## Additional Rails ports (22)
 
 These Rails ports share the same site, map and documentation set. They
 stay at 0.1.0 and install from git until a later crates.io release.
@@ -141,7 +145,7 @@ stay at 0.1.0 and install from git until a later crates.io release.
 | `taggable` | [https://github.com/Bindles/taggable](https://github.com/Bindles/taggable) | 0.1.0 | Single-crate repository, independent. |
 | `wisper (listeners)` | [https://github.com/Bindles/wisper](https://github.com/Bindles/wisper) | 0.1.0 | Single-crate repository, independent. |
 
-### Top-20 Rails workspace crates (20)
+### Top-20 Rails workspace crates (16)
 
 These crates live in the `rails-ports` workspace under `crates/<name>` with
 README, tests, guide, how-and-why post and source archive. Standalone
@@ -149,10 +153,6 @@ repositories are pending GitHub's repository creation limit.
 
 | Crate | Source | Version now | Notes |
 |---|---|---|---|
-| `carrierwave` | [https://github.com/Bindles/rails-ports/tree/main/crates/carrierwave](https://github.com/Bindles/rails-ports/tree/main/crates/carrierwave) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
-| `counter-cache` | [https://github.com/Bindles/rails-ports/tree/main/crates/counter-cache](https://github.com/Bindles/rails-ports/tree/main/crates/counter-cache) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
-| `doorkeeper` | [https://github.com/Bindles/rails-ports/tree/main/crates/doorkeeper](https://github.com/Bindles/rails-ports/tree/main/crates/doorkeeper) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
-| `dry-monads` | [https://github.com/Bindles/rails-ports/tree/main/crates/dry-monads](https://github.com/Bindles/rails-ports/tree/main/crates/dry-monads) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
 | `dry-types` | [https://github.com/Bindles/rails-ports/tree/main/crates/dry-types](https://github.com/Bindles/rails-ports/tree/main/crates/dry-types) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
 | `enumerize` | [https://github.com/Bindles/rails-ports/tree/main/crates/enumerize](https://github.com/Bindles/rails-ports/tree/main/crates/enumerize) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
 | `httparty` | [https://github.com/Bindles/rails-ports/tree/main/crates/httparty](https://github.com/Bindles/rails-ports/tree/main/crates/httparty) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |

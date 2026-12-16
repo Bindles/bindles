@@ -84,11 +84,11 @@ design. The table follows the output of `tools/score.sh` on 12 December 2026.
   `bindlez.github.io`.
 
 - **Publication pass (16 December 2026)**: 106 newly documented Rust
-  ports (67 Rails gems including 26 extra Rails ports, and 39
+  ports (67 Rails gems including 22 extra Rails ports, and 39
   Python packages), plus the four earlier guides, with README, guide, how-and-why
-  post, source archive and map entry. 47 Rails ports and
-  33 Python ports have live standalone repositories; the other
-  26 standalone repositories await
+  post, source archive and map entry. 51 Rails ports and
+  39 Python ports have live standalone repositories; the other
+  16 standalone repositories await
   GitHub's repository creation limit and link their workspace source. Live
   standalone repositories carry MIT licenses and CI/sync workflows (see
   `docs/PUBLICATION.md` in the `rails-ports` workspace). All 111 ports,
