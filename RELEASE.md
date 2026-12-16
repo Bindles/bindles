@@ -119,6 +119,54 @@ Each crate passes locally with `cargo fmt --all -- --check`,
 `cargo test --all-features` and `cargo doc --no-deps --all-features`. The
 repositories include `.github/workflows/ci.yml` for the same steps.
 
+## Additional Rails ports (26)
+
+These Rails ports share the same site, map and documentation set. They
+stay at 0.1.0 and install from git until a later crates.io release.
+
+### Standalone Rails repositories (6)
+
+| Crate | Repository | Version now | Notes |
+|---|---|---|---|
+| `acts-as-list` | [https://github.com/Bindles/acts-as-list](https://github.com/Bindles/acts-as-list) | 0.1.0 | Single-crate repository, independent. |
+| `ancestry` | [https://github.com/Bindles/ancestry](https://github.com/Bindles/ancestry) | 0.1.0 | Single-crate repository, independent. |
+| `double-entry` | [https://github.com/Bindles/double-entry](https://github.com/Bindles/double-entry) | 0.1.0 | Single-crate repository, independent. |
+| `interactor (hooks)` | [https://github.com/Bindles/interactor](https://github.com/Bindles/interactor) | 0.1.0 | Single-crate repository, independent. |
+| `taggable` | [https://github.com/Bindles/taggable](https://github.com/Bindles/taggable) | 0.1.0 | Single-crate repository, independent. |
+| `wisper (listeners)` | [https://github.com/Bindles/wisper](https://github.com/Bindles/wisper) | 0.1.0 | Single-crate repository, independent. |
+
+### Top-20 Rails workspace crates (20)
+
+These crates live in the `rails-ports` workspace under `crates/<name>` with
+README, tests, guide, how-and-why post and source archive. Standalone
+repositories are pending GitHub's repository creation limit.
+
+| Crate | Source | Version now | Notes |
+|---|---|---|---|
+| `carrierwave` | [https://github.com/Bindles/rails-ports/tree/main/crates/carrierwave](https://github.com/Bindles/rails-ports/tree/main/crates/carrierwave) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `counter-cache` | [https://github.com/Bindles/rails-ports/tree/main/crates/counter-cache](https://github.com/Bindles/rails-ports/tree/main/crates/counter-cache) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `doorkeeper` | [https://github.com/Bindles/rails-ports/tree/main/crates/doorkeeper](https://github.com/Bindles/rails-ports/tree/main/crates/doorkeeper) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `dry-monads` | [https://github.com/Bindles/rails-ports/tree/main/crates/dry-monads](https://github.com/Bindles/rails-ports/tree/main/crates/dry-monads) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `dry-types` | [https://github.com/Bindles/rails-ports/tree/main/crates/dry-types](https://github.com/Bindles/rails-ports/tree/main/crates/dry-types) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `enumerize` | [https://github.com/Bindles/rails-ports/tree/main/crates/enumerize](https://github.com/Bindles/rails-ports/tree/main/crates/enumerize) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `httparty` | [https://github.com/Bindles/rails-ports/tree/main/crates/httparty](https://github.com/Bindles/rails-ports/tree/main/crates/httparty) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `impressionist` | [https://github.com/Bindles/rails-ports/tree/main/crates/impressionist](https://github.com/Bindles/rails-ports/tree/main/crates/impressionist) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `jbuilder` | [https://github.com/Bindles/rails-ports/tree/main/crates/jbuilder](https://github.com/Bindles/rails-ports/tree/main/crates/jbuilder) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `lograge` | [https://github.com/Bindles/rails-ports/tree/main/crates/lograge](https://github.com/Bindles/rails-ports/tree/main/crates/lograge) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `meta-tags` | [https://github.com/Bindles/rails-ports/tree/main/crates/meta-tags](https://github.com/Bindles/rails-ports/tree/main/crates/meta-tags) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `mobility` | [https://github.com/Bindles/rails-ports/tree/main/crates/mobility](https://github.com/Bindles/rails-ports/tree/main/crates/mobility) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `noticed` | [https://github.com/Bindles/rails-ports/tree/main/crates/noticed](https://github.com/Bindles/rails-ports/tree/main/crates/noticed) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `omniauth` | [https://github.com/Bindles/rails-ports/tree/main/crates/omniauth](https://github.com/Bindles/rails-ports/tree/main/crates/omniauth) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `public-activity` | [https://github.com/Bindles/rails-ports/tree/main/crates/public-activity](https://github.com/Bindles/rails-ports/tree/main/crates/public-activity) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `rack-cors` | [https://github.com/Bindles/rails-ports/tree/main/crates/rack-cors](https://github.com/Bindles/rails-ports/tree/main/crates/rack-cors) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `strong-migrations` | [https://github.com/Bindles/rails-ports/tree/main/crates/strong-migrations](https://github.com/Bindles/rails-ports/tree/main/crates/strong-migrations) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `useragent` | [https://github.com/Bindles/rails-ports/tree/main/crates/useragent](https://github.com/Bindles/rails-ports/tree/main/crates/useragent) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `vcr` | [https://github.com/Bindles/rails-ports/tree/main/crates/vcr](https://github.com/Bindles/rails-ports/tree/main/crates/vcr) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+| `view-component` | [https://github.com/Bindles/rails-ports/tree/main/crates/view-component](https://github.com/Bindles/rails-ports/tree/main/crates/view-component) | 0.1.0 | Workspace crate in `rails-ports`; standalone repository pending. |
+
+Each crate has a README, tests, CI or workspace tests, a guide, a how-and-why
+post and a source archive on <https://bindles-rust-ports-7k5h3q.freebuff.site/packages/>.
+
 ## Before the first release (once)
 
 1. **Get a token.** Create a crates.io account with bindlez@gmail.com, verify
