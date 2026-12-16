@@ -33,8 +33,8 @@ catch up between rounds.
 ## Publication crate repositories (80)
 
 The 41 Rails gems and 39 Python packages in the publication catalog
-are each a single-crate repository once created. 66 standalone
-repositories are live and 14 are pending GitHub's repository
+are each a single-crate repository once created. 74 standalone
+repositories are live and 6 are pending GitHub's repository
 creation limit; pending entries link their workspace source below. All are
 0.1.0, none has `publish = false`, and each README and guide installs from git
 until a crates.io release. Publish `inflector` before `friendly-id`, and
@@ -95,11 +95,11 @@ dependency at that point. The source archives on
 | 1 | `deepdiff` | [https://github.com/Bindles/deepdiff](https://github.com/Bindles/deepdiff) | 0.1.0 | Independent. Uses `serde_json` from crates.io. |
 | 1 | `dotenv` | [https://github.com/Bindles/dotenv-rs](https://github.com/Bindles/dotenv-rs) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `feedparser` | [https://github.com/Bindles/feedparser](https://github.com/Bindles/feedparser) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `fernet` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/fernet) (pending; target `https://github.com/Bindles/fernet`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
-| 1 | `filelock` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/filelock) (pending; target `https://github.com/Bindles/filelock`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
-| 1 | `glom` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/glom) (pending; target `https://github.com/Bindles/glom`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. Uses `serde_json` from crates.io. |
+| 1 | `fernet` | [https://github.com/Bindles/fernet](https://github.com/Bindles/fernet) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `filelock` | [https://github.com/Bindles/filelock](https://github.com/Bindles/filelock) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `glom` | [https://github.com/Bindles/glom](https://github.com/Bindles/glom) | 0.1.0 | Independent. Uses `serde_json` from crates.io. |
 | 1 | `humanize` | [https://github.com/Bindles/humanize](https://github.com/Bindles/humanize) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `inflect` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/inflect) (pending; target `https://github.com/Bindles/inflect`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `inflect` | [https://github.com/Bindles/inflect](https://github.com/Bindles/inflect) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `isodate` | [https://github.com/Bindles/isodate](https://github.com/Bindles/isodate) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `itsdangerous` | [https://github.com/Bindles/itsdangerous](https://github.com/Bindles/itsdangerous) | 0.1.0 | Independent. Uses `serde_json` from crates.io. |
 | 1 | `jsonpatch` | [https://github.com/Bindles/jsonpatch](https://github.com/Bindles/jsonpatch) | 0.1.0 | Independent. Uses `serde_json` from crates.io. |
@@ -109,11 +109,11 @@ dependency at that point. The source archives on
 | 2 | `markdown` | [https://github.com/Bindles/markdown](https://github.com/Bindles/markdown) | 0.1.0 | Publish `markupsafe` first; git dependency becomes a version pin. |
 | 1 | `markupsafe` | [https://github.com/Bindles/markupsafe](https://github.com/Bindles/markupsafe) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `more-itertools` | [https://github.com/Bindles/more-itertools](https://github.com/Bindles/more-itertools) | 0.1.0 | Independent. No path dependencies. |
-| 1 | `nanoid` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/nanoid) (pending; target `https://github.com/Bindles/nanoid`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `nanoid` | [https://github.com/Bindles/nanoid](https://github.com/Bindles/nanoid) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `num2words` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/num2words) (pending; target `https://github.com/Bindles/num2words`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
-| 1 | `passlib` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/passlib) (pending; target `https://github.com/Bindles/passlib`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
-| 1 | `pyotp` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/pyotp) (pending; target `https://github.com/Bindles/pyotp`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
-| 1 | `pyphen` | [workspace source](https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/pyphen) (pending; target `https://github.com/Bindles/pyphen`) | 0.1.0 | Workspace crate; standalone repository pending GitHub limit. |
+| 1 | `passlib` | [https://github.com/Bindles/passlib](https://github.com/Bindles/passlib) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `pyotp` | [https://github.com/Bindles/pyotp](https://github.com/Bindles/pyotp) | 0.1.0 | Independent. No path dependencies. |
+| 1 | `pyphen` | [https://github.com/Bindles/pyphen](https://github.com/Bindles/pyphen) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `requests` | [https://github.com/Bindles/requests](https://github.com/Bindles/requests) | 0.1.0 | Independent. Uses `serde_json` from crates.io. |
 | 1 | `schedule` | [https://github.com/Bindles/schedule](https://github.com/Bindles/schedule) | 0.1.0 | Independent. No path dependencies. |
 | 1 | `semver-lite` | [https://github.com/Bindles/semver-lite](https://github.com/Bindles/semver-lite) | 0.1.0 | Independent. No path dependencies. |
