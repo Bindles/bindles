@@ -32,7 +32,7 @@ catch up between rounds.
 
 ## Publication crate repositories (80)
 
-The 67 Rails gems and 39 Python packages in the publication catalog
+The 41 Rails gems and 39 Python packages in the publication catalog
 are each a single-crate repository once created. 66 standalone
 repositories are live and 14 are pending GitHub's repository
 creation limit; pending entries link their workspace source below. All are
