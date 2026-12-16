@@ -89,7 +89,7 @@ design. The table follows the output of `tools/score.sh` on 12 December 2026.
   post, source archive and map entry. All 67 Rails ports and 39 Python ports
   have live standalone repositories. Live
   standalone repositories carry MIT licenses and CI/sync workflows (see
-  `docs/PUBLICATION.md` in the `rails-ports` workspace). All 111 ports,
+  `docs/PUBLICATION.md` in the `rails-ports` workspace). All 111 ports
   are on the unified catalog
   (`docs/PORT_CATALOG.md` and https://bindles-rust-ports-7k5h3q.freebuff.site/catalog). The `rust-ports` site has
   231 pages including `/map` and `/catalog`, and the README map has a row
