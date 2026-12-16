@@ -83,6 +83,13 @@ design. The table follows the output of `tools/score.sh` on 12 December 2026.
   `codefield-learning`, `aos-build-lab`, `bdo-companion`, `zeta-1.0.0` and
   `bindlez.github.io`.
 
+- **Publication pass (16 December 2026)**: 72 new single-crate repositories
+  (37 Rails gems, 35 Python packages) published with README, LICENSE,
+  description, topics, CI, guide, how-and-why post and source archive. The
+  `rust-ports` site now has 162 pages including `/map`, and the README map has
+  a row for every crate plus the site. Name overlaps with unrelated newer repos
+  use `wisper-rs`, `interactor-rs` and `dotenv-rs`.
+
 ## The five biggest gaps, in order
 
 1. **`iron` and `ironauth` have no live site.** Both are servers, so GitHub
