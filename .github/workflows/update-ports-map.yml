@@ -1,0 +1,89 @@
+name: Update rust-ports map
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update map README
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import sys
+
+          path = pathlib.Path("README.md")
+          text = path.read_text()
+
+          def row(name, repo, slug, description):
+              base = "https://bindles-rust-ports-7k5h3q.freebuff.site"
+              return (
+                  f"| [{name}](https://github.com/Bindles/{repo}) | 0.1.0 | {description} | "
+                  f"[README](https://github.com/Bindles/{repo}#readme) · "
+                  f"[docs]({base}/docs/{slug}) · "
+                  f"[how and why]({base}/blog/{slug}-how-and-why) |\n"
+              )
+
+          rows = {
+              "| [blueprinter](https://github.com/Bindles/blueprinter)": [
+                  row("acts-as-list", "acts-as-list", "acts-as-list",
+                      "Dense ordered lists with move operations and scoped lists shaped like the acts_as_list gem."),
+                  row("ancestry", "ancestry", "ancestry",
+                      "Materialized-path ids and an in-memory tree with orphan strategies shaped like the ancestry gem."),
+              ],
+              "| [email-address](https://github.com/Bindles/email-address)": [
+                  row("double-entry", "double-entry", "double-entry",
+                      "An in-memory double-entry ledger with accounts, transfers, lines and running balances shaped like the double_entry gem."),
+              ],
+              "| [jwt-auth](https://github.com/Bindles/jwt-auth)": [
+                  row("interactor (hooks)", "interactor", "interactor-hooks",
+                      "Service objects with typed state, before/after/around hooks, organizers and reverse rollback, with zero dependencies."),
+              ],
+              "| [timecop](https://github.com/Bindles/timecop)": [
+                  row("taggable", "taggable", "taggable",
+                      "Tag list parsing, in-memory taggings, counts and tag queries shaped like the acts-as-taggable-on gem."),
+              ],
+              "| [working-hours](https://github.com/Bindles/working-hours)": [
+                  row("wisper (listeners)", "wisper", "wisper-listeners",
+                      "Typed publish-subscribe with local, global and temporary listeners, with zero dependencies."),
+              ],
+          }
+
+          for anchor, added in rows.items():
+              if anchor not in text:
+                  print(f"missing anchor: {anchor}")
+                  sys.exit(1)
+              if added[0].split("|")[1] in text:
+                  print(f"row already present: {added[0]}")
+                  continue
+              text = text.replace(anchor, "".join(added) + anchor, 1)
+
+          replacements = [
+              ("### Rails gems — 37 new ports", "### Rails gems — 43 new ports"),
+              ("76 guides, 78 posts", "82 guides, 84 posts"),
+              ("plus the 72 new", "plus the 78 new"),
+              ("All 77 repositories carry the `rustports` topic: the 72 new crates",
+               "All 83 repositories carry the `rustports` topic: the 78 new crates"),
+          ]
+          for old, new in replacements:
+              if old not in text:
+                  print(f"missing text: {old}")
+                  sys.exit(1)
+              text = text.replace(old, new)
+
+          path.write_text(text)
+          print("README updated")
+          PY
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Update rust-ports map: 43 Rails gems, 82 crates, 84 posts"
+          git push origin HEAD:main
