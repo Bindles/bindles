@@ -21,7 +21,7 @@ crates. It is mapped below and tagged on GitHub.
 
 My current experiment connects a visual programming workspace to Iron. A small Ruby method can drive a [scene](https://bindles.github.io/iron-core/#demo-7), become editable [UP Lang](https://github.com/Bindles/iron/blob/codex/iron-core/tools/iron-core/UP.md) and compile into a reloadable Rust handler. The public board separates verified experiments from open research.
 
-[Start here](#start-here) · [Rust ports](#rust-ports-rustports) ·
+[Start here](#start-here) · [Bufferx](#bufferx) · [Rust ports](#rust-ports-rustports) ·
 [Websites and writing](#websites-and-writing) ·
 [Skills](#skills) ·
 [Contribution record](#contribution-record) ·
@@ -45,6 +45,12 @@ Not public yet, in progress: **lyra-voice** (a voice SDK: push-to-talk, wake wor
 command routing, dictation), **brain** (one local gateway in front of several
 model providers), **rapidhub** (a Fortnite UEFN island in Verse) and **coderX**
 (the Codefield coding workspace and the voice coding roadmap).
+
+## Bufferx
+
+**[Bufferx live site](https://buffer.freebuff.site)** · [Launch note](https://bindles.github.io/bufferx.html)
+
+A local-first control room for Freebuff work across your own accounts and PCs. It runs one real Freebuff copy per profile, opens on a calm Home screen with big plain buttons, and uses Drive lanes to steer accounts on this PC and every paired PC. Network pairs home PCs and moves clipboard text and files; Work runs human-confirmed jobs; Recap keeps a journal; Fleet shows live stats. It uses the official Freebuff apps only: a human starts every session and types every prompt. Windows and Linux build; source stays private during the preview.
 
 ## Rust ports (#rustports)
 
@@ -223,6 +229,8 @@ switch and the map and site updates.
 | [RaidHuddle project site](https://raidhuddle-r1i61z.freebuff.site) | The project page for the offline raid companion: features, screenshots, architecture, data and licences |
 | [railui project page](https://bindles.github.io/railui.html) | The native CRUD framework in Rust and GPUI: what it does, screenshots and how 1.0 works |
 | [railui 1.0 launch note](https://bindles.github.io/railui-1-0.html) | The 1.0 release and hot-reload story |
+| [Bufferx launch note](https://bindles.github.io/bufferx.html) | What Bufferx does today, what it never does, and what comes next |
+| [Bufferx live site](https://buffer.freebuff.site) | The public product page for the control room: Home, Drive, Network, Work, Recap and Fleet |
 
 ## Skills
 

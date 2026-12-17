@@ -38,6 +38,7 @@ Open now: [rails/importmap-rails #339](https://github.com/rails/importmap-rails/
 
 ## More things I build
 
+- [Bufferx](https://buffer.freebuff.site) — local-first control room for Freebuff work across your own accounts and PCs: Home first, Drive lanes across paired PCs, Network, Work, Recap and Fleet. Rust. [Launch note](https://bindles.github.io/bufferx.html).
 - [Filex](https://github.com/Bindles/filex) — local-first Windows workspace that warns before work goes missing. Rust, SQLite, GPUI.
 - [Keyflow](https://github.com/Bindles/keyflow) — local-only typing course with 45 lessons, three tracks and a live finger guide. TypeScript, React.
 - [Trainer Companion](https://github.com/Bindles/trainer-companion) — offline-first Pokémon GO companion for iOS, Android and web. TypeScript.
