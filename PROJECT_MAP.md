@@ -57,6 +57,8 @@ Site: <https://bindles-rust-ports-7k5h3q.freebuff.site> · [port map](https://bi
 [catalog Markdown](https://github.com/Bindles/rails-ports/blob/main/docs/PORT_CATALOG.md) ·
 [docs](https://bindles-rust-ports-7k5h3q.freebuff.site/docs/) · [blog](https://bindles-rust-ports-7k5h3q.freebuff.site/blog/) · [Bindles map](https://bindles-rust-ports-7k5h3q.freebuff.site/map).
 
+The next wave plan (JavaScript ecosystem, 20 candidates with free crate names): [TOP20-JS.md](https://github.com/Bindles/rust-ports/blob/main/TOP20-JS.md). The 2026-12-17 live-site audit of the 20 Rails crates (all external links HTTP 200, map and docs-index fixes, original-gem links, test summaries and post copy) is recorded in [TOP20.md](https://github.com/Bindles/rust-ports/blob/main/TOP20.md).
+
 ### Earlier ports
 
 | Project | Version | What it is | Links |
