@@ -218,6 +218,7 @@ switch and the map and site updates.
 | [Codefield preview](https://bindlez.github.io/codefield-learning/) | A learning workspace you can open in the browser |
 | [FairyCodex](https://bindlez.github.io/fairycodex/) | The fairy reroll planner, running as a single page |
 | [BDO Vision demos](https://bindlez.github.io/bdo-vision/) | A gallery of the BDO Vision tools, with sample data |
+| [RaidHuddle project site](https://raidhuddle-r1i61z.freebuff.site) | The project page for the offline raid companion: features, screenshots, architecture, data and licences |
 
 ## Skills
 
@@ -275,6 +276,7 @@ A few I would show first:
 | [aos-build-lab](https://github.com/bindlez/aos-build-lab) | Arena of Solare build lab: two specs, four loadouts, crystals, add-ons and a head-to-head test |
 | [fairycodex](https://github.com/bindlez/fairycodex) | Fairy reroll odds for Black Desert Online |
 | [bdo-vision](https://github.com/bindlez/bdo-vision) | A craft planner and overlay for Black Desert Online |
+| [RaidHuddle](https://github.com/Bindles/raidhuddle) | Offline-first raid companion: IV calculator, league ranks, raid counters, evolution chains and a private party room. Final snapshot, prepared for retirement |
 
 ## Learning and practice
 

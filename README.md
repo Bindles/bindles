@@ -41,6 +41,7 @@ Open now: [rails/importmap-rails #339](https://github.com/rails/importmap-rails/
 - [Filex](https://github.com/Bindles/filex) — local-first Windows workspace that warns before work goes missing. Rust, SQLite, GPUI.
 - [Keyflow](https://github.com/Bindles/keyflow) — local-only typing course with 45 lessons, three tracks and a live finger guide. TypeScript, React.
 - [Trainer Companion](https://github.com/Bindles/trainer-companion) — offline-first Pokémon GO companion for iOS, Android and web. TypeScript.
+- [RaidHuddle](https://github.com/Bindles/raidhuddle) — offline-first raid companion: IV calculator, league ranks, raid counters, evolution chains and a private party room. Final snapshot, prepared for retirement. TypeScript.
 - [bdo-vision](https://github.com/Bindles/bdo-vision) — Black Desert Online craft planner and overlay. It reads the screen, not game memory. HTML.
 
 Earlier Rails apps, games, learning projects and forks are in the [project map](https://github.com/Bindles/bindles/blob/main/PROJECT_MAP.md). The [engineering checks](https://github.com/Bindles/bindles/blob/main/QUALITY.md) show how I test and ship.
