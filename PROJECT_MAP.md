@@ -277,6 +277,7 @@ A few I would show first:
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Desk Launcher](https://github.com/Bindles/desk-launcher) | One launcher for Lan Mouse, BuffDeck and ProjMap: shows what is installed, opens each app, and copies the newest build so each PC stays on the latest version for testing. | Bash, PowerShell |
 | [Filex](https://github.com/Bindles/filex) | A local-first Windows workspace that watches your folders and warns before work goes missing. Your files stay where they are. | Rust, SQLite, GPUI |
 | [Keyflow](https://github.com/Bindles/keyflow) | A local-only typing course with 45 lessons, three tracks, adaptive review and a live finger guide. No account, no sync. | TypeScript, React |
 | [Trainer Companion](https://github.com/Bindles/trainer-companion) | An offline-first Pokémon GO companion for iOS, Android and web: appraisal scans, collection, PvP ranks, raid parties and plans. | TypeScript |

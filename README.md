@@ -42,6 +42,7 @@ Open now: five [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+au
 ## More things I build
 
 - [Bufferx](https://buffer.freebuff.site) — local-first control room for Freebuff work across your own accounts and PCs: Home first, Drive lanes across paired PCs, Network, Work, Recap and Fleet. Rust. [Launch note](https://bindles.github.io/bufferx.html).
+- [Desk Launcher](https://github.com/Bindles/desk-launcher) — one launcher for Lan Mouse, BuffDeck and ProjMap: status, open and update to the latest build on every PC. Bash, PowerShell.
 - [Filex](https://github.com/Bindles/filex) — local-first Windows workspace that warns before work goes missing. Rust, SQLite, GPUI.
 - [Keyflow](https://github.com/Bindles/keyflow) — local-only typing course with 45 lessons, three tracks and a live finger guide. TypeScript, React.
 - [Trainer Companion](https://github.com/Bindles/trainer-companion) — offline-first Pokémon GO companion for iOS, Android and web. TypeScript.
