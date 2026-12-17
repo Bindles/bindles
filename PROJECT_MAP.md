@@ -32,14 +32,15 @@ My current experiment connects a visual programming workspace to Iron. A small R
 
 ## Start here
 
-Four public projects that show what I do. Each one has a README you can read
+Five public projects that show what I do. Each one has a README you can read
 in a minute, a way to run it, and tests.
 
 | Project | What it is | Stack |
 |---|---|---|
 | **[iron](https://github.com/Bindles/iron)** | A web framework that takes Rails' conventions to Rust: `resources` routing, controllers with filters, an ActiveRecord-shaped ORM, migrations, ERB views, sessions and CSRF. A demo blog app runs with `cargo run -p blog`. Tests and doc examples cover the framework, ORM, auth, jobs and admin (the README records 3,971 tests and doc examples in 145 suites on 2026-12-14). | Rust, tokio, axum |
 | **[ironauth](https://github.com/Bindles/ironauth)** | Devise-shaped authentication for Go's `net/http`: Argon2id passwords, sessions, CSRF, password recovery, lockout, remember-me, magic links and two-factor. | Go |
-| **[zeta](https://github.com/Bindles/zeta)** | The oh-my-zsh of PowerShell: 6 themes, 10 plugins, 20 prompt segments, a frecency `z` jump, a Git Bash handoff and a Windows Terminal profile. A prompt takes 2.05 ms on PowerShell 7. | PowerShell, Rust |
+| **[zeta](https://github.com/Bindles/zeta)** | The oh-my-zsh of PowerShell, now 2.0 NOVA: 7 themes, 10 plugins, 20 prompt segments, gradient prompts, shell integration, a Git Bash handoff and a command deck. [v2.0.0](https://github.com/Bindles/zeta/releases/tag/v2.0.0). | PowerShell, Rust |
+| **[railui](https://github.com/Bindles/railui)** | Rails-like native desktop CRUD framework in Rust and GPUI: one schema gives SQLite tables, generated list/new/edit screens, a visual Studio and live screen reload. Linux, single-user 1.0. [v1.0.0](https://github.com/Bindles/railui/releases/tag/v1.0.0). | Rust, GPUI, SQLite |
 | **[knuth-eye](https://github.com/Bindles/knuth-eye)** | A CPU profile atlas: find the critical 3% of slow code, see the 97% coverage set, inspect hot lines and save a reproducible report bundle. [Live demo](https://knuth-eye-x8hmgc.freebuff.site/demo/). | JavaScript |
 
 Not public yet, in progress: **lyra-voice** (a voice SDK: push-to-talk, wake word,
