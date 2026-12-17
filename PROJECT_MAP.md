@@ -221,6 +221,8 @@ switch and the map and site updates.
 | [FairyCodex](https://bindlez.github.io/fairycodex/) | The fairy reroll planner, running as a single page |
 | [BDO Vision demos](https://bindlez.github.io/bdo-vision/) | A gallery of the BDO Vision tools, with sample data |
 | [RaidHuddle project site](https://raidhuddle-r1i61z.freebuff.site) | The project page for the offline raid companion: features, screenshots, architecture, data and licences |
+| [railui project page](https://bindles.github.io/railui.html) | The native CRUD framework in Rust and GPUI: what it does, screenshots and how 1.0 works |
+| [railui 1.0 launch note](https://bindles.github.io/railui-1-0.html) | The 1.0 release and hot-reload story |
 
 ## Skills
 
