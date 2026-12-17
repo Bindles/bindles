@@ -248,7 +248,7 @@ It is a plain repository file. Freebuff does not auto-load it.
 
 [**contributions**](https://github.com/Bindles/contributions) lists the pull
 requests I have open, with the issue, head commit and diff size. It also has
-notes and check results for selected work. **33 open, 152 merged** (16 Dec 2026). The open
+notes and check results for selected work. **24 open, 162 merged** (17 Dec 2026). The open
 list is in
 [CONTRIBUTIONS.md](https://github.com/Bindles/contributions/blob/main/CONTRIBUTIONS.md#open-pull-requests).
 
