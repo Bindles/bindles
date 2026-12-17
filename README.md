@@ -13,7 +13,7 @@ Backend and developer-tools engineer. I build web frameworks, authentication sys
 | **[Rust ports](https://github.com/Bindles/rust-ports)** | 111 Rust ports of Rails gems, Python packages and earlier crates, plus the Go auth port. Each new crate has a README, guide, how-and-why post, tests and CI. | [Live catalog](https://bindles-rust-ports-7k5h3q.freebuff.site/catalog) · 111 guides · 112 posts · [CI](https://github.com/Bindles/rust-ports/actions) |
 | **[Zeta](https://github.com/Bindles/zeta)** | The oh-my-zsh of PowerShell: 6 themes, 10 plugins, 20 prompt segments, a frecency jump, a Git Bash handoff and Windows Terminal integration. | [Project page](https://bindles.github.io/zeta/) · 51 checks on PowerShell 5.1 and 7 · 8 Rust tests · [CI](https://github.com/Bindles/zeta/actions) |
 | **[knuth-eye](https://github.com/Bindles/knuth-eye)** | Zero-dependency Node CLI that turns a CPU profile into a flamegraph and finds the critical 3% worth optimizing. | [Live demo](https://knuth-eye-x8hmgc.freebuff.site/demo/) · 55 tests on Node 22 and 24 · [CI](https://github.com/Bindles/knuth-eye/actions) |
-| **[Contributions](https://github.com/Bindles/contributions)** | Pull requests I send to open-source libraries I use, with checks and notes. | **162 merged** · 24 open (17 Dec 2026) · [record](https://github.com/Bindles/contributions/blob/main/CONTRIBUTIONS.md) |
+| **[Contributions](https://github.com/Bindles/contributions)** | Pull requests I send to open-source libraries I use, with checks and notes. | **163 merged** · 22 open (17 Dec 2026) · [record](https://github.com/Bindles/contributions/blob/main/CONTRIBUTIONS.md) |
 
 ## Rust ports
 
@@ -28,11 +28,13 @@ Backend and developer-tools engineer. I build web frameworks, authentication sys
 
 I send small fixes with tests to projects I use. Recent merged work:
 
-- [BaaRai/ARTEX #1496](https://github.com/BaaRai/ARTEX/pull/1496) and [#1497](https://github.com/BaaRai/ARTEX/pull/1497) — host scope normalization and sandbox timeout handling in an autonomous pentest platform.
-- [jpechaves/steam_api #197](https://github.com/jpechaves/steam_api/pull/197) — gemspec metadata and a bounded JSON dependency.
+- [zed-industries/gpui #716](https://github.com/zed-industries/gpui/pull/716) — reopen a window that straddles two displays on the display that holds most of its saved bounds (approved and merged 17 Dec 2026).
+- [redis/redis-rb #1421](https://github.com/redis/redis-rb/pull/1421) and [#1425](https://github.com/redis/redis-rb/pull/1425) — document that pub/sub needs a dedicated connection, with a subscriber example that waits for the subscription acknowledgement; bump redis-client to 0.32.0.
+- [jpechaves/steam_api #196](https://github.com/jpechaves/steam_api/pull/196) to [#199](https://github.com/jpechaves/steam_api/pull/199) and [#204](https://github.com/jpechaves/steam_api/pull/204) to [#208](https://github.com/jpechaves/steam_api/pull/208) — gemspec metadata, CLI parsing, error mapping, response parsing and malformed-payload hardening.
+- [BaaRai/ARTEX #1496](https://github.com/BaaRai/ARTEX/pull/1496), [#1497](https://github.com/BaaRai/ARTEX/pull/1497) and [#1579](https://github.com/BaaRai/ARTEX/pull/1579) — host scope normalization, sandbox timeout handling and OpenAI-compatible content chunk lists.
 - [erkamyaman/rust-anything #1541](https://github.com/erkamyaman/rust-anything/pull/1541) — analyzer fix for calls with a space before the parenthesis.
 
-Open now: [rails/importmap-rails #339](https://github.com/rails/importmap-rails/pull/339) (read every configured importmap path; 45 checks pass), [tokio-rs/bytes #881](https://github.com/tokio-rs/bytes/pull/881) (`Bytes::try_slice`) and [bkeepers/dotenv #554](https://github.com/bkeepers/dotenv/pull/554) (quoted values in command substitutions).
+Open now: five [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3ABindles+is%3Aopen) pull requests under review ([#1569](https://github.com/BaaRai/ARTEX/pull/1569) RTL logical CSS, [#1570](https://github.com/BaaRai/ARTEX/pull/1570) finding archive, [#1577](https://github.com/BaaRai/ARTEX/pull/1577) template goals, [#1580](https://github.com/BaaRai/ARTEX/pull/1580) lease holder summaries, [#1627](https://github.com/BaaRai/ARTEX/pull/1627) structured affected URLs; latest review fixes pushed 17 Dec 2026); [rails/importmap-rails #339](https://github.com/rails/importmap-rails/pull/339) (read every configured importmap path; 45 checks pass), [tokio-rs/bytes #881](https://github.com/tokio-rs/bytes/pull/881) (`Bytes::try_slice`), [sinatra/sinatra #2207](https://github.com/sinatra/sinatra/pull/2207) (allow any host when protection is disabled) and [bkeepers/dotenv #554](https://github.com/bkeepers/dotenv/pull/554) (quoted values in command substitutions).
 
 [All contributions](https://github.com/Bindles/contributions)
 
