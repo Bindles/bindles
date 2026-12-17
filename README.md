@@ -13,7 +13,7 @@ Backend and developer-tools engineer. I build web frameworks, authentication sys
 | **[Rust ports](https://github.com/Bindles/rust-ports)** | 111 Rust ports of Rails gems, Python packages and earlier crates, plus the Go auth port. Each new crate has a README, guide, how-and-why post, tests and CI. | [Live catalog](https://bindles-rust-ports-7k5h3q.freebuff.site/catalog) · 111 guides · 112 posts · [CI](https://github.com/Bindles/rust-ports/actions) |
 | **[Zeta](https://github.com/Bindles/zeta)** | The oh-my-zsh of PowerShell: 6 themes, 10 plugins, 20 prompt segments, a frecency jump, a Git Bash handoff and Windows Terminal integration. | [Project page](https://bindles.github.io/zeta/) · 51 checks on PowerShell 5.1 and 7 · 8 Rust tests · [CI](https://github.com/Bindles/zeta/actions) |
 | **[knuth-eye](https://github.com/Bindles/knuth-eye)** | Zero-dependency Node CLI that turns a CPU profile into a flamegraph and finds the critical 3% worth optimizing. | [Live demo](https://knuth-eye-x8hmgc.freebuff.site/demo/) · 55 tests on Node 22 and 24 · [CI](https://github.com/Bindles/knuth-eye/actions) |
-| **[Contributions](https://github.com/Bindles/contributions)** | Pull requests I send to open-source libraries I use, with checks and notes. | **152 merged** · 33 open (16 Dec 2026) · [record](https://github.com/Bindles/contributions/blob/main/CONTRIBUTIONS.md) |
+| **[Contributions](https://github.com/Bindles/contributions)** | Pull requests I send to open-source libraries I use, with checks and notes. | **162 merged** · 24 open (17 Dec 2026) · [record](https://github.com/Bindles/contributions/blob/main/CONTRIBUTIONS.md) |
 
 ## Rust ports
 
@@ -32,7 +32,7 @@ I send small fixes with tests to projects I use. Recent merged work:
 - [jpechaves/steam_api #197](https://github.com/jpechaves/steam_api/pull/197) — gemspec metadata and a bounded JSON dependency.
 - [erkamyaman/rust-anything #1541](https://github.com/erkamyaman/rust-anything/pull/1541) — analyzer fix for calls with a space before the parenthesis.
 
-Open now: [rails/importmap-rails #339](https://github.com/rails/importmap-rails/pull/339) (read every configured importmap path; 45 checks pass), [tokio-rs/bytes #881](https://github.com/tokio-rs/bytes/pull/881) (`Bytes::try_slice`) and [redis/redis-rb #1424](https://github.com/redis/redis-rb/pull/1424) (fork safety, timeouts and pub/sub errors).
+Open now: [rails/importmap-rails #339](https://github.com/rails/importmap-rails/pull/339) (read every configured importmap path; 45 checks pass), [tokio-rs/bytes #881](https://github.com/tokio-rs/bytes/pull/881) (`Bytes::try_slice`) and [bkeepers/dotenv #554](https://github.com/bkeepers/dotenv/pull/554) (quoted values in command substitutions).
 
 [All contributions](https://github.com/Bindles/contributions)
 
