@@ -25,9 +25,10 @@ My current experiment connects a visual programming workspace to Iron. A small R
 [Websites and writing](#websites-and-writing) ·
 [Skills](#skills) ·
 [Contribution record](#contribution-record) ·
-[Apps and tools](#apps-and-tools-bindlez-account) ·
+[Apps and tools (Bindles)](#apps-and-tools-bindles-account) ·
+[Apps and tools (bindlez)](#apps-and-tools-bindlez-account) ·
 [Games](#games-and-game-tools) · [Learning](#learning-and-practice) ·
-[Quality](#quality) · [Earlier work](#earlier-work-2023-to-2025)
+[Engineering checks](#engineering-checks) · [Earlier work](#earlier-work-2023-to-2025)
 
 ## Start here
 
@@ -231,6 +232,9 @@ switch and the map and site updates.
 | [railui 1.0 launch note](https://bindles.github.io/railui-1-0.html) | The 1.0 release and hot-reload story |
 | [Bufferx launch note](https://bindles.github.io/bufferx.html) | What Bufferx does today, what it never does, and what comes next |
 | [Bufferx live site](https://buffer.freebuff.site) | The public product page for the control room: Home, Drive, Network, Work, Recap and Fleet |
+| [Filex site](https://filex-9a9bz1.freebuff.site/) | The Filex project page: how the Windows workspace watches folders, warns before work goes missing and keeps files in place |
+| [Keyflow site](https://keyflow-qc9rul.freebuff.site/) | The Keyflow project page and blog, with the typing course app at [/app/](https://keyflow-qc9rul.freebuff.site/app/) |
+| [Trainer Companion app](https://trainer-companion-wjxl2c.freebuff.site) | The live web app for the offline-first Pokémon GO companion: collection, PvP ranks, raid parties and a three-hour plan |
 
 ## Skills
 
@@ -268,6 +272,14 @@ A few I would show first:
 - [erkamyaman/rust-anything #1541](https://github.com/erkamyaman/rust-anything/pull/1541), [#1784](https://github.com/erkamyaman/rust-anything/pull/1784) —
   two analyzer fixes, merged after review.
 
+## Apps and tools (`Bindles` account)
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Filex](https://github.com/Bindles/filex) | A local-first Windows workspace that watches your folders and warns before work goes missing. Your files stay where they are. | Rust, SQLite, GPUI |
+| [Keyflow](https://github.com/Bindles/keyflow) | A local-only typing course with 45 lessons, three tracks, adaptive review and a live finger guide. No account, no sync. | TypeScript, React |
+| [Trainer Companion](https://github.com/Bindles/trainer-companion) | An offline-first Pokémon GO companion for iOS, Android and web: appraisal scans, collection, PvP ranks, raid parties and plans. | TypeScript |
+
 ## Apps and tools (`bindlez` account)
 
 | Project | What it is | Stack |
@@ -289,6 +301,7 @@ A few I would show first:
 | [fairycodex](https://github.com/bindlez/fairycodex) | Fairy reroll odds for Black Desert Online |
 | [bdo-vision](https://github.com/bindlez/bdo-vision) | A craft planner and overlay for Black Desert Online |
 | [RaidHuddle](https://github.com/Bindles/raidhuddle) | Offline-first raid companion: IV calculator, league ranks, raid counters, evolution chains and a private party room. Final snapshot, prepared for retirement |
+| [Trainer Companion](https://github.com/Bindles/trainer-companion) | Offline-first Pokémon GO companion: appraisal scans, collection, PvP ranks, raid parties and a three-hour plan |
 
 ## Learning and practice
 
