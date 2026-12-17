@@ -328,9 +328,9 @@ and unfinished versions. Live pages are linked where they still run.
 | Project | What it is | Stack |
 |---|---|---|
 | [fancy-blog](https://github.com/Bindles/fancy-blog) | Rails 7 blog with PostgreSQL. | Ruby on Rails, PostgreSQL |
-| [superblog](https://github.com/Bindles/superblog) | Early Rails blog layout with Bootstrap and article pages. | Ruby on Rails, Bootstrap |
+| [superblog](https://github.com/Bindles/superblog) | Rails scaffold with Devise views and a Bootstrap layout. | Ruby on Rails, Bootstrap, Devise |
 | [adubb-blog-revive](https://github.com/Bindles/adubb-blog-revive) | Blog with Devise users and posts, revived from earlier Adubb blog versions. | Ruby on Rails, Devise |
-| [stockmaster](https://github.com/Bindles/stockmaster) | Early stock manager build. | Ruby on Rails |
+| [stockmaster](https://github.com/Bindles/stockmaster) | Rails scaffold with a placeholder home page. | Ruby on Rails |
 | [stockmaster-fv-final-ajax](https://github.com/Bindles/stockmaster-fv-final-ajax) | Stock portfolio with a ticker lookup and AJAX search results. | Ruby on Rails, AJAX |
 | [product-manager-vapes](https://github.com/Bindles/product-manager-vapes) | Vape product manager with categories and CRUD pages. | Ruby on Rails |
 | [pfetch-ql-final-turbo](https://github.com/Bindles/pfetch-ql-final-turbo) | Product manager that fetches live product prices. | Ruby on Rails, Turbo |
@@ -339,9 +339,9 @@ and unfinished versions. Live pages are linked where they still run.
 | [urban-royalty-html](https://github.com/Bindles/urban-royalty-html) | T-shirt shop landing page with a product grid and sizes ([live page](https://urban-royalty-html.vercel.app)). | HTML, Tailwind CSS |
 | [pro-wraps](https://github.com/Bindles/pro-wraps) | Car-wrap service landing page with services and advantages ([live page](https://pro-wraps.vercel.app)). | HTML, Tailwind CSS |
 | [burger-shop](https://github.com/Bindles/burger-shop) | Burger Bliss restaurant page with menu and deals ([live page](https://burger-shop-rho.vercel.app)). | HTML, Tailwind CSS, JavaScript |
-| [portfolio_soft](https://github.com/Bindles/portfolio_soft) | Soft portfolio page with skills, LeetCode, GitHub and project sections. | HTML, Tailwind CSS |
+| [portfolio_soft](https://github.com/Bindles/portfolio_soft) | Personal portfolio page with skills, LeetCode, GitHub, product, project and contact sections. | HTML, Tailwind CSS |
 | [instag-phoenix](https://github.com/Bindles/instag-phoenix) | Instagram clone. | Elixir, Phoenix |
-| [pokedex-svelte](https://github.com/Bindles/pokedex-svelte) | Svelte Pokédex with generation pages and a data export. | Svelte, TypeScript |
+| [pokedex-svelte](https://github.com/Bindles/pokedex-svelte) | Svelte page that lists 151 Pokémon from PokeAPI and sample generation data. | Svelte, TypeScript |
 | [cool-products-vue](https://github.com/Bindles/cool-products-vue) | Vue product display with a review form and review list. | Vue, JavaScript |
 | [shopify-scraper-go](https://github.com/Bindles/shopify-scraper-go) | Command-line tool that downloads all products from a Shopify store as CSV. | Go |
 | [rails-htmx-2-phase2](https://github.com/Bindles/rails-htmx-2-phase2) | Rails and HTMX practice pages: posts and comments, sortable colours, and Pokémon lookups. | Ruby on Rails, HTMX |
