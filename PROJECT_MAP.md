@@ -40,7 +40,7 @@ in a minute, a way to run it, and tests.
 | **[iron](https://github.com/Bindles/iron)** | A web framework that takes Rails' conventions to Rust: `resources` routing, controllers with filters, an ActiveRecord-shaped ORM, migrations, ERB views, sessions and CSRF. A demo blog app runs with `cargo run -p blog`. Tests and doc examples cover the framework, ORM, auth, jobs and admin (the README records 3,971 tests and doc examples in 145 suites on 2026-12-14). | Rust, tokio, axum |
 | **[ironauth](https://github.com/Bindles/ironauth)** | Devise-shaped authentication for Go's `net/http`: Argon2id passwords, sessions, CSRF, password recovery, lockout, remember-me, magic links and two-factor. | Go |
 | **[zeta](https://github.com/Bindles/zeta)** | The oh-my-zsh of PowerShell, now 2.1.2 NOVA: 8 themes, 10 plugins, 20 prompt segments, gradient prompts, shell integration, a Git Bash handoff and a command deck. [v2.1.2](https://github.com/Bindles/zeta/releases/tag/v2.1.2). | PowerShell, Rust |
-| **[railui](https://github.com/Bindles/railui)** | Rails-like native desktop CRUD framework in Rust and GPUI: one schema gives SQLite tables, generated list/new/edit screens, a visual Studio and live screen reload. Linux, single-user 1.0. [v1.0.0](https://github.com/Bindles/railui/releases/tag/v1.0.0). | Rust, GPUI, SQLite |
+| **[railui](https://github.com/Bindles/railui)** | Rails-like native desktop CRUD framework in Rust and GPUI: one schema gives SQLite tables, generated screens, relations, soft delete and trash, weighted CJK search, Studio screen/schema editing with real table rename, and live screen reload. 170 tests; Linux, single-user 1.0 + post-1.0 waves. [Live site](https://railui-z11tqg.freebuff.site/) · [Live demo](https://railui-z11tqg.freebuff.site/demo) · [How & why](https://railui-z11tqg.freebuff.site/how-and-why) · [Blog](https://railui-z11tqg.freebuff.site/blog) · [v1.0.0](https://github.com/Bindles/railui/releases/tag/v1.0.0). | Rust, GPUI, SQLite |
 | **[knuth-eye](https://github.com/Bindles/knuth-eye)** | A CPU profile atlas: find the critical 3% of slow code, see the 97% coverage set, inspect hot lines and save a reproducible report bundle. [Live demo](https://knuth-eye-x8hmgc.freebuff.site/demo/). | JavaScript |
 
 Not public yet, in progress: **lyra-voice** (a voice SDK: push-to-talk, wake word,
@@ -229,8 +229,12 @@ switch and the map and site updates.
 | [FairyCodex](https://bindlez.github.io/fairycodex/) | The fairy reroll planner, running as a single page |
 | [BDO Vision demos](https://bindlez.github.io/bdo-vision/) | A gallery of the BDO Vision tools, with sample data |
 | [RaidHuddle project site](https://raidhuddle.freebuff.site/) | The project page for the offline raid companion: features, screenshots, architecture, data and licences |
-| [railui project page](https://bindles.github.io/railui.html) | The native CRUD framework in Rust and GPUI: what it does, screenshots and how 1.0 works |
-| [railui 1.0 launch note](https://bindles.github.io/railui-1-0.html) | The 1.0 release and hot-reload story |
+| [railui live site](https://railui-z11tqg.freebuff.site/) | The native CRUD framework in Rust and GPUI: features, live demo, screenshots, how and why, and field notes |
+| [railui live demo](https://railui-z11tqg.freebuff.site/demo) | Interactive browser simulation of the runtime and Studio: CRUD, relations, trash, weighted CJK search, grid edit, and schema dialogs |
+| [railui how and why](https://railui-z11tqg.freebuff.site/how-and-why) | Why railui is native, how codegen, SQLite, relations, trash, search, live reload, and Studio work, and where the limits are |
+| [railui field notes](https://railui-z11tqg.freebuff.site/blog) | Post-1.0 work log from 1.0 to relations, trash, and schema-editing Studio, with measurements and open limits |
+| [railui project page](https://bindles.github.io/railui.html) | GitHub Pages mirror of the project page: features, live demo embed, screenshots and status |
+| [railui 1.0 launch note](https://bindles.github.io/railui-1-0.html) | The 1.0 release, hot-reload story, and post-1.0 updates |
 | [Bufferx launch note](https://bindles.github.io/bufferx.html) | What Bufferx does today, what it never does, and what comes next |
 | [Bufferx live site](https://buffer.freebuff.site) | The public product page for the control room: Home, Drive, Network, Work, Recap and Fleet |
 | [Filex site](https://filex-9a9bz1.freebuff.site/) | The Filex project page: how the Windows workspace watches folders, warns before work goes missing and keeps files in place |
