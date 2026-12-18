@@ -23,7 +23,7 @@ I use one short checklist for every project that other people are meant to run o
 | [Iron](https://github.com/Bindles/iron) | 3,971 tests and doc examples in 145 suites (14 Dec 2026); site link check; audit and SBOM jobs | [CI](https://github.com/Bindles/iron/actions/workflows/ci.yml) · [supply chain](https://github.com/Bindles/iron/actions/workflows/supply-chain.yml) · [bench](https://github.com/Bindles/iron/actions/workflows/bench.yml) · [site links](https://github.com/Bindles/iron/actions/workflows/site-links.yml) |
 | [Ironauth](https://github.com/Bindles/ironauth) | `gofmt`, `go vet`, `go test ./...` and `go test -race ./...` | [test](https://github.com/Bindles/ironauth/actions/workflows/test.yml) |
 | [Rust ports](https://github.com/Bindles/rust-ports) | Site tests and link checks across 111 guides and 112 posts | [CI](https://github.com/Bindles/rust-ports/actions/workflows/ci.yml) |
-| [Zeta](https://github.com/Bindles/zeta) | 51 prompt, theme, plugin and bash parity checks on PowerShell 5.1 and 7; 8 Rust sensor tests | [CI](https://github.com/Bindles/zeta/actions/workflows/ci.yml) |
+| [Zeta](https://github.com/Bindles/zeta) | 86 prompt, theme, plugin, Bash parity and contrast checks on PowerShell 5.1 and 7; 8 Rust sensor tests | [CI](https://github.com/Bindles/zeta/actions/workflows/ci.yml) |
 | [knuth-eye](https://github.com/Bindles/knuth-eye) | 55 Node tests on Node 22 and 24 | [CI](https://github.com/Bindles/knuth-eye/actions/workflows/ci.yml) |
 
 The Rust ports also carry per-crate tests and CI; the site job checks the generated pages and links.
