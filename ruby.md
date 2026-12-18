@@ -30,9 +30,9 @@ identity and recovery notes.
 | [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths; include engine initializer paths | shared path normalization; missing-path, duplicate-pin, CLI pin/unpin, engine-initializer path, and packager update/remove checks; CI | open, 45 checks passing; PR description updated |
 | [565](https://github.com/rails/sprockets-rails/pull/565) | [#519](https://github.com/rails/sprockets-rails/issues/519) | `rails/sprockets-rails` | Warn when no asset resolver is configured | warning test; base control run; CI dependency and isolation fixes | open, 12 checks passing |
 | [627](https://github.com/rails/jbuilder/pull/627) | [#428](https://github.com/rails/jbuilder/issues/428) | `rails/jbuilder` | Document callable `key_format!` examples | standalone example produced `{"userId":1,"id":2}` | open, 25 checks passing |
-| [567](https://github.com/rails/sprockets-rails/pull/567) | [#496](https://github.com/rails/sprockets-rails/issues/496) | `rails/sprockets-rails` | Ignore inline source maps and `.map` paths in `SourcemappingUrlProcessor` | syntax checks; standalone regression harness (normal rewrite, inline data URI, webpack `sourceURL`); full suite not run locally | open, checks pending |
-| [568](https://github.com/rails/sprockets-rails/pull/568) | [#398](https://github.com/rails/sprockets-rails/issues/398) | `rails/sprockets-rails` | Clarify `config.assets.resolve_with` defaults | docs only; verified against railtie code; `git diff --check` | open, checks pending |
-| [340](https://github.com/rails/importmap-rails/pull/340) | [#286](https://github.com/rails/importmap-rails/issues/286) | `rails/importmap-rails` | Document importmap pin paths and package specifiers | docs only; `git diff --check` | open, checks pending |
+| [567](https://github.com/rails/sprockets-rails/pull/567) | [#496](https://github.com/rails/sprockets-rails/issues/496) | `rails/sprockets-rails` | Ignore inline source maps and `.map` paths in `SourcemappingUrlProcessor` | syntax checks; standalone regression harness (normal rewrite, inline data URI, webpack `sourceURL`); CI test-suite jobs | open, mergeable; 5 checks pass, 8 pre-existing base failures (same as #566) |
+| [568](https://github.com/rails/sprockets-rails/pull/568) | [#398](https://github.com/rails/sprockets-rails/issues/398) | `rails/sprockets-rails` | Clarify `config.assets.resolve_with` defaults | docs only; verified against railtie code; `git diff --check` | open, mergeable; 5 checks pass, 8 pre-existing base failures (same as #566) |
+| [340](https://github.com/rails/importmap-rails/pull/340) | [#286](https://github.com/rails/importmap-rails/issues/286) | `rails/importmap-rails` | Document importmap pin paths and package specifiers | docs only; `git diff --check` | open, clean; 45 checks passing |
 
 ## Notes on checks
 
@@ -62,11 +62,14 @@ identity and recovery notes.
   checks pass. The control PR #566 is closed.
 - Jbuilder: the README example was run directly and produces unchanged `id` plus camelized
   `userId`. All 25 checks pass.
-- Sprockets #496: a standalone harness checked the normal rewrite, an inline data URI source map,
-  and a webpack `sourceURL` containing `.map.js`; `ruby -c` passed on both changed Ruby files.
-  The full Sprockets test suite needs Bundler dependencies that are not installed locally.
+- Sprockets #496: a standalone harness using the changed processor checked the normal rewrite, an
+  inline data URI source map, and a webpack `sourceURL` containing `.map.js`; `ruby -c` passed on
+  both changed Ruby files. The 5 passing CI jobs ran the test suite; the 8 failing jobs fail during
+  `bundle lock` on base `master` too (same as control PR #566) because current `railties` requires
+  Ruby >= 3.3.5.
 - Sprockets #568 and importmap #340: documentation-only changes checked with `git diff --check`;
-  no tests were run.
+  no tests were run. PR #340 passed all 45 CI checks; PR #568's 8 failing jobs are the same base
+  failures as #567.
 
 ## Recoverable or preserved work
 
