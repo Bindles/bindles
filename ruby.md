@@ -1,50 +1,79 @@
 # Ruby and Rails contributions — December 2026
 
-Five upstream Ruby pull requests and three upstream Rails-ecosystem pull requests, one for each
-issue. Every commit is authored as `bindles <bindles@users.noreply.github.com>`.
+Status checked 18 December 2026. Nine Ruby pull requests (five open, two merged, two closed
+unmerged) and three Rails-ecosystem pull requests (all open). The original Ruby/Rails commits and
+the replacement once_cell PR use `bindles <bindles@users.noreply.github.com>`. Several older
+remote PR heads were force-pushed by another session with `bindlez@gmail.com`; those commits are
+still present, but their author email was not rewritten in this pass.
 
 ## Ruby batch
 
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
-| [2207](https://github.com/sinatra/sinatra/pull/2207) | [#2106](https://github.com/sinatra/sinatra/issues/2106) | `sinatra/sinatra` | Skip host authorization when protection is disabled | 16 tests, 33 assertions | open |
-| [10079](https://github.com/jekyll/jekyll/pull/10079) | [#9627](https://github.com/jekyll/jekyll/issues/9627) | `jekyll/jekyll` | Inject LiveReload into pages without a head tag | direct BodyProcessor check, 4 cases | open |
-| [725](https://github.com/meilisearch/meilisearch-ruby/pull/725) | [#703](https://github.com/meilisearch/meilisearch-ruby/issues/703) | `meilisearch/meilisearch-ruby` | Add `render_template` client method | 2 specs, HTTP stubs | open |
-| [726](https://github.com/meilisearch/meilisearch-ruby/pull/726) | [#707](https://github.com/meilisearch/meilisearch-ruby/issues/707) | `meilisearch/meilisearch-ruby` | Add foreign keys settings methods | 4 specs, HTTP stubs | open |
-| [1420](https://github.com/redis/redis-rb/pull/1420) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Make unsubscribe commands no-ops when not subscribed | focused split check; pub/sub tests updated | open |
+| [2207](https://github.com/sinatra/sinatra/pull/2207) | [#2106](https://github.com/sinatra/sinatra/issues/2106) | `sinatra/sinatra` | Allow any host when protection is disabled | initial commit: 16 tests, 33 assertions; review tests added | open, unstable; review feedback addressed, waiting re-review; no fork check-runs |
+| [10079](https://github.com/jekyll/jekyll/pull/10079) | [#9627](https://github.com/jekyll/jekyll/issues/9627) | `jekyll/jekyll` | Inject LiveReload into pages without a head tag | direct BodyProcessor check, 4 cases | open, blocked; waiting review; no fork check-runs |
+| [10080](https://github.com/jekyll/jekyll/pull/10080) | [#10012](https://github.com/jekyll/jekyll/issues/10012) | `jekyll/jekyll` | Stop using deprecated Gemfile platform names | 14 tests, 53 assertions; `bundle lock` check | open, blocked; waiting review; no fork check-runs |
+| [725](https://github.com/meilisearch/meilisearch-ruby/pull/725) | [#703](https://github.com/meilisearch/meilisearch-ruby/issues/703) | `meilisearch/meilisearch-ruby` | Add `render_template` client method | 2 specs, HTTP stubs | open, blocked; bot review comments addressed, waiting human review; one bot check passes |
+| [726](https://github.com/meilisearch/meilisearch-ruby/pull/726) | [#707](https://github.com/meilisearch/meilisearch-ruby/issues/707) | `meilisearch/meilisearch-ruby` | Add foreign keys settings methods | 4 specs, HTTP stubs | open, blocked; bot comments addressed, waiting human review; one bot check passes |
+| [1420](https://github.com/redis/redis-rb/pull/1420) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Make unsubscribe commands no-ops when not subscribed | focused split check; pub/sub tests updated | **closed unmerged**; author closed after reviewer said it hid a pool misconfiguration and changed behavior; replaced by #1421 |
+| [1421](https://github.com/redis/redis-rb/pull/1421) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Document that pub/sub needs a dedicated connection | docs only; reviewer feedback addressed | **merged** 17 Dec 2026 |
+| [1424](https://github.com/redis/redis-rb/pull/1424) | — | `redis/redis-rb` | Fork safety, timeout classes, pub/sub errors, command gaps, database tracking | focused protocol/command/connection/database checks; 5 commits | **closed unmerged**; maintainer asked for separate issues and one PR per issue; work preserved on fork branch `audit-2026-12` at `3e98fe8` |
+| [1425](https://github.com/redis/redis-rb/pull/1425) | [#1422](https://github.com/redis/redis-rb/issues/1422) | `redis/redis-rb` | Bump `redis-client` to 0.32.0 | tested against standalone, sentinel and cluster in PR body | **merged** 17 Dec 2026; 55 checks passing |
 
 ## Rails batch
 
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
-| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths | shared path normalization; missing-path, duplicate-pin, CLI pin/unpin, and packager update/remove checks | open, 45 checks passing |
+| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths; include engine initializer paths | shared path normalization; missing-path, duplicate-pin, CLI pin/unpin, engine-initializer path, and packager update/remove checks; CI | open, 45 checks passing; PR description updated |
 | [565](https://github.com/rails/sprockets-rails/pull/565) | [#519](https://github.com/rails/sprockets-rails/issues/519) | `rails/sprockets-rails` | Warn when no asset resolver is configured | warning test; base control run; CI dependency and isolation fixes | open, 12 checks passing |
 | [627](https://github.com/rails/jbuilder/pull/627) | [#428](https://github.com/rails/jbuilder/issues/428) | `rails/jbuilder` | Document callable `key_format!` examples | standalone example produced `{"userId":1,"id":2}` | open, 25 checks passing |
 
 ## Notes on checks
 
 - Sinatra: `test/host_authorization_test.rb` passed with the local `rack-protection` and
-  `sinatra-contrib` load paths.
+  `sinatra-contrib` load paths on the first commit. The review added CHANGELOG and README notes,
+  plus a test for `protection, except: ...`. Ruby was not installed on the reviewer machine, so
+  the current head was not run locally; no fork CI checks appeared.
 - Jekyll: a direct `BodyProcessor` check passed for a normal head, a header-only page, an uppercase
-  body close, and a page with no body tag. The repository tests were added, but the full Jekyll test
-  bundle was not installed locally.
-- Meilisearch: both specs stub the HTTP calls. No Meilisearch server was available locally. The
-  render-template payload follows the documented object schema, and its sample uses the
-  documentation key `post_render_template_1`.
-- Redis: a focused local check confirmed the unsubscribe no-op and that block-less subscribe still
-  raises. The existing pub/sub tests were updated, but the full suite needs a Redis server, which is
-  not available locally.
-- Importmap: standalone checks cover the default-first path helper, reading two files, and updating
-  or removing a pin in the file that defines it. The command tests boot a dummy Rails app and need
-  the full test bundle; Nokogiri cannot build locally, so CI ran them. All 45 checks pass.
+  body close, and a page with no body tag. The full Jekyll test bundle was not installed locally.
+  PR #10080 ran `test/test_new_command.rb` with 14 tests and 53 assertions and checked a generated
+  site with `bundle lock`.
+- Meilisearch: both specs stub the HTTP calls. No Meilisearch server was available locally.
+  Render-template payloads follow the documented object schema and use the key
+  `post_render_template_1`. Bot findings were addressed; human review is still pending.
+- Redis: focused local checks confirmed unsubscribe no-ops, block-less subscribe errors, timeout
+  and pub/sub behavior, commands, and database tracking. PR #1425 was verified with Ruby 4.0.6,
+  Redis 8.12.2, standalone, replica + 3 sentinels, and a 6-node cluster. The full cluster suite
+  still needs a live three-primary cluster.
+- Importmap: standalone checks cover the default-first path helper, reading two files, updating
+  or removing a pin in the file that defines it, and missing optional/default paths. The command
+  path now boots the Rails application so paths added by engine/railtie initializers are included;
+  `test/dummy/lib/dummy_importmap_engine.rb` adds a test path and `test/commands_test.rb` verifies
+  `packages` reads it. All 45 CI checks pass. The local branch is older than the green fork head;
+  the fork head contains the fixed test and all review changes.
 - Sprockets: a no-change control PR showed 8 of the 9 failing jobs also fail on `master`.
   The PR pins JSON below 3 for Sprockets 3, loads `logger` before ActiveSupport, fixes the
   `BroadcastLogger` test, and uses a per-test memory cache with separate asset prefixes. All 12
-  checks pass.
+  checks pass. The control PR #566 is closed.
 - Jbuilder: the README example was run directly and produces unchanged `id` plus camelized
-  `userId`.
+  `userId`. All 25 checks pass.
+
+## Recoverable or preserved work
+
+- **once_cell #301** (opened 18 Dec 2026): replacement for #300, which was self-closed and cannot
+  be reopened because its branch was recreated. The preserved README-only commit was pushed with
+  the required author email on branch `docs/no-std-readme-recovered`. Its Rust CI job fails the
+  known base `sync_once_cell::reentrant_init` test; the library tests pass.
+- **Redis #1424**: all five commits remain on `Bindles/redis-rb` branch `audit-2026-12` at
+  `3e98fe8`. Splitting them into per-issue PRs is possible but was not started.
+- **Sinatra extra branch**: `Bindles/sinatra` branch `bindles/sinatra-http-origin-spec` at
+  `51e94e7e` adds one RSpec case for `allow_if` on requests without an Origin. It has no PR, and
+  its commit uses `bindles2@gmail.com`, so it would need an author fix before submission.
+- **Rust local clones**: every local contribution branch was compared with its PR/fork branch.
+  Where SHAs differed, the fork head contained the same content or later review changes; no unique
+  unpushed local commits were found.
 
 ## AI disclosure
 
-Meilisearch permits AI-assisted contributions when they are disclosed. Every PR names the code,
-tests, and documentation written with AI assistance.
+Meilisearch permits AI-assisted contributions when they are disclosed. Every Ruby and Rails PR
+names the code, tests, and documentation written with AI assistance.
