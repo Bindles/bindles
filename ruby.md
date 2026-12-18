@@ -1,16 +1,19 @@
 # Ruby and Rails contributions — December 2026
 
 Status checked 18 December 2026. Nine Ruby pull requests (five open, two merged, two closed
-unmerged) and three Rails-ecosystem pull requests (all open). The original Ruby/Rails commits and
-the replacement once_cell PR use `bindles <bindles@users.noreply.github.com>`. Several older
-remote PR heads were force-pushed by another session with `bindlez@gmail.com`; those commits are
-still present, but their author email was not rewritten in this pass.
+unmerged) and three Rails-ecosystem pull requests (all open). Every Ruby and Rails PR description
+now states AI assistance; missing disclosures were added on 18 December.
+
+The local commits and replacement once_cell PR use `bindles <bindles@users.noreply.github.com>`.
+Several older remote PR heads were force-pushed with `bindlez@gmail.com`; the commits are present,
+but their author email was not rewritten in this audit. See [README.md](README.md) for the full
+identity and recovery notes.
 
 ## Ruby batch
 
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
-| [2207](https://github.com/sinatra/sinatra/pull/2207) | [#2106](https://github.com/sinatra/sinatra/issues/2106) | `sinatra/sinatra` | Allow any host when protection is disabled | initial commit: 16 tests, 33 assertions; review tests added | open, unstable; review feedback addressed, waiting re-review; no fork check-runs |
+| [2207](https://github.com/sinatra/sinatra/pull/2207) | [#2106](https://github.com/sinatra/sinatra/issues/2106) | `sinatra/sinatra` | Allow any host when protection is disabled | 17 runs, 35 assertions | open, unstable; review feedback addressed, waiting re-review; no fork check-runs |
 | [10079](https://github.com/jekyll/jekyll/pull/10079) | [#9627](https://github.com/jekyll/jekyll/issues/9627) | `jekyll/jekyll` | Inject LiveReload into pages without a head tag | direct BodyProcessor check, 4 cases | open, blocked; waiting review; no fork check-runs |
 | [10080](https://github.com/jekyll/jekyll/pull/10080) | [#10012](https://github.com/jekyll/jekyll/issues/10012) | `jekyll/jekyll` | Stop using deprecated Gemfile platform names | 14 tests, 53 assertions; `bundle lock` check | open, blocked; waiting review; no fork check-runs |
 | [725](https://github.com/meilisearch/meilisearch-ruby/pull/725) | [#703](https://github.com/meilisearch/meilisearch-ruby/issues/703) | `meilisearch/meilisearch-ruby` | Add `render_template` client method | 2 specs, HTTP stubs | open, blocked; bot review comments addressed, waiting human review; one bot check passes |
@@ -30,10 +33,9 @@ still present, but their author email was not rewritten in this pass.
 
 ## Notes on checks
 
-- Sinatra: `test/host_authorization_test.rb` passed with the local `rack-protection` and
-  `sinatra-contrib` load paths on the first commit. The review added CHANGELOG and README notes,
-  plus a test for `protection, except: ...`. Ruby was not installed on the reviewer machine, so
-  the current head was not run locally; no fork CI checks appeared.
+- Sinatra: `test/host_authorization_test.rb` passed with 17 runs and 35 assertions. The review
+  added CHANGELOG and README notes, plus a test for `protection, except: ...`. No fork CI checks
+  appeared.
 - Jekyll: a direct `BodyProcessor` check passed for a normal head, a header-only page, an uppercase
   body close, and a page with no body tag. The full Jekyll test bundle was not installed locally.
   PR #10080 ran `test/test_new_command.rb` with 14 tests and 53 assertions and checked a generated
@@ -47,7 +49,7 @@ still present, but their author email was not rewritten in this pass.
   still needs a live three-primary cluster.
 - Importmap: standalone checks cover the default-first path helper, reading two files, updating
   or removing a pin in the file that defines it, and missing optional/default paths. The command
-  path now boots the Rails application so paths added by engine/railtie initializers are included;
+  path boots the Rails application so paths added by engine/railtie initializers are included;
   `test/dummy/lib/dummy_importmap_engine.rb` adds a test path and `test/commands_test.rb` verifies
   `packages` reads it. All 45 CI checks pass. The local branch is older than the green fork head;
   the fork head contains the fixed test and all review changes.
@@ -60,20 +62,15 @@ still present, but their author email was not rewritten in this pass.
 
 ## Recoverable or preserved work
 
-- **once_cell #301** (opened 18 Dec 2026): replacement for #300, which was self-closed and cannot
-  be reopened because its branch was recreated. The preserved README-only commit was pushed with
-  the required author email on branch `docs/no-std-readme-recovered`. Its Rust CI job fails the
-  known base `sync_once_cell::reentrant_init` test; the library tests pass.
 - **Redis #1424**: all five commits remain on `Bindles/redis-rb` branch `audit-2026-12` at
   `3e98fe8`. Splitting them into per-issue PRs is possible but was not started.
 - **Sinatra extra branch**: `Bindles/sinatra` branch `bindles/sinatra-http-origin-spec` at
   `51e94e7e` adds one RSpec case for `allow_if` on requests without an Origin. It has no PR, and
   its commit uses `bindles2@gmail.com`, so it would need an author fix before submission.
-- **Rust local clones**: every local contribution branch was compared with its PR/fork branch.
-  Where SHAs differed, the fork head contained the same content or later review changes; no unique
-  unpushed local commits were found.
+- The once_cell #301 recovery and Rust local-clone check are in
+  [README.md](README.md#recovered-or-preserved-work-18-dec-audit).
 
 ## AI disclosure
 
-Meilisearch permits AI-assisted contributions when they are disclosed. Every Ruby and Rails PR
-names the code, tests, and documentation written with AI assistance.
+All nine Ruby PR descriptions and all three Rails PR descriptions state AI assistance. Missing
+disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also updated.
