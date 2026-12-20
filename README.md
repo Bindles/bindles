@@ -1,8 +1,8 @@
 # Upstream contributions — December 2026
 
-Status checked 18 December 2026. The Rust batch contains twenty-four upstream pull requests:
-five open, seven merged, and twelve closed unmerged, including one replacement PR for a
-self-closed PR. It also contains one scoped major design contribution. The twelve Ruby pull
+Status checked 20 December 2026 for Ruby and Rails, and 18 December 2026 for Rust. The Rust
+batch contains twenty-four upstream pull requests: five open, seven merged, and twelve closed
+unmerged, including one replacement PR for a self-closed PR. It also contains one scoped major design contribution. The twelve Ruby pull
 requests (eight open, two merged, two closed unmerged) and six Rails-ecosystem pull requests
 (four open, two merged) are recorded in [ruby.md](ruby.md).
 

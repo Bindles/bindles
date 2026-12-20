@@ -15,7 +15,7 @@ identity and recovery notes.
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
 | [2207](https://github.com/sinatra/sinatra/pull/2207) | [#2106](https://github.com/sinatra/sinatra/issues/2106) | `sinatra/sinatra` | Allow any host when protection is disabled | 17 runs, 35 assertions | open, unstable; review feedback addressed, waiting re-review; no fork check-runs |
-| [2215](https://github.com/sinatra/sinatra/pull/2215) | [#2208](https://github.com/sinatra/sinatra/issues/2208) | `sinatra/sinatra` | Disable legacy XSS filter by default in `XSSHeader` | 15 specs, 0 failures; syntax check | open, mergeable; unstable; no fork check-runs |
+| [2215](https://github.com/sinatra/sinatra/pull/2215) | [#2208](https://github.com/sinatra/sinatra/issues/2208) | `sinatra/sinatra` | Disable legacy XSS filter by default in `XSSHeader` | 15 examples, 0 failures; syntax check | open, mergeable; unstable; no fork check-runs |
 | [10079](https://github.com/jekyll/jekyll/pull/10079) | [#9627](https://github.com/jekyll/jekyll/issues/9627) | `jekyll/jekyll` | Inject LiveReload into pages without a head tag | direct BodyProcessor check, 4 cases | open, blocked; waiting review; no fork check-runs |
 | [10080](https://github.com/jekyll/jekyll/pull/10080) | [#10012](https://github.com/jekyll/jekyll/issues/10012) | `jekyll/jekyll` | Stop using deprecated Gemfile platform names | 14 tests, 53 assertions; `bundle lock` check | open, blocked; waiting review; no fork check-runs |
 | [10096](https://github.com/jekyll/jekyll/pull/10096) | [#9638](https://github.com/jekyll/jekyll/issues/9638) | `jekyll/jekyll` | Document local test dependencies and common issues | docs only; source/generated docs sync check; `git diff --check` | open, blocked; waiting review; no fork check-runs |
@@ -25,7 +25,7 @@ identity and recovery notes.
 | [1421](https://github.com/redis/redis-rb/pull/1421) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Document that pub/sub needs a dedicated connection | docs only; reviewer feedback addressed | **merged** 17 Dec 2026 |
 | [1424](https://github.com/redis/redis-rb/pull/1424) | — | `redis/redis-rb` | Fork safety, timeout classes, pub/sub errors, command gaps, database tracking | focused protocol/command/connection/database checks; 5 commits | **closed unmerged**; maintainer asked for separate issues and one PR per issue; work preserved on fork branch `audit-2026-12` at `3e98fe8` |
 | [1425](https://github.com/redis/redis-rb/pull/1425) | [#1422](https://github.com/redis/redis-rb/issues/1422) | `redis/redis-rb` | Bump `redis-client` to 0.32.0 | tested against standalone, sentinel and cluster in PR body | **merged** 17 Dec 2026; 55 checks passing |
-| [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo | 35 tests, 56 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
+| [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo | 36 tests, 59 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 
 ## Rails batch
 
@@ -77,9 +77,9 @@ identity and recovery notes.
 - Sinatra #2208: `bundle exec rspec spec/lib/rack/protection/xss_header_spec.rb` in `rack-protection`
   passed with 15 examples and 0 failures; `ruby -c` passed on the changed file. The default header
   is now `0`, while `xss_mode: :block` keeps `1; mode=block`.
-- Rake #364: `test/test_rake_file_utils.rb` passed with 35 tests and 56 assertions; `ruby -c`
-  passed on `lib/rake/file_utils.rb`. Verbose `sh` output now shows `> path` for string `out:`
-  values and `>> path` for append-mode arrays.
+- Rake #364: `test/test_rake_file_utils.rb` passed with 36 tests and 59 assertions; `ruby -c`
+  passed on `lib/rake/file_utils.rb`. Verbose `sh` output and command failure messages now show
+  `> path` for string `out:` values and `>> path` for append-mode arrays.
 - Jekyll #9638: documentation-only change; verified `.github/CONTRIBUTING.markdown` and generated
   `docs/_docs/contributing.md` match; `git diff --check` passed. No tests were run.
 
