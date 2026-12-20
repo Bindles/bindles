@@ -1,7 +1,7 @@
 # Ruby and Rails contributions — December 2026
 
-Status checked 20 December 2026. Fifteen Ruby pull requests (eleven open, two merged, two closed
-unmerged) and six Rails-ecosystem pull requests (four open, two merged). Every Ruby and Rails PR
+Status checked 20 December 2026. Fifteen Ruby pull requests (ten open, two merged, three closed
+unmerged) and seven Rails-ecosystem pull requests (five open, two merged). Every Ruby and Rails PR
 description states AI assistance; missing disclosures were added on 18 December, and the new PRs
 include disclosures.
 
@@ -28,7 +28,7 @@ identity and recovery notes.
 | [1424](https://github.com/redis/redis-rb/pull/1424) | — | `redis/redis-rb` | Fork safety, timeout classes, pub/sub errors, command gaps, database tracking | focused protocol/command/connection/database checks; 5 commits | **closed unmerged**; maintainer asked for separate issues and one PR per issue; work preserved on fork branch `audit-2026-12` at `3e98fe8` |
 | [1425](https://github.com/redis/redis-rb/pull/1425) | [#1422](https://github.com/redis/redis-rb/issues/1422) | `redis/redis-rb` | Bump `redis-client` to 0.32.0 | tested against standalone, sentinel and cluster in PR body | **merged** 17 Dec 2026; 55 checks passing |
 | [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo | 36 tests, 59 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
-| [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
+| [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | **closed unmerged**; duplicate of open PR #794 |
 
 ## Rails batch
 
@@ -40,6 +40,7 @@ identity and recovery notes.
 | [567](https://github.com/rails/sprockets-rails/pull/567) | [#496](https://github.com/rails/sprockets-rails/issues/496) | `rails/sprockets-rails` | Ignore inline source maps and `.map` paths in `SourcemappingUrlProcessor` | syntax checks; standalone regression harness (normal rewrite, inline data URI, webpack `sourceURL`); CI test-suite jobs | open, mergeable; 5 checks pass, 8 pre-existing base failures (same as #566) |
 | [568](https://github.com/rails/sprockets-rails/pull/568) | [#398](https://github.com/rails/sprockets-rails/issues/398) | `rails/sprockets-rails` | Clarify `config.assets.resolve_with` defaults | docs only; verified against railtie code; `git diff --check` | **merged** 18 Dec 2026; 5 checks passing, 8 pre-existing base failures (same as #566) |
 | [340](https://github.com/rails/importmap-rails/pull/340) | [#286](https://github.com/rails/importmap-rails/issues/286) | `rails/importmap-rails` | Document importmap pin paths and package specifiers | docs only; `git diff --check` | **merged** 18 Dec 2026; 45 checks passing |
+| [294](https://github.com/rails/propshaft/pull/294) | [#257](https://github.com/rails/propshaft/issues/257) | `rails/propshaft` | Resolve absolute and protocol-relative `sourceMappingURL` URLs | focused new tests (2 runs, 6 assertions); full file 12 runs, 34 assertions, 1 pre-existing CRLF failure; syntax check | open, mergeable; clean; no fork check-runs |
 
 ## Notes on checks
 
@@ -88,9 +89,15 @@ identity and recovery notes.
 - Sinatra #1869: `test/request_test.rb` passed with 21 runs and 249 assertions; `ruby -c` passed
   on `lib/sinatra/base.rb`. The new test checks a Rack 3.1+ `Rack::BadRequest` multipart error and
   is skipped on Rack 3.0.
-- Rake #501: `test/test_rake_file_utils.rb` passed with 34 tests and 55 assertions; `ruby -c`
-  passed on `lib/rake/file_utils.rb`. Command arguments and environment values with whitespace are
-  quoted in `sh` output; single-string shell commands stay unchanged.
+- Rake #501: PR #800 was closed because issue #501 already has open PR #794. Before closing,
+  `test/test_rake_file_utils.rb` passed with 34 tests and 55 assertions and `ruby -c` passed on
+  `lib/rake/file_utils.rb`; the branch `fix-sh-quote-spaces` is preserved on the fork.
+- Propshaft #257: focused tests for absolute JS/CSS and protocol-relative source maps passed
+  (2 runs, 6 assertions); `ruby -c` passed on `lib/propshaft/compiler/source_mapping_urls.rb`,
+  and `git diff --check` passed. The full test file had 12 runs, 34 assertions, and 1 failure: an
+  existing Windows CRLF mismatch in the unrelated `sourceless.css` comment test that failed
+  before this change. Local runs used installed Rails 8.1.4.1 with temporary Bundler/action_cable
+  test stubs because Gemfile.lock pins Rails 8.1.3 and lacks the Windows platform.
 - Jekyll #8091: documentation-only change; parsed `docs/_data/tutorials.yml` and confirmed
   `cache-api` is listed and `docs/_tutorials/cache-api.md` exists; `git diff --check` passed. No
   tests were run.
@@ -107,6 +114,6 @@ identity and recovery notes.
 
 ## AI disclosure
 
-All fifteen Ruby PR descriptions and all six Rails PR descriptions state AI assistance. Missing
+All fifteen Ruby PR descriptions and all seven Rails PR descriptions state AI assistance. Missing
 disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also updated.
-New PRs #2215, #799, #10096, #2216, #10097, and #800 include disclosures.
+New PRs #2215, #799, #10096, #2216, #10097, #800, and #294 include disclosures.
