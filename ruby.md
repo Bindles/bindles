@@ -1,8 +1,9 @@
 # Ruby and Rails contributions — December 2026
 
-Status checked 18 December 2026. Nine Ruby pull requests (five open, two merged, two closed
-unmerged) and six Rails-ecosystem pull requests (all open). Every Ruby and Rails PR description
-now states AI assistance; missing disclosures were added on 18 December.
+Status checked 20 December 2026. Twelve Ruby pull requests (eight open, two merged, two closed
+unmerged) and six Rails-ecosystem pull requests (four open, two merged). Every Ruby and Rails PR
+description states AI assistance; missing disclosures were added on 18 December, and the new PRs
+include disclosures.
 
 The local commits and replacement once_cell PR use `bindles <bindles@users.noreply.github.com>`.
 Several older remote PR heads were force-pushed with `bindlez@gmail.com`; the commits are present,
@@ -14,25 +15,28 @@ identity and recovery notes.
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
 | [2207](https://github.com/sinatra/sinatra/pull/2207) | [#2106](https://github.com/sinatra/sinatra/issues/2106) | `sinatra/sinatra` | Allow any host when protection is disabled | 17 runs, 35 assertions | open, unstable; review feedback addressed, waiting re-review; no fork check-runs |
+| [2215](https://github.com/sinatra/sinatra/pull/2215) | [#2208](https://github.com/sinatra/sinatra/issues/2208) | `sinatra/sinatra` | Disable legacy XSS filter by default in `XSSHeader` | 15 specs, 0 failures; syntax check | open, mergeable; unstable; no fork check-runs |
 | [10079](https://github.com/jekyll/jekyll/pull/10079) | [#9627](https://github.com/jekyll/jekyll/issues/9627) | `jekyll/jekyll` | Inject LiveReload into pages without a head tag | direct BodyProcessor check, 4 cases | open, blocked; waiting review; no fork check-runs |
 | [10080](https://github.com/jekyll/jekyll/pull/10080) | [#10012](https://github.com/jekyll/jekyll/issues/10012) | `jekyll/jekyll` | Stop using deprecated Gemfile platform names | 14 tests, 53 assertions; `bundle lock` check | open, blocked; waiting review; no fork check-runs |
+| [10096](https://github.com/jekyll/jekyll/pull/10096) | [#9638](https://github.com/jekyll/jekyll/issues/9638) | `jekyll/jekyll` | Document local test dependencies and common issues | docs only; source/generated docs sync check; `git diff --check` | open, blocked; waiting review; no fork check-runs |
 | [725](https://github.com/meilisearch/meilisearch-ruby/pull/725) | [#703](https://github.com/meilisearch/meilisearch-ruby/issues/703) | `meilisearch/meilisearch-ruby` | Add `render_template` client method | 2 specs, HTTP stubs | open, blocked; bot review comments addressed, waiting human review; one bot check passes |
 | [726](https://github.com/meilisearch/meilisearch-ruby/pull/726) | [#707](https://github.com/meilisearch/meilisearch-ruby/issues/707) | `meilisearch/meilisearch-ruby` | Add foreign keys settings methods | 4 specs, HTTP stubs | open, blocked; bot comments addressed, waiting human review; one bot check passes |
 | [1420](https://github.com/redis/redis-rb/pull/1420) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Make unsubscribe commands no-ops when not subscribed | focused split check; pub/sub tests updated | **closed unmerged**; author closed after reviewer said it hid a pool misconfiguration and changed behavior; replaced by #1421 |
 | [1421](https://github.com/redis/redis-rb/pull/1421) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Document that pub/sub needs a dedicated connection | docs only; reviewer feedback addressed | **merged** 17 Dec 2026 |
 | [1424](https://github.com/redis/redis-rb/pull/1424) | — | `redis/redis-rb` | Fork safety, timeout classes, pub/sub errors, command gaps, database tracking | focused protocol/command/connection/database checks; 5 commits | **closed unmerged**; maintainer asked for separate issues and one PR per issue; work preserved on fork branch `audit-2026-12` at `3e98fe8` |
 | [1425](https://github.com/redis/redis-rb/pull/1425) | [#1422](https://github.com/redis/redis-rb/issues/1422) | `redis/redis-rb` | Bump `redis-client` to 0.32.0 | tested against standalone, sentinel and cluster in PR body | **merged** 17 Dec 2026; 55 checks passing |
+| [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo | 35 tests, 56 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 
 ## Rails batch
 
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
-| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths; include engine initializer paths | shared path normalization; missing-path, duplicate-pin, CLI pin/unpin, engine-initializer path, and packager update/remove checks; CI | open, 45 checks passing; PR description updated |
+| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths; include engine initializer paths | shared path normalization; missing-path, duplicate-pin, CLI pin/unpin, engine-initializer path, and packager update/remove checks; CI | open, 45 checks passing; PR description updated; branch has conflicts with base |
 | [565](https://github.com/rails/sprockets-rails/pull/565) | [#519](https://github.com/rails/sprockets-rails/issues/519) | `rails/sprockets-rails` | Warn when no asset resolver is configured | warning test; base control run; CI dependency and isolation fixes | open, 12 checks passing |
 | [627](https://github.com/rails/jbuilder/pull/627) | [#428](https://github.com/rails/jbuilder/issues/428) | `rails/jbuilder` | Document callable `key_format!` examples | standalone example produced `{"userId":1,"id":2}` | open, 25 checks passing |
 | [567](https://github.com/rails/sprockets-rails/pull/567) | [#496](https://github.com/rails/sprockets-rails/issues/496) | `rails/sprockets-rails` | Ignore inline source maps and `.map` paths in `SourcemappingUrlProcessor` | syntax checks; standalone regression harness (normal rewrite, inline data URI, webpack `sourceURL`); CI test-suite jobs | open, mergeable; 5 checks pass, 8 pre-existing base failures (same as #566) |
-| [568](https://github.com/rails/sprockets-rails/pull/568) | [#398](https://github.com/rails/sprockets-rails/issues/398) | `rails/sprockets-rails` | Clarify `config.assets.resolve_with` defaults | docs only; verified against railtie code; `git diff --check` | open, mergeable; 5 checks pass, 8 pre-existing base failures (same as #566) |
-| [340](https://github.com/rails/importmap-rails/pull/340) | [#286](https://github.com/rails/importmap-rails/issues/286) | `rails/importmap-rails` | Document importmap pin paths and package specifiers | docs only; `git diff --check` | open, clean; 45 checks passing |
+| [568](https://github.com/rails/sprockets-rails/pull/568) | [#398](https://github.com/rails/sprockets-rails/issues/398) | `rails/sprockets-rails` | Clarify `config.assets.resolve_with` defaults | docs only; verified against railtie code; `git diff --check` | **merged** 18 Dec 2026; 5 checks passing, 8 pre-existing base failures (same as #566) |
+| [340](https://github.com/rails/importmap-rails/pull/340) | [#286](https://github.com/rails/importmap-rails/issues/286) | `rails/importmap-rails` | Document importmap pin paths and package specifiers | docs only; `git diff --check` | **merged** 18 Dec 2026; 45 checks passing |
 
 ## Notes on checks
 
@@ -68,8 +72,16 @@ identity and recovery notes.
   `bundle lock` on base `master` too (same as control PR #566) because current `railties` requires
   Ruby >= 3.3.5.
 - Sprockets #568 and importmap #340: documentation-only changes checked with `git diff --check`;
-  no tests were run. PR #340 passed all 45 CI checks; PR #568's 8 failing jobs are the same base
-  failures as #567.
+  no tests were run. Both were merged on 18 Dec 2026. PR #340 passed all 45 CI checks; PR
+  #568's 8 failing jobs are the same base failures as #567.
+- Sinatra #2208: `bundle exec rspec spec/lib/rack/protection/xss_header_spec.rb` in `rack-protection`
+  passed with 15 examples and 0 failures; `ruby -c` passed on the changed file. The default header
+  is now `0`, while `xss_mode: :block` keeps `1; mode=block`.
+- Rake #364: `test/test_rake_file_utils.rb` passed with 35 tests and 56 assertions; `ruby -c`
+  passed on `lib/rake/file_utils.rb`. Verbose `sh` output now shows `> path` for string `out:`
+  values and `>> path` for append-mode arrays.
+- Jekyll #9638: documentation-only change; verified `.github/CONTRIBUTING.markdown` and generated
+  `docs/_docs/contributing.md` match; `git diff --check` passed. No tests were run.
 
 ## Recoverable or preserved work
 
@@ -83,5 +95,6 @@ identity and recovery notes.
 
 ## AI disclosure
 
-All nine Ruby PR descriptions and all six Rails PR descriptions state AI assistance. Missing
+All twelve Ruby PR descriptions and all six Rails PR descriptions state AI assistance. Missing
 disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also updated.
+New PRs #2215, #799, and #10096 include disclosures.
