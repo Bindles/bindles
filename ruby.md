@@ -1,6 +1,6 @@
 # Ruby and Rails contributions — December 2026
 
-Status checked 20 December 2026. Twelve Ruby pull requests (eight open, two merged, two closed
+Status checked 20 December 2026. Fifteen Ruby pull requests (eleven open, two merged, two closed
 unmerged) and six Rails-ecosystem pull requests (four open, two merged). Every Ruby and Rails PR
 description states AI assistance; missing disclosures were added on 18 December, and the new PRs
 include disclosures.
@@ -16,9 +16,11 @@ identity and recovery notes.
 | --- | --- | --- | --- | --- | --- |
 | [2207](https://github.com/sinatra/sinatra/pull/2207) | [#2106](https://github.com/sinatra/sinatra/issues/2106) | `sinatra/sinatra` | Allow any host when protection is disabled | 17 runs, 35 assertions | open, unstable; review feedback addressed, waiting re-review; no fork check-runs |
 | [2215](https://github.com/sinatra/sinatra/pull/2215) | [#2208](https://github.com/sinatra/sinatra/issues/2208) | `sinatra/sinatra` | Disable legacy XSS filter by default in `XSSHeader` | 15 examples, 0 failures; syntax check | open, mergeable; unstable; no fork check-runs |
+| [2216](https://github.com/sinatra/sinatra/pull/2216) | [#1869](https://github.com/sinatra/sinatra/issues/1869) | `sinatra/sinatra` | Convert Rack 3.1 `Rack::BadRequest` errors to `Sinatra::BadRequest` | 21 runs, 249 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 | [10079](https://github.com/jekyll/jekyll/pull/10079) | [#9627](https://github.com/jekyll/jekyll/issues/9627) | `jekyll/jekyll` | Inject LiveReload into pages without a head tag | direct BodyProcessor check, 4 cases | open, blocked; waiting review; no fork check-runs |
 | [10080](https://github.com/jekyll/jekyll/pull/10080) | [#10012](https://github.com/jekyll/jekyll/issues/10012) | `jekyll/jekyll` | Stop using deprecated Gemfile platform names | 14 tests, 53 assertions; `bundle lock` check | open, blocked; waiting review; no fork check-runs |
 | [10096](https://github.com/jekyll/jekyll/pull/10096) | [#9638](https://github.com/jekyll/jekyll/issues/9638) | `jekyll/jekyll` | Document local test dependencies and common issues | docs only; source/generated docs sync check; `git diff --check` | open, blocked; waiting review; no fork check-runs |
+| [10097](https://github.com/jekyll/jekyll/pull/10097) | [#8091](https://github.com/jekyll/jekyll/issues/8091) | `jekyll/jekyll` | Add the Cache API tutorial to the tutorials menu | docs only; YAML and file check; `git diff --check` | open, mergeable; blocked; waiting review; no fork check-runs |
 | [725](https://github.com/meilisearch/meilisearch-ruby/pull/725) | [#703](https://github.com/meilisearch/meilisearch-ruby/issues/703) | `meilisearch/meilisearch-ruby` | Add `render_template` client method | 2 specs, HTTP stubs | open, blocked; bot review comments addressed, waiting human review; one bot check passes |
 | [726](https://github.com/meilisearch/meilisearch-ruby/pull/726) | [#707](https://github.com/meilisearch/meilisearch-ruby/issues/707) | `meilisearch/meilisearch-ruby` | Add foreign keys settings methods | 4 specs, HTTP stubs | open, blocked; bot comments addressed, waiting human review; one bot check passes |
 | [1420](https://github.com/redis/redis-rb/pull/1420) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Make unsubscribe commands no-ops when not subscribed | focused split check; pub/sub tests updated | **closed unmerged**; author closed after reviewer said it hid a pool misconfiguration and changed behavior; replaced by #1421 |
@@ -26,6 +28,7 @@ identity and recovery notes.
 | [1424](https://github.com/redis/redis-rb/pull/1424) | — | `redis/redis-rb` | Fork safety, timeout classes, pub/sub errors, command gaps, database tracking | focused protocol/command/connection/database checks; 5 commits | **closed unmerged**; maintainer asked for separate issues and one PR per issue; work preserved on fork branch `audit-2026-12` at `3e98fe8` |
 | [1425](https://github.com/redis/redis-rb/pull/1425) | [#1422](https://github.com/redis/redis-rb/issues/1422) | `redis/redis-rb` | Bump `redis-client` to 0.32.0 | tested against standalone, sentinel and cluster in PR body | **merged** 17 Dec 2026; 55 checks passing |
 | [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo | 36 tests, 59 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
+| [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 
 ## Rails batch
 
@@ -82,6 +85,15 @@ identity and recovery notes.
   `> path` for string `out:` values and `>> path` for append-mode arrays.
 - Jekyll #9638: documentation-only change; verified `.github/CONTRIBUTING.markdown` and generated
   `docs/_docs/contributing.md` match; `git diff --check` passed. No tests were run.
+- Sinatra #1869: `test/request_test.rb` passed with 21 runs and 249 assertions; `ruby -c` passed
+  on `lib/sinatra/base.rb`. The new test checks a Rack 3.1+ `Rack::BadRequest` multipart error and
+  is skipped on Rack 3.0.
+- Rake #501: `test/test_rake_file_utils.rb` passed with 34 tests and 55 assertions; `ruby -c`
+  passed on `lib/rake/file_utils.rb`. Command arguments and environment values with whitespace are
+  quoted in `sh` output; single-string shell commands stay unchanged.
+- Jekyll #8091: documentation-only change; parsed `docs/_data/tutorials.yml` and confirmed
+  `cache-api` is listed and `docs/_tutorials/cache-api.md` exists; `git diff --check` passed. No
+  tests were run.
 
 ## Recoverable or preserved work
 
@@ -95,6 +107,6 @@ identity and recovery notes.
 
 ## AI disclosure
 
-All twelve Ruby PR descriptions and all six Rails PR descriptions state AI assistance. Missing
+All fifteen Ruby PR descriptions and all six Rails PR descriptions state AI assistance. Missing
 disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also updated.
-New PRs #2215, #799, and #10096 include disclosures.
+New PRs #2215, #799, #10096, #2216, #10097, and #800 include disclosures.
