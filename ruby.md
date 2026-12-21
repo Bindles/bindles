@@ -32,7 +32,7 @@ identity and recovery notes.
 | [1438](https://github.com/redis/redis-rb/pull/1438) | [#1428](https://github.com/redis/redis-rb/issues/1428) | `redis/redis-rb` | Translate subscription socket errors, use cluster error translator, add `SubscribedClient#connected?` | subscription errors 5 runs, 9 assertions; cluster mapping 1 run, 1 assertion; RuboCop clean | open, mergeable, clean; bot finding addressed; no fork check-runs |
 | [1439](https://github.com/redis/redis-rb/pull/1439) | [#1429](https://github.com/redis/redis-rb/issues/1429) | `redis/redis-rb` | Accept splatted keys in `zunionstore`, `zinterstore`, and `zdiffstore` | zset store tests 2 runs, 22 assertions | open, mergeable, clean; no fork check-runs |
 | [1440](https://github.com/redis/redis-rb/pull/1440) | [#1430](https://github.com/redis/redis-rb/issues/1430) | `redis/redis-rb` | Add `Redis#lpos` and documented `Redis::Distributed#lpos` | lpos 1 run, 8 assertions; distributed lists 30 runs, 68 assertions; RuboCop clean | open, mergeable, clean; bot finding addressed; no fork check-runs |
-| [1441](https://github.com/redis/redis-rb/pull/1441) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Track selected database and default typed keyspace subscriptions to it | selected-db tests 33 runs, 151 assertions under RESP3/RESP2; pipelining 33 runs, 77 assertions; transactions 30 runs, 50 assertions; cluster reply-block test 1/1; RuboCop clean | open, mergeable, clean; bot findings addressed; no fork check-runs |
+| [1441](https://github.com/redis/redis-rb/pull/1441) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Track selected database and default typed keyspace subscriptions to it | selected-db tests 35 runs, 158 assertions under RESP3/RESP2; pipelining 33 runs, 77 assertions; transactions 30 runs, 50 assertions; cluster reply-block test 1/1; RuboCop clean | open, mergeable, clean; bot findings addressed; no fork check-runs |
 | [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo, including `err:`, `2>&1`, and integer append modes | 43 tests, 66 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 | [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | **closed unmerged**; duplicate of open PR #794 |
 
@@ -70,11 +70,12 @@ identity and recovery notes.
   assertions; #1437 passes timeout mapping 2/10, transactions 31/52, and distributed transactions
   18/40 under RESP3 and RESP2; #1438 passes subscription errors 5/9 and cluster mapping 1/1; #1439
   passes zset store tests 2/22; #1440 passes lpos 1/8 and distributed lists 30/68; #1441 passes
-  selected-db tests 33/151, pipelining 33/77, transactions 30/50, and standalone cluster
+  selected-db tests 35/158, pipelining 33/77, transactions 30/50, and standalone cluster
   reply-block test 1/1 under RESP3 and RESP2. RuboCop is clean on changed files. The latest #1441
   review fixes bind batch selections to the executing socket, share raw transaction state across
-  pipeline boundaries, order synthesized EXEC selections by command, and skip converters after
-  deferred pipeline errors. Earlier WSL runs
+  pipeline boundaries, order synthesized EXEC selections by command, skip converters after
+  deferred pipeline errors, preserve raw transactions across non-aborting errors, and stage
+  pipeline bookkeeping before reply converters run. Earlier WSL runs
   passed full `test:redis` (1159–1172 runs, 3 skips) and live-cluster command files (35 runs, 196
   assertions). Bot review findings were addressed and replied to; all fork PRs still need
   maintainer CI approval. PR #1425 was verified with Ruby 4.0.6, Redis 8.12.2, standalone,
