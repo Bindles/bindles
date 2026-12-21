@@ -1,6 +1,6 @@
 # Ruby and Rails contributions — December 2026
 
-Status checked 21 December 2026. Twenty-one Ruby pull requests (sixteen open, two merged, three
+Status checked 21 December 2026. Twenty-two Ruby pull requests (sixteen open, two merged, four
 closed unmerged) and seven Rails-ecosystem pull requests (five open, two merged). Every Ruby and
 Rails PR description states AI assistance; missing disclosures were added on 18 December, and
 the new PRs include disclosures.
@@ -27,12 +27,13 @@ identity and recovery notes.
 | [1421](https://github.com/redis/redis-rb/pull/1421) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Document that pub/sub needs a dedicated connection | docs only; reviewer feedback addressed | **merged** 17 Dec 2026 |
 | [1424](https://github.com/redis/redis-rb/pull/1424) | — | `redis/redis-rb` | Fork safety, timeout classes, pub/sub errors, command gaps, database tracking | focused protocol/command/connection/database checks; 5 commits | **closed unmerged**; maintainer asked for separate issues and one PR per issue; work split into #1436–#1441 and preserved on fork branch `audit-2026-12` at `3e98fe8` |
 | [1425](https://github.com/redis/redis-rb/pull/1425) | [#1422](https://github.com/redis/redis-rb/issues/1422) | `redis/redis-rb` | Bump `redis-client` to 0.32.0 | tested against standalone, sentinel and cluster in PR body | **merged** 17 Dec 2026; 55 checks passing |
-| [1436](https://github.com/redis/redis-rb/pull/1436) | [#1426](https://github.com/redis/redis-rb/issues/1426) | `redis/redis-rb` | Pass `inherit_socket` to transport config and support Sentinel | inherit-socket tests 2 runs, 8 assertions | open, mergeable, clean; no fork check-runs |
-| [1437](https://github.com/redis/redis-rb/pull/1437) | [#1427](https://github.com/redis/redis-rb/issues/1427) | `redis/redis-rb` | Map all redis-client timeout errors to `Redis::TimeoutError`; preserve timeout through `watch` cleanup | timeout mapping 2 runs, 10 assertions; transactions 31 runs, 52 assertions under RESP3/RESP2; distributed transactions 18 runs, 40 assertions; RuboCop clean | open, mergeable, clean; bot findings addressed; no fork check-runs |
-| [1438](https://github.com/redis/redis-rb/pull/1438) | [#1428](https://github.com/redis/redis-rb/issues/1428) | `redis/redis-rb` | Translate subscription socket errors, use cluster error translator, add `SubscribedClient#connected?` | subscription errors 5 runs, 9 assertions; cluster mapping 1 run, 1 assertion; RuboCop clean | open, mergeable, clean; bot finding addressed; no fork check-runs |
+| [1436](https://github.com/redis/redis-rb/pull/1436) | [#1426](https://github.com/redis/redis-rb/issues/1426) | `redis/redis-rb` | Pass `inherit_socket` to transport config and support Sentinel | internals `inherit_socket` tests 2 runs, 8 assertions; RuboCop clean | open, mergeable, clean; maintainer simplification addressed; no fork check-runs |
+| [1437](https://github.com/redis/redis-rb/pull/1437) | [#1427](https://github.com/redis/redis-rb/issues/1427) | `redis/redis-rb` | Map all redis-client timeout errors to `Redis::TimeoutError`; preserve timeout through `watch` cleanup | timeout mapping 1 run, 8 assertions; transactions 32 runs, 54 assertions; distributed transactions 18 runs, 40 assertions; RuboCop clean | open, mergeable, clean; bot findings and maintainer feedback addressed; no fork check-runs |
+| [1438](https://github.com/redis/redis-rb/pull/1438) | [#1428](https://github.com/redis/redis-rb/issues/1428) | `redis/redis-rb` | Translate subscription socket errors, use cluster error translator, add `SubscribedClient#connected?` | subscription error and `connected?` tests 4 runs, 6 assertions; publish/subscribe 18 runs, 51 assertions (excluding shell-dependent timeout test); RuboCop clean | open, mergeable, clean; bot finding and maintainer feedback addressed; no fork check-runs |
 | [1439](https://github.com/redis/redis-rb/pull/1439) | [#1429](https://github.com/redis/redis-rb/issues/1429) | `redis/redis-rb` | Accept splatted keys in `zunionstore`, `zinterstore`, and `zdiffstore` | zset store tests 2 runs, 22 assertions | open, mergeable, clean; no fork check-runs |
 | [1440](https://github.com/redis/redis-rb/pull/1440) | [#1430](https://github.com/redis/redis-rb/issues/1430) | `redis/redis-rb` | Add `Redis#lpos` and documented `Redis::Distributed#lpos` | lpos 1 run, 8 assertions; distributed lists 30 runs, 68 assertions; RuboCop clean | open, mergeable, clean; bot finding addressed; no fork check-runs |
-| [1441](https://github.com/redis/redis-rb/pull/1441) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Track selected database and default typed keyspace subscriptions to it | selected-db tests 48 runs, 215 assertions under RESP3/RESP2; pipelining 34 runs, 79 assertions; transactions 33 runs, 56 assertions; cluster reply-block tests 4 runs, 5 assertions; RuboCop clean | open, mergeable, clean; bot findings addressed; no fork check-runs |
+| [1441](https://github.com/redis/redis-rb/pull/1441) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Track selected database and default typed keyspace subscriptions to it | selected-db tests 48 runs, 215 assertions under RESP3/RESP2; pipelining 34 runs, 79 assertions; transactions 33 runs, 56 assertions; cluster reply-block tests 4 runs, 5 assertions; RuboCop clean | **closed unmerged** 21 Dec 2026; maintainer said SELECT tracking was deliberately removed in 5.0 for core-path risk, narrowed #1431 to typed helper defaults; replaced by #1442 |
+| [1442](https://github.com/redis/redis-rb/pull/1442) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Default typed keyspace subscriptions to the client's configured database | manager tests 48 runs, 206 assertions; keyspace notification tests 10 runs, 40 assertions; focused new tests 2 runs, 20 assertions; RuboCop clean | open, mergeable, clean; Codex review completed with no findings; waiting human review; no fork check-runs |
 | [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo, including `err:`, `2>&1`, and integer append modes | 43 tests, 66 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 | [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | **closed unmerged**; duplicate of open PR #794 |
 
@@ -66,9 +67,11 @@ identity and recovery notes.
   on both branches. Render-template payloads follow the documented object schema and use the key
   `post_render_template_1`; the doc comment notes `/render-template` is stable in 1.60 and earlier
   versions need `renderRoute`. Bot findings were addressed; human review is still pending.
-- Redis: the closed #1424 work was split into #1436–#1441, one issue per PR. #1436 passes 2 runs/8
-  assertions; #1437 passes timeout mapping 2/10, transactions 31/52, and distributed transactions
-  18/40 under RESP3 and RESP2; #1438 passes subscription errors 5/9 and cluster mapping 1/1; #1439
+- Redis: the closed #1424 work was split into #1436–#1441, one issue per PR; #1441 was then closed
+  unmerged and replaced by #1442. #1436 passes internals `inherit_socket` tests 2/8; #1437 passes
+  timeout mapping 1/8, transactions 32/54, and distributed transactions 18/40; #1438 passes
+  subscription error and `connected?` tests 4/6 and publish/subscribe 18/51 (excluding the
+  pre-existing shell-dependent `test_subscribe_past_a_timeout`); #1439
   passes zset store tests 2/22; #1440 passes lpos 1/8 and distributed lists 30/68; #1441 passes
   selected-db tests 48/215, pipelining 34/79, transactions 33/56, and standalone cluster
   reply-block tests 4/5; cluster tests do not need a live cluster. RuboCop is clean on changed files. The latest #1441
@@ -89,10 +92,15 @@ identity and recovery notes.
   the cluster class even when `nodes:` is omitted.
   Earlier WSL runs
   passed full `test:redis` (1159–1172 runs, 3 skips) and live-cluster command files (35 runs, 196
-  assertions). Bot review findings were addressed and replied to; all fork PRs still need
+  assertions). Bot review findings were addressed and replied to; maintainer feedback on #1436–#1438
+  was addressed in 801a440, 48e4753, and 3ab8768 and replied to; all fork PRs still need
   maintainer CI approval. PR #1425 was verified with Ruby 4.0.6, Redis 8.12.2, standalone,
   replica + 3 sentinels, and a 6-node cluster. The full cluster suite still needs a live
-  three-primary cluster.
+  three-primary cluster. PR #1441 was closed unmerged on 21 December after the maintainer narrowed
+  #1431 to the typed subscription helper defaults and asked to leave SELECT tracking and CHANGELOG
+  changes out. Replacement PR #1442 touches only `lib/redis/keyspace_notifications/manager.rb` and its tests;
+  manager tests pass 48 runs/206 assertions, keyspace notification tests 10 runs/40 assertions, focused
+  tests 2 runs/20 assertions, and RuboCop is clean.
 - Importmap: standalone checks cover the default-first path helper, reading two files, updating
   or removing a pin in the file that defines it, and missing optional/default paths. The command
   path boots the Rails application so paths added by engine/railtie initializers are included;
@@ -149,7 +157,7 @@ identity and recovery notes.
 ## Recoverable or preserved work
 
 - **Redis #1424**: all five commits remain on `Bindles/redis-rb` branch `audit-2026-12` at
-  `3e98fe8`; its work has been split into open PRs #1436–#1441.
+  `3e98fe8`; its work has been split into open PRs #1436–#1440 and replacement #1442.
 - **Sinatra extra branch**: `Bindles/sinatra` branch `bindles/sinatra-http-origin-spec` at
   `51e94e7e` adds one RSpec case for `allow_if` on requests without an Origin. It has no PR, and
   its commit uses `bindles2@gmail.com`, so it would need an author fix before submission.
@@ -158,7 +166,7 @@ identity and recovery notes.
 
 ## AI disclosure
 
-All twenty-one Ruby PR descriptions and all seven Rails PR descriptions state AI assistance.
+All twenty-two Ruby PR descriptions and all seven Rails PR descriptions state AI assistance.
 Missing disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also
-updated. New PRs #2215, #799, #10096, #2216, #10097, #800, #294, and #1436–#1441 include
+updated. New PRs #2215, #799, #10096, #2216, #10097, #800, #294, and #1436–#1442 include
 disclosures.
