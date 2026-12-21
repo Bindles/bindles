@@ -1,7 +1,7 @@
 # Ruby and Rails contributions — December 2026
 
-Status checked 21 December 2026. Twenty-two Ruby pull requests (sixteen open, two merged, four
-closed unmerged) and seven Rails-ecosystem pull requests (five open, two merged). Every Ruby and
+Status checked 21 December 2026. Twenty-five Ruby pull requests (nineteen open, two merged, four
+closed unmerged) and fourteen Rails-ecosystem pull requests (twelve open, two merged). Every Ruby and
 Rails PR description states AI assistance; missing disclosures were added on 18 December, and
 the new PRs include disclosures.
 
@@ -36,6 +36,9 @@ identity and recovery notes.
 | [1442](https://github.com/redis/redis-rb/pull/1442) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Default typed keyspace subscriptions to the client's configured database | manager tests 48 runs, 206 assertions; keyspace notification tests 10 runs, 40 assertions; focused new tests 2 runs, 20 assertions; RuboCop clean | open, mergeable, clean; Codex review completed with no findings; waiting human review; no fork check-runs |
 | [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo, including `err:`, `2>&1`, and integer append modes | 43 tests, 66 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 | [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | **closed unmerged**; duplicate of open PR #794 |
+| [2217](https://github.com/sinatra/sinatra/pull/2217) | [#2011](https://github.com/sinatra/sinatra/issues/2011) | `sinatra/sinatra` | Support `Forwarded` header in `Rack::Protection::IPSpoofing` | IPSpoofing spec 13 examples, 0 failures; syntax check | open, mergeable; AI disclosure |
+| [735](https://github.com/meilisearch/meilisearch-ruby/pull/735) | [#694](https://github.com/meilisearch/meilisearch-ruby/issues/694) | `meilisearch/meilisearch-ruby` | Document search limit behavior with client-side filtering | docs only; `ruby -c`; RuboCop clean; `git diff --check` | open, mergeable; docs only; AI disclosure |
+| [1443](https://github.com/redis/redis-rb/pull/1443) | [#955](https://github.com/redis/redis-rb/issues/955) | `redis/redis-rb` | Support `unwatch` in cluster mode | mock-cluster check 2 runs, 4 assertions; RuboCop clean; syntax check | open, mergeable, clean; waiting review; no fork check-runs |
 
 ## Rails batch
 
@@ -48,6 +51,13 @@ identity and recovery notes.
 | [568](https://github.com/rails/sprockets-rails/pull/568) | [#398](https://github.com/rails/sprockets-rails/issues/398) | `rails/sprockets-rails` | Clarify `config.assets.resolve_with` defaults | docs only; verified against railtie code; `git diff --check` | **merged** 18 Dec 2026; 5 checks passing, 8 pre-existing base failures (same as #566) |
 | [340](https://github.com/rails/importmap-rails/pull/340) | [#286](https://github.com/rails/importmap-rails/issues/286) | `rails/importmap-rails` | Document importmap pin paths and package specifiers | docs only; `git diff --check` | **merged** 18 Dec 2026; 45 checks passing |
 | [294](https://github.com/rails/propshaft/pull/294) | [#257](https://github.com/rails/propshaft/issues/257) | `rails/propshaft` | Resolve absolute and protocol-relative `sourceMappingURL` URLs, including nested paths and query/fragment suffixes | source-map tests 16 runs, 42 assertions (1 pre-existing Windows CRLF failure); `load_path_test` 12 runs, 18 assertions; syntax check | open, mergeable, clean; 16/16 checks pass |
+| [342](https://github.com/rails/importmap-rails/pull/342) | [#319](https://github.com/rails/importmap-rails/issues/319) | `rails/importmap-rails` | Sanitize leading `#` in vendored package filenames | packager 20 runs, 36 assertions; importmap 40 runs, 147 assertions (1 pre-existing Windows integrity failure) | open, mergeable; 45 checks reported; AI disclosure |
+| [343](https://github.com/rails/importmap-rails/pull/343) | [#293](https://github.com/rails/importmap-rails/issues/293) | `rails/importmap-rails` | Detect outdated versions for specific file pins and CDN URL pins | npm 18 runs, 50 assertions; `git diff --check` | open, mergeable; 45 checks reported; AI disclosure |
+| [344](https://github.com/rails/importmap-rails/pull/344) | [#276](https://github.com/rails/importmap-rails/issues/276) | `rails/importmap-rails` | Reject dot-relative pin paths and name missing pins in warnings | importmap 41 runs, 157 assertions (1 pre-existing Windows integrity failure); `git diff --check` | open, mergeable; 45 checks reported; AI disclosure |
+| [569](https://github.com/rails/sprockets-rails/pull/569) | [#548](https://github.com/rails/sprockets-rails/issues/548) | `rails/sprockets-rails` | Treat non-precompiled assets as not found for asset resolvers | helper tests 105 runs, 632 assertions; `git diff --check` | open, mergeable; 13 checks reported; AI disclosure |
+| [570](https://github.com/rails/sprockets-rails/pull/570) | [#512](https://github.com/rails/sprockets-rails/issues/512) | `rails/sprockets-rails` | Register asset URL postprocessor after config initializers | railtie tests 29 runs, 111 assertions (2 unrelated Windows `/dev/null` errors); `git diff --check` | open, mergeable; 13 checks reported; AI disclosure |
+| [628](https://github.com/rails/jbuilder/pull/628) | [#454](https://github.com/rails/jbuilder/issues/454) | `rails/jbuilder` | Strip UTF-8 BOM from jbuilder templates | template tests 41 runs, 96 assertions; `git diff --check` | open, mergeable; 25 checks reported; AI disclosure |
+| [629](https://github.com/rails/jbuilder/pull/629) | [#493](https://github.com/rails/jbuilder/issues/493) | `rails/jbuilder` | Add regression tests for serializing classes | jbuilder 81 runs, 130 assertions; template 41 runs, 96 assertions; `git diff --check` | open, mergeable; 25 checks reported; AI disclosure |
 
 ## Notes on checks
 
@@ -153,6 +163,10 @@ identity and recovery notes.
 - Jekyll #8091: parsed tutorial front matter and `docs/_data/tutorials.yml`; the refreshed Cache
   API tutorial matches current cache behavior, and `test/test_tutorials_data.rb` passed 2 runs/20
   assertions. `git diff --check` passed. The full Jekyll suite was not run locally.
+- New 21 Dec batch: #342–#344 (importmap-rails), #569–#570 (sprockets-rails), #628–#629 (jbuilder),
+  #2217 (sinatra #2011), #735 (meilisearch-ruby docs), and #1443 (redis-rb cluster unwatch) are open
+  and each PR body has an AI disclosure. Sinatra #2196 already has open PR #2195, so #2011 is the
+  replacement issue. No live Redis Cluster was available; #1443 was checked with a mock cluster.
 
 ## Recoverable or preserved work
 
@@ -166,7 +180,7 @@ identity and recovery notes.
 
 ## AI disclosure
 
-All twenty-two Ruby PR descriptions and all seven Rails PR descriptions state AI assistance.
+All twenty-five Ruby PR descriptions and all fourteen Rails PR descriptions state AI assistance.
 Missing disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also
-updated. New PRs #2215, #799, #10096, #2216, #10097, #800, #294, and #1436–#1442 include
-disclosures.
+updated. New PRs #2215, #799, #10096, #2216, #10097, #800, #294, #1436–#1443, #342–#344,
+#569–#570, #628–#629, #2217, and #735 include disclosures.
