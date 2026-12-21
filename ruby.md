@@ -77,8 +77,9 @@ identity and recovery notes.
   deferred pipeline errors, preserve raw transactions across non-aborting errors, stage
   pipeline bookkeeping before reply converters run, honor a duplicate URL database, expose the
   completed batch database to converters, track immediate RESET replies in transactions, track
-  standalone MULTI RESET from actual replies, snapshot mutable raw and staged SELECT arguments, and
-  forward cluster block-form transactions. Earlier WSL runs
+  standalone MULTI RESET from actual replies, snapshot mutable raw and staged SELECT arguments,
+  forward cluster block-form transactions, and rebuild staged commands on a protocol fallback retry.
+  Earlier WSL runs
   passed full `test:redis` (1159–1172 runs, 3 skips) and live-cluster command files (35 runs, 196
   assertions). Bot review findings were addressed and replied to; all fork PRs still need
   maintainer CI approval. PR #1425 was verified with Ruby 4.0.6, Redis 8.12.2, standalone,
