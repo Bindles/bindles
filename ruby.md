@@ -1,9 +1,9 @@
 # Ruby and Rails contributions — December 2026
 
-Status checked 20 December 2026. Fifteen Ruby pull requests (ten open, two merged, three closed
-unmerged) and seven Rails-ecosystem pull requests (five open, two merged). Every Ruby and Rails PR
-description states AI assistance; missing disclosures were added on 18 December, and the new PRs
-include disclosures.
+Status checked 21 December 2026. Twenty-one Ruby pull requests (sixteen open, two merged, three
+closed unmerged) and seven Rails-ecosystem pull requests (five open, two merged). Every Ruby and
+Rails PR description states AI assistance; missing disclosures were added on 18 December, and
+the new PRs include disclosures.
 
 The local commits and replacement once_cell PR use `bindles <bindles@users.noreply.github.com>`.
 Several older remote PR heads were force-pushed with `bindlez@gmail.com`; the commits are present,
@@ -16,60 +16,85 @@ identity and recovery notes.
 | --- | --- | --- | --- | --- | --- |
 | [2207](https://github.com/sinatra/sinatra/pull/2207) | [#2106](https://github.com/sinatra/sinatra/issues/2106) | `sinatra/sinatra` | Allow any host when protection is disabled | 17 runs, 35 assertions | open, unstable; review feedback addressed, waiting re-review; no fork check-runs |
 | [2215](https://github.com/sinatra/sinatra/pull/2215) | [#2208](https://github.com/sinatra/sinatra/issues/2208) | `sinatra/sinatra` | Disable legacy XSS filter by default in `XSSHeader` | 15 examples, 0 failures; syntax check | open, mergeable; unstable; no fork check-runs |
-| [2216](https://github.com/sinatra/sinatra/pull/2216) | [#1869](https://github.com/sinatra/sinatra/issues/1869) | `sinatra/sinatra` | Convert Rack 3.1 `Rack::BadRequest` errors to `Sinatra::BadRequest` | 21 runs, 249 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
+| [2216](https://github.com/sinatra/sinatra/pull/2216) | [#1869](https://github.com/sinatra/sinatra/issues/1869) | `sinatra/sinatra` | Convert Rack 3.1 `Rack::BadRequest` errors to `Sinatra::BadRequest` | request tests 21/249; routing tests 121/404; 2 existing skips; syntax check | open, mergeable; unstable; no fork check-runs |
 | [10079](https://github.com/jekyll/jekyll/pull/10079) | [#9627](https://github.com/jekyll/jekyll/issues/9627) | `jekyll/jekyll` | Inject LiveReload into pages without a head tag | direct BodyProcessor check, 4 cases | open, blocked; waiting review; no fork check-runs |
 | [10080](https://github.com/jekyll/jekyll/pull/10080) | [#10012](https://github.com/jekyll/jekyll/issues/10012) | `jekyll/jekyll` | Stop using deprecated Gemfile platform names | 14 tests, 53 assertions; `bundle lock` check | open, blocked; waiting review; no fork check-runs |
 | [10096](https://github.com/jekyll/jekyll/pull/10096) | [#9638](https://github.com/jekyll/jekyll/issues/9638) | `jekyll/jekyll` | Document local test dependencies and common issues | docs only; source/generated docs sync check; `git diff --check` | open, blocked; waiting review; no fork check-runs |
-| [10097](https://github.com/jekyll/jekyll/pull/10097) | [#8091](https://github.com/jekyll/jekyll/issues/8091) | `jekyll/jekyll` | Add the Cache API tutorial to the tutorials menu | docs only; YAML and file check; `git diff --check` | open, mergeable; blocked; waiting review; no fork check-runs |
-| [725](https://github.com/meilisearch/meilisearch-ruby/pull/725) | [#703](https://github.com/meilisearch/meilisearch-ruby/issues/703) | `meilisearch/meilisearch-ruby` | Add `render_template` client method | 2 specs, HTTP stubs | open, blocked; bot review comments addressed, waiting human review; one bot check passes |
-| [726](https://github.com/meilisearch/meilisearch-ruby/pull/726) | [#707](https://github.com/meilisearch/meilisearch-ruby/issues/707) | `meilisearch/meilisearch-ruby` | Add foreign keys settings methods | 4 specs, HTTP stubs | open, blocked; bot comments addressed, waiting human review; one bot check passes |
+| [10097](https://github.com/jekyll/jekyll/pull/10097) | [#8091](https://github.com/jekyll/jekyll/issues/8091) | `jekyll/jekyll` | Add the Cache API tutorial to the menu and refresh it against current `Jekyll::Cache` | tutorial data test 2 runs, 20 assertions; YAML/front matter and cache behavior checks; `git diff --check` | open, mergeable; blocked; waiting review; no fork check-runs |
+| [725](https://github.com/meilisearch/meilisearch-ruby/pull/725) | [#703](https://github.com/meilisearch/meilisearch-ruby/issues/703) | `meilisearch/meilisearch-ruby` | Add `render_template` client method | HTTP-stub and live-server specs (4 examples); RuboCop clean | open, mergeable; blocked; bot review comments addressed, waiting human review; 1 check passes |
+| [726](https://github.com/meilisearch/meilisearch-ruby/pull/726) | [#707](https://github.com/meilisearch/meilisearch-ruby/issues/707) | `meilisearch/meilisearch-ruby` | Add foreign keys settings methods | live-server specs (8 examples); related settings 84 examples pass; RuboCop clean | open, mergeable; blocked; bot comments addressed, waiting human review; 1 check skipped |
 | [1420](https://github.com/redis/redis-rb/pull/1420) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Make unsubscribe commands no-ops when not subscribed | focused split check; pub/sub tests updated | **closed unmerged**; author closed after reviewer said it hid a pool misconfiguration and changed behavior; replaced by #1421 |
 | [1421](https://github.com/redis/redis-rb/pull/1421) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Document that pub/sub needs a dedicated connection | docs only; reviewer feedback addressed | **merged** 17 Dec 2026 |
-| [1424](https://github.com/redis/redis-rb/pull/1424) | — | `redis/redis-rb` | Fork safety, timeout classes, pub/sub errors, command gaps, database tracking | focused protocol/command/connection/database checks; 5 commits | **closed unmerged**; maintainer asked for separate issues and one PR per issue; work preserved on fork branch `audit-2026-12` at `3e98fe8` |
+| [1424](https://github.com/redis/redis-rb/pull/1424) | — | `redis/redis-rb` | Fork safety, timeout classes, pub/sub errors, command gaps, database tracking | focused protocol/command/connection/database checks; 5 commits | **closed unmerged**; maintainer asked for separate issues and one PR per issue; work split into #1436–#1441 and preserved on fork branch `audit-2026-12` at `3e98fe8` |
 | [1425](https://github.com/redis/redis-rb/pull/1425) | [#1422](https://github.com/redis/redis-rb/issues/1422) | `redis/redis-rb` | Bump `redis-client` to 0.32.0 | tested against standalone, sentinel and cluster in PR body | **merged** 17 Dec 2026; 55 checks passing |
-| [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo | 36 tests, 59 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
+| [1436](https://github.com/redis/redis-rb/pull/1436) | [#1426](https://github.com/redis/redis-rb/issues/1426) | `redis/redis-rb` | Pass `inherit_socket` to transport config and support Sentinel | inherit-socket tests 2 runs, 8 assertions | open, mergeable, clean; no fork check-runs |
+| [1437](https://github.com/redis/redis-rb/pull/1437) | [#1427](https://github.com/redis/redis-rb/issues/1427) | `redis/redis-rb` | Map all redis-client timeout errors to `Redis::TimeoutError`; preserve timeout through `watch` cleanup | timeout mapping 2 runs, 10 assertions; transactions 31 runs, 52 assertions under RESP3/RESP2; distributed transactions 18 runs, 40 assertions; RuboCop clean | open, mergeable, clean; bot findings addressed; no fork check-runs |
+| [1438](https://github.com/redis/redis-rb/pull/1438) | [#1428](https://github.com/redis/redis-rb/issues/1428) | `redis/redis-rb` | Translate subscription socket errors, use cluster error translator, add `SubscribedClient#connected?` | subscription errors 5 runs, 9 assertions; cluster mapping 1 run, 1 assertion; RuboCop clean | open, mergeable, clean; bot finding addressed; no fork check-runs |
+| [1439](https://github.com/redis/redis-rb/pull/1439) | [#1429](https://github.com/redis/redis-rb/issues/1429) | `redis/redis-rb` | Accept splatted keys in `zunionstore`, `zinterstore`, and `zdiffstore` | zset store tests 2 runs, 22 assertions | open, mergeable, clean; no fork check-runs |
+| [1440](https://github.com/redis/redis-rb/pull/1440) | [#1430](https://github.com/redis/redis-rb/issues/1430) | `redis/redis-rb` | Add `Redis#lpos` and documented `Redis::Distributed#lpos` | lpos 1 run, 8 assertions; distributed lists 30 runs, 68 assertions; RuboCop clean | open, mergeable, clean; bot finding addressed; no fork check-runs |
+| [1441](https://github.com/redis/redis-rb/pull/1441) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Track selected database and default typed keyspace subscriptions to it | selected-db tests 29 runs, 133 assertions under RESP3/RESP2; pipelining 33 runs, 77 assertions; transactions 30 runs, 50 assertions; cluster reply-block test 1/1; RuboCop clean | open, mergeable, clean; bot findings addressed; no fork check-runs |
+| [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo, including `err:`, `2>&1`, and integer append modes | 43 tests, 66 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 | [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | **closed unmerged**; duplicate of open PR #794 |
 
 ## Rails batch
 
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
-| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths; include engine initializer paths | shared path normalization; missing-path, duplicate-pin, CLI pin/unpin, engine-initializer path, and packager update/remove checks; CI | open, 45 checks passing; PR description updated; branch has conflicts with base |
+| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths; include engine initializer paths | paths 2 runs, 2 assertions; packager 23 runs, 49 assertions; npm 17 runs, 44 assertions; CI | open, mergeable; 44/45 checks pass; only failure is a live-service DNS error for `ga.jspm.io`; branch rebased on current `main` |
 | [565](https://github.com/rails/sprockets-rails/pull/565) | [#519](https://github.com/rails/sprockets-rails/issues/519) | `rails/sprockets-rails` | Warn when no asset resolver is configured | warning test; base control run; CI dependency and isolation fixes | open, 12 checks passing |
-| [627](https://github.com/rails/jbuilder/pull/627) | [#428](https://github.com/rails/jbuilder/issues/428) | `rails/jbuilder` | Document callable `key_format!` examples | standalone example produced `{"userId":1,"id":2}` | open, 25 checks passing |
+| [627](https://github.com/rails/jbuilder/pull/627) | [#428](https://github.com/rails/jbuilder/issues/428) | `rails/jbuilder` | Document callable `key_format!` examples | standalone example produced `{"userId":1,"created_at":"2026-12-21"}` | open, mergeable, clean; 25/25 checks pass; review comments addressed |
 | [567](https://github.com/rails/sprockets-rails/pull/567) | [#496](https://github.com/rails/sprockets-rails/issues/496) | `rails/sprockets-rails` | Ignore inline source maps and `.map` paths in `SourcemappingUrlProcessor` | syntax checks; standalone regression harness (normal rewrite, inline data URI, webpack `sourceURL`); CI test-suite jobs | open, mergeable; 5 checks pass, 8 pre-existing base failures (same as #566) |
 | [568](https://github.com/rails/sprockets-rails/pull/568) | [#398](https://github.com/rails/sprockets-rails/issues/398) | `rails/sprockets-rails` | Clarify `config.assets.resolve_with` defaults | docs only; verified against railtie code; `git diff --check` | **merged** 18 Dec 2026; 5 checks passing, 8 pre-existing base failures (same as #566) |
 | [340](https://github.com/rails/importmap-rails/pull/340) | [#286](https://github.com/rails/importmap-rails/issues/286) | `rails/importmap-rails` | Document importmap pin paths and package specifiers | docs only; `git diff --check` | **merged** 18 Dec 2026; 45 checks passing |
-| [294](https://github.com/rails/propshaft/pull/294) | [#257](https://github.com/rails/propshaft/issues/257) | `rails/propshaft` | Resolve absolute and protocol-relative `sourceMappingURL` URLs | focused new tests (2 runs, 6 assertions); `load_path_test` 12 runs, 18 assertions; full source-map file 12 runs, 34 assertions, 1 pre-existing CRLF failure; syntax check | open, mergeable; 16 checks passing |
+| [294](https://github.com/rails/propshaft/pull/294) | [#257](https://github.com/rails/propshaft/issues/257) | `rails/propshaft` | Resolve absolute and protocol-relative `sourceMappingURL` URLs, including nested paths and query/fragment suffixes | source-map tests 16 runs, 42 assertions (1 pre-existing Windows CRLF failure); `load_path_test` 12 runs, 18 assertions; syntax check | open, mergeable, clean; 16/16 checks pass |
 
 ## Notes on checks
 
 - Sinatra: `test/host_authorization_test.rb` passed with 17 runs and 35 assertions. The review
-  added CHANGELOG and README notes, plus a test for `protection, except: ...`. No fork CI checks
-  appeared.
+  added CHANGELOG and README notes, plus a test for `protection, except: ...`. PR #2216 added an
+  end-to-end 400 test in `test/routing_test.rb`; request tests passed 21 runs/249 assertions and
+  routing tests passed 121 runs/404 assertions with 2 existing skips. No fork CI checks appeared.
 - Jekyll: a direct `BodyProcessor` check passed for a normal head, a header-only page, an uppercase
   body close, and a page with no body tag. The full Jekyll test bundle was not installed locally.
   PR #10080 ran `test/test_new_command.rb` with 14 tests and 53 assertions and checked a generated
-  site with `bundle lock`.
-- Meilisearch: both specs stub the HTTP calls. No Meilisearch server was available locally.
-  Render-template payloads follow the documented object schema and use the key
-  `post_render_template_1`. Bot findings were addressed; human review is still pending.
-- Redis: focused local checks confirmed unsubscribe no-ops, block-less subscribe errors, timeout
-  and pub/sub behavior, commands, and database tracking. PR #1425 was verified with Ruby 4.0.6,
-  Redis 8.12.2, standalone, replica + 3 sentinels, and a 6-node cluster. The full cluster suite
-  still needs a live three-primary cluster.
+  site with `bundle lock`. PR #10097 refreshes the Cache API tutorial against
+  `lib/jekyll/cache.rb`, adds `test/test_tutorials_data.rb` (2 runs, 20 assertions), and verifies
+  the tutorial menu and docs stay in sync.
+- Meilisearch: a real Meilisearch 1.60.2 server ran the render-template live specs (4 examples,
+  0 failures) and foreign-key live specs (8 examples, 0 failures). Related settings specs passed
+  84 examples; 2 unrelated embedder tests timed out downloading model assets. RuboCop is clean
+  on both branches. Render-template payloads follow the documented object schema and use the key
+  `post_render_template_1`; the doc comment notes `/render-template` is stable in 1.60 and earlier
+  versions need `renderRoute`. Bot findings were addressed; human review is still pending.
+- Redis: the closed #1424 work was split into #1436–#1441, one issue per PR. #1436 passes 2 runs/8
+  assertions; #1437 passes timeout mapping 2/10, transactions 31/52, and distributed transactions
+  18/40 under RESP3 and RESP2; #1438 passes subscription errors 5/9 and cluster mapping 1/1; #1439
+  passes zset store tests 2/22; #1440 passes lpos 1/8 and distributed lists 30/68; #1441 passes
+  selected-db tests 29/133, pipelining 33/77, transactions 30/50, and standalone cluster
+  reply-block test 1/1 under RESP3 and RESP2. RuboCop is clean on changed files. The latest #1441
+  review fixes bind batch selections to the executing socket and share raw transaction state
+  across pipeline boundaries. Earlier WSL runs
+  passed full `test:redis` (1159–1172 runs, 3 skips) and live-cluster command files (35 runs, 196
+  assertions). Bot review findings were addressed and replied to; all fork PRs still need
+  maintainer CI approval. PR #1425 was verified with Ruby 4.0.6, Redis 8.12.2, standalone,
+  replica + 3 sentinels, and a 6-node cluster. The full cluster suite still needs a live
+  three-primary cluster.
 - Importmap: standalone checks cover the default-first path helper, reading two files, updating
   or removing a pin in the file that defines it, and missing optional/default paths. The command
   path boots the Rails application so paths added by engine/railtie initializers are included;
   `test/dummy/lib/dummy_importmap_engine.rb` adds a test path and `test/commands_test.rb` verifies
-  `packages` reads it. All 45 CI checks pass. The local branch is older than the green fork head;
-  the fork head contains the fixed test and all review changes.
+  `packages` reads it. The branch was rebased onto current `main`, conflicts were resolved, all
+  seven commit authors were normalized to `bindles <bindles@users.noreply.github.com>`, and the
+  README now documents multi-path CLI behavior. 44 of 45 CI checks pass; the only failure is the
+  live-service test `PackagerIntegrationTest#test_successful_downloads_from_live_service`, with a
+  DNS error for `ga.jspm.io` (the job needs a maintainer rerun).
 - Sprockets: a no-change control PR showed 8 of the 9 failing jobs also fail on `master`.
   The PR pins JSON below 3 for Sprockets 3, loads `logger` before ActiveSupport, fixes the
   `BroadcastLogger` test, and uses a per-test memory cache with separate asset prefixes. All 12
   checks pass. The control PR #566 is closed.
-- Jbuilder: the README example was run directly and produces unchanged `id` plus camelized
-  `userId`. All 25 checks pass.
+- Jbuilder: the README example was updated to combine callable shorthand with a `:created_at`
+  ternary, and the direct example produced the expected camelized key and date. Both review
+  comments were replied to; all 25 checks pass.
 - Sprockets #496: a standalone harness using the changed processor checked the normal rewrite, an
   inline data URI source map, and a webpack `sourceURL` containing `.map.js`; `ruby -c` passed on
   both changed Ruby files. The 5 passing CI jobs ran the test suite; the 8 failing jobs fail during
@@ -81,36 +106,36 @@ identity and recovery notes.
 - Sinatra #2208: `bundle exec rspec spec/lib/rack/protection/xss_header_spec.rb` in `rack-protection`
   passed with 15 examples and 0 failures; `ruby -c` passed on the changed file. The default header
   is now `0`, while `xss_mode: :block` keeps `1; mode=block`.
-- Rake #364: `test/test_rake_file_utils.rb` passed with 36 tests and 59 assertions; `ruby -c`
-  passed on `lib/rake/file_utils.rb`. Verbose `sh` output and command failure messages now show
-  `> path` for string `out:` values and `>> path` for append-mode arrays.
+- Rake #364: `test/test_rake_file_utils.rb` passed with 43 tests and 66 assertions; `ruby -c`
+  passed on `lib/rake/file_utils.rb`. Verbose `sh` output and failure messages now show
+  `> path` for string `out:` values, `>> path` for append-mode arrays, `err:` redirects, `2>&1`,
+  and integer `File::APPEND` modes.
 - Jekyll #9638: documentation-only change; verified `.github/CONTRIBUTING.markdown` and generated
   `docs/_docs/contributing.md` match; `git diff --check` passed. No tests were run.
-- Sinatra #1869: `test/request_test.rb` passed with 21 runs and 249 assertions; `ruby -c` passed
-  on `lib/sinatra/base.rb`. The new test checks a Rack 3.1+ `Rack::BadRequest` multipart error and
-  is skipped on Rack 3.0.
+- Sinatra #1869: `test/request_test.rb` passed with 21 runs and 249 assertions, and
+  `test/routing_test.rb` passed 121 runs/404 assertions (2 existing skips); `ruby -c` passed on
+  `lib/sinatra/base.rb`. The new tests check Rack 3.1+ `Rack::BadRequest` handling and an
+  end-to-end 400 response.
 - Rake #501: PR #800 was closed because issue #501 already has open PR #794. Before closing,
   `test/test_rake_file_utils.rb` passed with 34 tests and 55 assertions and `ruby -c` passed on
   `lib/rake/file_utils.rb`; the branch `fix-sh-quote-spaces` is preserved on the fork.
-- Propshaft #257: focused tests for absolute JS/CSS and protocol-relative source maps passed
-  (2 runs, 6 assertions); `ruby -c` passed on `lib/propshaft/compiler/source_mapping_urls.rb`,
-  and `git diff --check` passed. The full source-map test file had 12 runs, 34 assertions, and
-  1 failure: an existing Windows CRLF mismatch in the unrelated `sourceless.css` comment test
-  that failed before this change. The first CI run failed all 15 test jobs because
-  `test/propshaft/load_path_test.rb` asserts the exact CSS list in `mapped/`; the expectation was
-  updated to include `source-absolute.css`, and that file then passed with 12 runs and 18
-  assertions. All 16 GitHub CI checks pass (15 test matrix jobs across Ruby 3.3, 3.4, and 4.0
-  with Rails 7.0-8.1, plus rubocop). Local runs used installed Rails 8.1.4.1 with temporary
-  Bundler/action_cable test stubs because Gemfile.lock pins Rails 8.1.3 and lacks the Windows
-  platform.
-- Jekyll #8091: documentation-only change; parsed `docs/_data/tutorials.yml` and confirmed
-  `cache-api` is listed and `docs/_tutorials/cache-api.md` exists; `git diff --check` passed. No
-  tests were run.
+- Propshaft #257: focused tests now cover nested absolute JS/CSS paths and query/fragment
+  suffixes; the source-map test file passed 16 runs with 42 assertions and 1 pre-existing Windows
+  CRLF failure in the unrelated `sourceless.css` comment test that failed before this change.
+  `ruby -c` passed on `lib/propshaft/compiler/source_mapping_urls.rb`, and `git diff --check`
+  passed. The CSS fixture list in `test/propshaft/load_path_test.rb` was updated; that file passed
+  with 12 runs and 18 assertions. All 16 GitHub CI checks pass (15 test matrix jobs across Ruby
+  3.3, 3.4, and 4.0 with Rails 7.0-8.1, plus rubocop). Local runs used installed Rails 8.1.4.1
+  with temporary Bundler/action_cable test stubs because Gemfile.lock pins Rails 8.1.3 and lacks
+  the Windows platform.
+- Jekyll #8091: parsed tutorial front matter and `docs/_data/tutorials.yml`; the refreshed Cache
+  API tutorial matches current cache behavior, and `test/test_tutorials_data.rb` passed 2 runs/20
+  assertions. `git diff --check` passed. The full Jekyll suite was not run locally.
 
 ## Recoverable or preserved work
 
 - **Redis #1424**: all five commits remain on `Bindles/redis-rb` branch `audit-2026-12` at
-  `3e98fe8`. Splitting them into per-issue PRs is possible but was not started.
+  `3e98fe8`; its work has been split into open PRs #1436–#1441.
 - **Sinatra extra branch**: `Bindles/sinatra` branch `bindles/sinatra-http-origin-spec` at
   `51e94e7e` adds one RSpec case for `allow_if` on requests without an Origin. It has no PR, and
   its commit uses `bindles2@gmail.com`, so it would need an author fix before submission.
@@ -119,6 +144,7 @@ identity and recovery notes.
 
 ## AI disclosure
 
-All fifteen Ruby PR descriptions and all seven Rails PR descriptions state AI assistance. Missing
-disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also updated.
-New PRs #2215, #799, #10096, #2216, #10097, #800, and #294 include disclosures.
+All twenty-one Ruby PR descriptions and all seven Rails PR descriptions state AI assistance.
+Missing disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also
+updated. New PRs #2215, #799, #10096, #2216, #10097, #800, #294, and #1436–#1441 include
+disclosures.

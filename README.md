@@ -1,10 +1,11 @@
 # Upstream contributions — December 2026
 
-Status checked 20 December 2026 for Ruby and Rails, and 18 December 2026 for Rust. The Rust
+Status checked 21 December 2026 for Ruby and Rails, and 18 December 2026 for Rust. The Rust
 batch contains twenty-four upstream pull requests: five open, seven merged, and twelve closed
-unmerged, including one replacement PR for a self-closed PR. It also contains one scoped major design contribution. The fifteen Ruby pull
-requests (ten open, two merged, three closed unmerged) and seven Rails-ecosystem pull requests
-(five open, two merged) are recorded in [ruby.md](ruby.md).
+unmerged, including one replacement PR for a self-closed PR. It also contains one scoped major
+design contribution. The twenty-one Ruby pull requests (sixteen open, two merged, three closed
+unmerged) and seven Rails-ecosystem pull requests (five open, two merged) are recorded in
+[ruby.md](ruby.md). The six Redis follow-up PRs #1436–#1441 split the work from the closed #1424.
 
 All PR descriptions now state AI assistance. Missing disclosures were added on 18 December,
 including to merged and closed PRs.
@@ -88,8 +89,8 @@ several show no check-runs. The policy closures were not reopened.
 
 ## Ruby and Rails batch
 
-Fifteen Ruby upstream pull requests and seven Rails-ecosystem pull requests from December 2026 are
-recorded in [ruby.md](ruby.md), including later merges and closures.
+Twenty-one Ruby upstream pull requests and seven Rails-ecosystem pull requests from December 2026
+are recorded in [ruby.md](ruby.md), including later merges and closures.
 
 ## Major contribution
 
