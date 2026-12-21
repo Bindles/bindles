@@ -37,8 +37,8 @@ identity and recovery notes.
 | [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo, including `err:`, `2>&1`, and integer append modes | 43 tests, 66 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 | [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | **closed unmerged**; duplicate of open PR #794 |
 | [2217](https://github.com/sinatra/sinatra/pull/2217) | [#2011](https://github.com/sinatra/sinatra/issues/2011) | `sinatra/sinatra` | Support `Forwarded` header in `Rack::Protection::IPSpoofing` | IPSpoofing spec 13 examples, 0 failures; syntax check | open, mergeable; AI disclosure |
-| [735](https://github.com/meilisearch/meilisearch-ruby/pull/735) | [#694](https://github.com/meilisearch/meilisearch-ruby/issues/694) | `meilisearch/meilisearch-ruby` | Document search limit behavior with client-side filtering | docs only; `ruby -c`; RuboCop clean; `git diff --check` | open, mergeable; docs only; AI disclosure |
-| [1443](https://github.com/redis/redis-rb/pull/1443) | [#955](https://github.com/redis/redis-rb/issues/955) | `redis/redis-rb` | Support `unwatch` in cluster mode | mock-cluster check 2 runs, 4 assertions; RuboCop clean; syntax check | open, mergeable, clean; waiting review; no fork check-runs |
+| [735](https://github.com/meilisearch/meilisearch-ruby/pull/735) | [#694](https://github.com/meilisearch/meilisearch-ruby/issues/694) | `meilisearch/meilisearch-ruby` | Document search limit behavior with client-side filtering | docs only; `ruby -c`; RuboCop clean; `git diff --check` | open, mergeable, blocked; docs only; CodeRabbit wording feedback addressed; 1 check in progress; AI disclosure |
+| [1443](https://github.com/redis/redis-rb/pull/1443) | [#955](https://github.com/redis/redis-rb/issues/955) | `redis/redis-rb` | Support `unwatch` in cluster mode | mock-cluster check 2 runs, 4 assertions; RuboCop clean; syntax check | open, mergeable, clean; Codex review clean; no fork check-runs |
 
 ## Rails batch
 
@@ -54,8 +54,8 @@ identity and recovery notes.
 | [342](https://github.com/rails/importmap-rails/pull/342) | [#319](https://github.com/rails/importmap-rails/issues/319) | `rails/importmap-rails` | Sanitize leading `#` in vendored package filenames | packager 20 runs, 36 assertions; importmap 40 runs, 147 assertions (1 pre-existing Windows integrity failure) | open, mergeable; 45 checks reported; AI disclosure |
 | [343](https://github.com/rails/importmap-rails/pull/343) | [#293](https://github.com/rails/importmap-rails/issues/293) | `rails/importmap-rails` | Detect outdated versions for specific file pins and CDN URL pins | npm 18 runs, 50 assertions; `git diff --check` | open, mergeable; 45 checks reported; AI disclosure |
 | [344](https://github.com/rails/importmap-rails/pull/344) | [#276](https://github.com/rails/importmap-rails/issues/276) | `rails/importmap-rails` | Reject dot-relative pin paths and name missing pins in warnings | importmap 41 runs, 157 assertions (1 pre-existing Windows integrity failure); `git diff --check` | open, mergeable; 45 checks reported; AI disclosure |
-| [569](https://github.com/rails/sprockets-rails/pull/569) | [#548](https://github.com/rails/sprockets-rails/issues/548) | `rails/sprockets-rails` | Treat non-precompiled assets as not found for asset resolvers | helper tests 105 runs, 632 assertions; `git diff --check` | open, mergeable; 13 checks reported; AI disclosure |
-| [570](https://github.com/rails/sprockets-rails/pull/570) | [#512](https://github.com/rails/sprockets-rails/issues/512) | `rails/sprockets-rails` | Register asset URL postprocessor after config initializers | railtie tests 29 runs, 111 assertions (2 unrelated Windows `/dev/null` errors); `git diff --check` | open, mergeable; 13 checks reported; AI disclosure |
+| [569](https://github.com/rails/sprockets-rails/pull/569) | [#548](https://github.com/rails/sprockets-rails/issues/548) | `rails/sprockets-rails` | Treat non-precompiled assets as not found for asset resolvers | helper tests 105 runs, 632 assertions; `git diff --check` | open, mergeable; 4 checks pass, 9 fail in bundle resolution because `railties` requires Ruby >= 3.3.5; AI disclosure |
+| [570](https://github.com/rails/sprockets-rails/pull/570) | [#512](https://github.com/rails/sprockets-rails/issues/512) | `rails/sprockets-rails` | Register asset URL postprocessor after config initializers | railtie tests 29 runs, 111 assertions (2 unrelated Windows `/dev/null` errors); `git diff --check` | open, mergeable; 4 checks pass, 9 fail in bundle resolution because `railties` requires Ruby >= 3.3.5; AI disclosure |
 | [628](https://github.com/rails/jbuilder/pull/628) | [#454](https://github.com/rails/jbuilder/issues/454) | `rails/jbuilder` | Strip UTF-8 BOM from jbuilder templates | template tests 41 runs, 96 assertions; `git diff --check` | open, mergeable; 25 checks reported; AI disclosure |
 | [629](https://github.com/rails/jbuilder/pull/629) | [#493](https://github.com/rails/jbuilder/issues/493) | `rails/jbuilder` | Add regression tests for serializing classes | jbuilder 81 runs, 130 assertions; template 41 runs, 96 assertions; `git diff --check` | open, mergeable; 25 checks reported; AI disclosure |
 
@@ -166,7 +166,11 @@ identity and recovery notes.
 - New 21 Dec batch: #342–#344 (importmap-rails), #569–#570 (sprockets-rails), #628–#629 (jbuilder),
   #2217 (sinatra #2011), #735 (meilisearch-ruby docs), and #1443 (redis-rb cluster unwatch) are open
   and each PR body has an AI disclosure. Sinatra #2196 already has open PR #2195, so #2011 is the
-  replacement issue. No live Redis Cluster was available; #1443 was checked with a mock cluster.
+  replacement issue. Importmap and jbuilder CI are fully green (45/45 and 25/25 checks). Sprockets
+  CI fails only on older Ruby matrix jobs because base `railties` requires Ruby >= 3.3.5. Redis
+  #1443 passed Codex review with no findings; no live Redis Cluster was available, so it was
+  checked with a mock cluster. Meilisearch #735 is docs only; CodeRabbit wording feedback was
+  addressed.
 
 ## Recoverable or preserved work
 
