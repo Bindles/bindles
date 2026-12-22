@@ -39,7 +39,7 @@ identity and recovery notes.
 | [2217](https://github.com/sinatra/sinatra/pull/2217) | [#2011](https://github.com/sinatra/sinatra/issues/2011) | `sinatra/sinatra` | Support `Forwarded` header in `Rack::Protection::IPSpoofing` | IPSpoofing spec 13 examples, 0 failures; syntax check | open, mergeable; AI disclosure |
 | [735](https://github.com/meilisearch/meilisearch-ruby/pull/735) | [#694](https://github.com/meilisearch/meilisearch-ruby/issues/694) | `meilisearch/meilisearch-ruby` | Document search limit behavior with client-side filtering | docs only; `ruby -c`; RuboCop clean; `git diff --check` | open, mergeable, blocked; docs only; CodeRabbit wording feedback addressed; 1 check in progress; AI disclosure |
 | [1443](https://github.com/redis/redis-rb/pull/1443) | [#955](https://github.com/redis/redis-rb/issues/955) | `redis/redis-rb` | Support `unwatch` in cluster mode | mock-cluster check 2 runs, 4 assertions; RuboCop clean; syntax check | open, mergeable, clean; Codex review clean; no fork check-runs |
-| [1444](https://github.com/redis/redis-rb/pull/1444) | [#909](https://github.com/redis/redis-rb/issues/909) | `redis/redis-rb` | Remember AUTH credentials and selected database across reconnects and forks; track pipeline and raw transaction state from raw replies | auth reconnect tests 29 runs, 111 assertions (4 Windows fork skips) under RESP3/RESP2; pipelining 33 runs, 78 assertions; transactions 30 runs, 50 assertions; RuboCop clean; `git diff --check` | open, mergeable, clean; 8 Codex findings fixed in `fcad939` and `f74cdee` and replied to; waiting re-review; no fork check-runs; AI disclosure |
+| [1444](https://github.com/redis/redis-rb/pull/1444) | [#909](https://github.com/redis/redis-rb/issues/909) | `redis/redis-rb` | Remember AUTH credentials and selected database across reconnects and forks; track pipeline and raw transaction state from raw replies | auth reconnect tests 29 runs, 111 assertions (4 Windows fork skips) under RESP3/RESP2; pipelining 33 runs, 78 assertions; transactions 30 runs, 50 assertions; RuboCop clean; `git diff --check` | open, mergeable, clean; 9 Codex findings fixed in `fcad939`, `f74cdee`, and `84c7929` and replied to; waiting re-review; no fork check-runs; AI disclosure |
 
 ## Rails batch
 
@@ -130,9 +130,12 @@ identity and recovery notes.
   inside pipelines and transactions. A follow-up Codex review on `fcad939` found three more issues, all
   fixed in `f74cdee`: block-form `multi` collects state from raw EXEC replies before raising inner command
   errors, pipeline futures resolve in order before a batch error propagates, and raw Symbol AUTH/SELECT
-  verbs normalize through `command_name`. Focused auth-reconnect tests pass 29 runs/111 assertions
-  (4 Windows fork skips) under RESP3/RESP2, pipelining 33/78, transactions 30/50, and RuboCop and
-  `git diff --check` are clean. The live cluster suite was not rerun for #1444.
+  verbs normalize through `command_name`. A further Codex review on `f74cdee` found that cluster
+  transactions were moved off the driver's `multi` API; `84c7929` restores the `Cluster::Client#multi`
+  path for cluster clients and keeps the raw-reply path for standalone and Sentinel clients. Focused
+  auth-reconnect tests pass 29 runs/111 assertions (4 Windows fork skips) under RESP3/RESP2, pipelining
+  33/78, transactions 30/50, and RuboCop and `git diff --check` are clean. A local stub confirmed the
+  cluster branch calls `multi` and not `pipelined`; the live cluster suite was not rerun for #1444.
 - Importmap: standalone checks cover the default-first path helper, reading two files, updating
   or removing a pin in the file that defines it, and missing optional/default paths. The command
   path boots the Rails application so paths added by engine/railtie initializers are included;
@@ -193,9 +196,9 @@ identity and recovery notes.
   #1443 passed Codex review with no findings; no live Redis Cluster was available, so it was
   checked with a mock cluster. Meilisearch #735 is docs only; CodeRabbit wording feedback was
   addressed.
-- 22 Dec audit: no new human comments or reviews on tracked PRs; Redis #1444 had five Codex findings
-  fixed in `fcad939` and three follow-up findings from the 02:37 review fixed in `f74cdee` (all replied
-  to), Redis #1442 had no new findings, and Rails #60820/#60823 had Buildkite failures that were fixed. The 12 newer Rails PRs (#60814, #60816, #60817, #60819, #60820,
+- 22 Dec audit: no new human comments or reviews on tracked PRs; Redis #1444 had nine Codex findings
+  across four reviews (fixed in `fcad939`, `f74cdee`, and `84c7929`, all replied to), Redis #1442 had no
+  new findings, and Rails #60820/#60823 had Buildkite failures that were fixed. The 12 newer Rails PRs (#60814, #60816, #60817, #60819, #60820,
   #60823, #60824, #60825, #60827, #60828, #60830, #60834) are now recorded; #60820 and #60823 passed
   their rerun Buildkite builds 139888 and 139889 (all 140 jobs finished, both GitHub statuses success).
   Local focused checks for #60823 passed the two failing tests (association route 1 run/3 assertions;
