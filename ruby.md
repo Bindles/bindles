@@ -1,9 +1,9 @@
 # Ruby and Rails contributions — December 2026
 
-Status checked 21 December 2026. Twenty-five Ruby pull requests (nineteen open, two merged, four
-closed unmerged) and fourteen Rails-ecosystem pull requests (twelve open, two merged). Every Ruby and
-Rails PR description states AI assistance; missing disclosures were added on 18 December, and
-the new PRs include disclosures.
+Status checked 22 December 2026. Twenty-six Ruby pull requests (twenty open, two merged, four
+closed unmerged) and twenty-six Rails-ecosystem pull requests (twenty-four open, two merged). Every Ruby and
+Rails PR description states AI assistance; missing disclosures were added on 18 December and
+on 22 December for the newer Rails PRs.
 
 The local commits and replacement once_cell PR use `bindles <bindles@users.noreply.github.com>`.
 Several older remote PR heads were force-pushed with `bindlez@gmail.com`; the commits are present,
@@ -33,12 +33,13 @@ identity and recovery notes.
 | [1439](https://github.com/redis/redis-rb/pull/1439) | [#1429](https://github.com/redis/redis-rb/issues/1429) | `redis/redis-rb` | Accept splatted keys in `zunionstore`, `zinterstore`, and `zdiffstore` | zset store tests 2 runs, 22 assertions | open, mergeable, clean; no fork check-runs |
 | [1440](https://github.com/redis/redis-rb/pull/1440) | [#1430](https://github.com/redis/redis-rb/issues/1430) | `redis/redis-rb` | Add `Redis#lpos` and documented `Redis::Distributed#lpos` | lpos 1 run, 8 assertions; distributed lists 30 runs, 68 assertions; RuboCop clean | open, mergeable, clean; bot finding addressed; no fork check-runs |
 | [1441](https://github.com/redis/redis-rb/pull/1441) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Track selected database and default typed keyspace subscriptions to it | selected-db tests 48 runs, 215 assertions under RESP3/RESP2; pipelining 34 runs, 79 assertions; transactions 33 runs, 56 assertions; cluster reply-block tests 4 runs, 5 assertions; RuboCop clean | **closed unmerged** 21 Dec 2026; maintainer said SELECT tracking was deliberately removed in 5.0 for core-path risk, narrowed #1431 to typed helper defaults; replaced by #1442 |
-| [1442](https://github.com/redis/redis-rb/pull/1442) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Default typed keyspace subscriptions to the client's configured database | manager tests 48 runs, 206 assertions; keyspace notification tests 10 runs, 40 assertions; focused new tests 2 runs, 20 assertions; RuboCop clean | open, mergeable, clean; Codex review completed with no findings; waiting human review; no fork check-runs |
+| [1442](https://github.com/redis/redis-rb/pull/1442) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Default typed keyspace subscriptions to the client's configured database | manager tests 49 runs, 227 assertions; keyspace notification tests 10 runs, 40 assertions; full `test:redis` 1160 runs, 7778 assertions; RuboCop clean | open, mergeable, clean; 2 commits (head `3f000fa`); Codex review completed with no findings; waiting human review; no fork check-runs |
 | [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo, including `err:`, `2>&1`, and integer append modes | 43 tests, 66 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 | [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | **closed unmerged**; duplicate of open PR #794 |
 | [2217](https://github.com/sinatra/sinatra/pull/2217) | [#2011](https://github.com/sinatra/sinatra/issues/2011) | `sinatra/sinatra` | Support `Forwarded` header in `Rack::Protection::IPSpoofing` | IPSpoofing spec 13 examples, 0 failures; syntax check | open, mergeable; AI disclosure |
 | [735](https://github.com/meilisearch/meilisearch-ruby/pull/735) | [#694](https://github.com/meilisearch/meilisearch-ruby/issues/694) | `meilisearch/meilisearch-ruby` | Document search limit behavior with client-side filtering | docs only; `ruby -c`; RuboCop clean; `git diff --check` | open, mergeable, blocked; docs only; CodeRabbit wording feedback addressed; 1 check in progress; AI disclosure |
 | [1443](https://github.com/redis/redis-rb/pull/1443) | [#955](https://github.com/redis/redis-rb/issues/955) | `redis/redis-rb` | Support `unwatch` in cluster mode | mock-cluster check 2 runs, 4 assertions; RuboCop clean; syntax check | open, mergeable, clean; Codex review clean; no fork check-runs |
+| [1444](https://github.com/redis/redis-rb/pull/1444) | [#909](https://github.com/redis/redis-rb/issues/909) | `redis/redis-rb` | Remember AUTH credentials and selected database across reconnects and forks; track pipeline and raw transaction state from raw replies | auth reconnect tests 27 runs, 101 assertions under RESP3/RESP2; pipelining 32 runs, 76 assertions; transactions 30 runs, 50 assertions; RuboCop clean; `git diff --check` | open, mergeable, clean; 5 Codex findings fixed in `fcad939` and replied to; waiting re-review; no fork check-runs; AI disclosure |
 
 ## Rails batch
 
@@ -58,6 +59,18 @@ identity and recovery notes.
 | [570](https://github.com/rails/sprockets-rails/pull/570) | [#512](https://github.com/rails/sprockets-rails/issues/512) | `rails/sprockets-rails` | Register asset URL postprocessor after config initializers | railtie tests 29 runs, 111 assertions (2 unrelated Windows `/dev/null` errors); `git diff --check` | open, mergeable; 4 checks pass, 9 fail in bundle resolution because `railties` requires Ruby >= 3.3.5; AI disclosure |
 | [628](https://github.com/rails/jbuilder/pull/628) | [#454](https://github.com/rails/jbuilder/issues/454) | `rails/jbuilder` | Strip UTF-8 BOM from jbuilder templates | template tests 41 runs, 96 assertions; `git diff --check` | open, mergeable; 25 checks reported; AI disclosure |
 | [629](https://github.com/rails/jbuilder/pull/629) | [#493](https://github.com/rails/jbuilder/issues/493) | `rails/jbuilder` | Add regression tests for serializing classes | jbuilder 81 runs, 130 assertions; template 41 runs, 96 assertions; `git diff --check` | open, mergeable; 25 checks reported; AI disclosure |
+| [60814](https://github.com/rails/rails/pull/60814) | [#60624](https://github.com/rails/rails/issues/60624) | `rails/rails` | Report failsafe errors raised by the exceptions app | show_exceptions tests 11 runs, 62 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60816](https://github.com/rails/rails/pull/60816) | [#34964](https://github.com/rails/rails/issues/34964) | `rails/rails` | Avoid validating and saving records twice in cyclic autosave associations | focused tests 228 runs, 722 assertions; related suite 171 runs, 366 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60817](https://github.com/rails/rails/pull/60817) | [#20954](https://github.com/rails/rails/issues/20954) | `rails/rails` | Reset dependent delete_all association after deleting records | focused tests 353 runs, 1078 assertions; related suite 189 runs, 515 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60819](https://github.com/rails/rails/pull/60819) | [#38707](https://github.com/rails/rails/issues/38707) | `rails/rails` | Persist user-assigned values equal to type defaults on non-null columns without defaults | new test 1 run, 1 assertion; dirty tests 199 runs, 619 assertions with 6 pre-existing timezone errors (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60820](https://github.com/rails/rails/pull/60820) | [#44479](https://github.com/rails/rails/issues/44479) | `rails/rails` | Update touch attributes in memory when incrementing with touch | counter cache 199 runs/622 assertions; persistence 212 runs/649 assertions; touch_later 11 runs/32 assertions; RuboCop keyword-arguments check clean | open, mergeable, clean; RuboCop offense fixed in `5f12532`; 2/2 checks pass (Buildkite 139888); AI disclosure added 22 Dec |
+| [60823](https://github.com/rails/rails/pull/60823) | [#32912](https://github.com/rails/rails/issues/32912) | `rails/rails` | Fix polymorphic_name for subclasses that are not using STI | inheritance file 86 runs/202 assertions with 1 unrelated Ractor subprocess error; association route 1 run/3 assertions; autosave 1 run/3 assertions | open, mergeable, clean; same-table subclass tests fixed in `c620419`; 2/2 checks pass (Buildkite 139889); AI disclosure added 22 Dec |
+| [60824](https://github.com/rails/rails/pull/60824) | [#32803](https://github.com/rails/rails/issues/32803) | `rails/rails` | Wrap has_and_belongs_to_many *_ids attributes in wrap_parameters | params_wrapper tests 32 runs, 43 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60825](https://github.com/rails/rails/pull/60825) | [#50645](https://github.com/rails/rails/issues/50645) | `rails/rails` | Don't assign array where values from through scope to new join records | has_many_through tests 190 runs, 517 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60827](https://github.com/rails/rails/pull/60827) | [#46684](https://github.com/rails/rails/issues/46684) | `rails/rails` | Fix YAML serialized Hash attributes raising Psych::DisallowedClass when assigned a HashWithIndifferentAccess | yaml_column 28 runs/32 assertions; serialized_attribute 123 runs/223 assertions; nested_attributes 171 runs/366 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60828](https://github.com/rails/rails/pull/60828) | [#17887](https://github.com/rails/rails/issues/17887) | `rails/rails` | Evaluate through association source scopes with the through record | has_one_through tests 64 runs, 185 assertions; related suites pass (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60830](https://github.com/rails/rails/pull/60830) | [#42716](https://github.com/rails/rails/issues/42716) | `rails/rails` | Fix preloading scoped has_one through associations across databases | associations 142 runs/482 assertions; has_one_through 62 runs/183 assertions; has_many_through 189 runs/515 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60834](https://github.com/rails/rails/pull/60834) | [#41010](https://github.com/rails/rails/issues/41010) | `rails/rails` | Avoid join alias collision with joined table names | HABTM 98 runs/291 assertions; has_many_through 189 runs/515 assertions; relations 365 runs/1110 assertions; eager 233 runs/853 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
 
 ## Notes on checks
 
@@ -106,11 +119,17 @@ identity and recovery notes.
   was addressed in 801a440, 48e4753, and 3ab8768 and replied to; all fork PRs still need
   maintainer CI approval. PR #1425 was verified with Ruby 4.0.6, Redis 8.12.2, standalone,
   replica + 3 sentinels, and a 6-node cluster. The full cluster suite still needs a live
-  three-primary cluster. PR #1441 was closed unmerged on 21 December after the maintainer narrowed
+  three-primary cluster.   PR #1441 was closed unmerged on 21 December after the maintainer narrowed
   #1431 to the typed subscription helper defaults and asked to leave SELECT tracking and CHANGELOG
   changes out. Replacement PR #1442 touches only `lib/redis/keyspace_notifications/manager.rb` and its tests;
-  manager tests pass 48 runs/206 assertions, keyspace notification tests 10 runs/40 assertions, focused
-  tests 2 runs/20 assertions, and RuboCop is clean.
+  its second commit adds docs and tests (`3f000fa`); manager tests pass 49 runs/227 assertions,
+  keyspace notification tests 10 runs/40 assertions, full `test:redis` passes 1160 runs/7778 assertions
+  with 3 skips, Codex found no issues, and RuboCop is clean. PR #1444 fixes all five Codex findings from
+  21 December in `fcad939`: refresh tracked selected database and queued transaction state after connection
+  changes, track raw replies before coercion/error handling, and handle raw MULTI/EXEC and blocking commands
+  inside pipelines and transactions; focused auth-reconnect tests pass 27 runs/101 assertions under
+  RESP3/RESP2, pipelining 32/76, transactions 30/50, and RuboCop and `git diff --check` are clean. The live
+  cluster suite was not rerun for #1444.
 - Importmap: standalone checks cover the default-first path helper, reading two files, updating
   or removing a pin in the file that defines it, and missing optional/default paths. The command
   path boots the Rails application so paths added by engine/railtie initializers are included;
@@ -171,6 +190,15 @@ identity and recovery notes.
   #1443 passed Codex review with no findings; no live Redis Cluster was available, so it was
   checked with a mock cluster. Meilisearch #735 is docs only; CodeRabbit wording feedback was
   addressed.
+- 22 Dec audit: no new human comments or reviews on tracked PRs; Redis #1444 had five Codex findings
+  (all fixed in `fcad939` and replied to), Redis #1442 had no new findings, and Rails #60820/#60823 had
+  Buildkite failures that were fixed. The 12 newer Rails PRs (#60814, #60816, #60817, #60819, #60820,
+  #60823, #60824, #60825, #60827, #60828, #60830, #60834) are now recorded; #60820 and #60823 passed
+  their rerun Buildkite builds 139888 and 139889 (all 140 jobs finished, both GitHub statuses success).
+  Local focused checks for #60823 passed the two failing tests (association route 1 run/3 assertions;
+  autosave 1 run/3 assertions) and the inheritance file had 86 runs/202 assertions with one unrelated
+  Ractor subprocess error from the manual load-path run. For #60820, `Style/KeywordArgumentsMerging`
+  passes on the changed line. AI disclosures were added to all 12 newer Rails PR bodies on 22 Dec.
 
 ## Recoverable or preserved work
 
@@ -184,7 +212,9 @@ identity and recovery notes.
 
 ## AI disclosure
 
-All twenty-five Ruby PR descriptions and all fourteen Rails PR descriptions state AI assistance.
+All twenty-six Ruby PR descriptions and all twenty-six Rails PR descriptions state AI assistance.
 Missing disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also
-updated. New PRs #2215, #799, #10096, #2216, #10097, #800, #294, #1436–#1443, #342–#344,
-#569–#570, #628–#629, #2217, and #735 include disclosures.
+updated. Missing disclosures on the newer Rails PRs #60814, #60816, #60817, #60819, #60820, #60823,
+#60824, #60825, #60827, #60828, #60830, and #60834 were added on 22 December. New PRs #2215, #799,
+#10096, #2216, #10097, #800, #294, #1436–#1444, #342–#344, #569–#570, #628–#629, #2217, and #735
+include disclosures.
