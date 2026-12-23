@@ -1,11 +1,12 @@
 # Upstream contributions — December 2026
 
-Status checked 21 December 2026 for Ruby and Rails, and 18 December 2026 for Rust. The Rust
+Status checked 23 December 2026 for Ruby and Rails, and 18 December 2026 for Rust. The Rust
 batch contains twenty-four upstream pull requests: five open, seven merged, and twelve closed
 unmerged, including one replacement PR for a self-closed PR. It also contains one scoped major
-design contribution. The twenty-one Ruby pull requests (sixteen open, two merged, three closed
-unmerged) and seven Rails-ecosystem pull requests (five open, two merged) are recorded in
-[ruby.md](ruby.md). The six Redis follow-up PRs #1436–#1441 split the work from the closed #1424.
+design contribution. The twenty-seven Ruby pull requests (twenty open, two merged, five closed
+unmerged) and twenty-six Rails-ecosystem pull requests (twenty-four open, two merged) are recorded
+in [ruby.md](ruby.md). The six Redis follow-up PRs #1436–#1441 split the work from the closed
+#1424; #1444 was later closed unmerged.
 
 All PR descriptions now state AI assistance. Missing disclosures were added on 18 December,
 including to merged and closed PRs.
@@ -66,8 +67,9 @@ several show no check-runs. The policy closures were not reopened.
 - **Redis #1424**: the five closed commits remain on `Bindles/redis-rb` branch `audit-2026-12` at
   `3e98fe8`. The maintainer asked for separate issues and one PR per issue; splitting was not
   started.
-- **Sinatra extra branch**: `bindles/sinatra-http-origin-spec` at `51e94e7e` keeps one RSpec case
-  for requests without an Origin. No PR was opened; its old author email needs correction first.
+- **Sinatra extra test**: submitted as PR #2221 from fork branch
+  `fix/http-origin-missing-origin-spec` at `043da526`; author email normalized and the HttpOrigin
+  spec passes with 23 examples and 0 failures.
 - **Local clones**: all Rust contribution branches were compared with their PR/fork heads. Where
   SHAs differed, the fork held the same content or later review edits; no unique unpushed local
   commits were found. Some local Ruby branches are older than their force-updated forks.

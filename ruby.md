@@ -1,7 +1,8 @@
 # Ruby and Rails contributions — December 2026
 
-Status checked 22 December 2026. Twenty-six Ruby pull requests (twenty open, two merged, four
-closed unmerged) and twenty-six Rails-ecosystem pull requests (twenty-four open, two merged). Every Ruby and
+Status checked 23 December 2026, with a follow-up after the latest CI runs. Twenty-seven Ruby pull requests
+(twenty open, two merged, five closed unmerged) and twenty-six Rails-ecosystem pull requests
+(twenty-four open, two merged). Every Ruby and
 Rails PR description states AI assistance; missing disclosures were added on 18 December and
 on 22 December for the newer Rails PRs.
 
@@ -27,36 +28,37 @@ identity and recovery notes.
 | [1421](https://github.com/redis/redis-rb/pull/1421) | [#1340](https://github.com/redis/redis-rb/issues/1340) | `redis/redis-rb` | Document that pub/sub needs a dedicated connection | docs only; reviewer feedback addressed | **merged** 17 Dec 2026 |
 | [1424](https://github.com/redis/redis-rb/pull/1424) | — | `redis/redis-rb` | Fork safety, timeout classes, pub/sub errors, command gaps, database tracking | focused protocol/command/connection/database checks; 5 commits | **closed unmerged**; maintainer asked for separate issues and one PR per issue; work split into #1436–#1441 and preserved on fork branch `audit-2026-12` at `3e98fe8` |
 | [1425](https://github.com/redis/redis-rb/pull/1425) | [#1422](https://github.com/redis/redis-rb/issues/1422) | `redis/redis-rb` | Bump `redis-client` to 0.32.0 | tested against standalone, sentinel and cluster in PR body | **merged** 17 Dec 2026; 55 checks passing |
-| [1436](https://github.com/redis/redis-rb/pull/1436) | [#1426](https://github.com/redis/redis-rb/issues/1426) | `redis/redis-rb` | Pass `inherit_socket` to transport config and support Sentinel | internals `inherit_socket` tests 2 runs, 8 assertions; RuboCop clean | open, mergeable, clean; maintainer simplification addressed; no fork check-runs |
-| [1437](https://github.com/redis/redis-rb/pull/1437) | [#1427](https://github.com/redis/redis-rb/issues/1427) | `redis/redis-rb` | Map all redis-client timeout errors to `Redis::TimeoutError`; preserve timeout through `watch` cleanup | timeout mapping 1 run, 8 assertions; transactions 32 runs, 54 assertions; distributed transactions 18 runs, 40 assertions; RuboCop clean | open, mergeable, clean; bot findings and maintainer feedback addressed; no fork check-runs |
-| [1438](https://github.com/redis/redis-rb/pull/1438) | [#1428](https://github.com/redis/redis-rb/issues/1428) | `redis/redis-rb` | Translate subscription socket errors, use cluster error translator, add `SubscribedClient#connected?` | subscription error and `connected?` tests 4 runs, 6 assertions; publish/subscribe 18 runs, 51 assertions (excluding shell-dependent timeout test); RuboCop clean | open, mergeable, clean; bot finding and maintainer feedback addressed; no fork check-runs |
-| [1439](https://github.com/redis/redis-rb/pull/1439) | [#1429](https://github.com/redis/redis-rb/issues/1429) | `redis/redis-rb` | Accept splatted keys in `zunionstore`, `zinterstore`, and `zdiffstore` | zset store tests 2 runs, 22 assertions | open, mergeable, clean; no fork check-runs |
-| [1440](https://github.com/redis/redis-rb/pull/1440) | [#1430](https://github.com/redis/redis-rb/issues/1430) | `redis/redis-rb` | Add `Redis#lpos` and documented `Redis::Distributed#lpos` | lpos 1 run, 8 assertions; distributed lists 30 runs, 68 assertions; RuboCop clean | open, mergeable, clean; bot finding addressed; no fork check-runs |
+| [1436](https://github.com/redis/redis-rb/pull/1436) | [#1426](https://github.com/redis/redis-rb/issues/1426) | `redis/redis-rb` | Pass `inherit_socket` to transport config and support Sentinel | internals `inherit_socket` tests 2 runs, 8 assertions; RuboCop clean | open, mergeable, clean; approved by maintainer; no fork check-runs |
+| [1437](https://github.com/redis/redis-rb/pull/1437) | [#1427](https://github.com/redis/redis-rb/issues/1427) | `redis/redis-rb` | Map all redis-client timeout errors to `Redis::TimeoutError`; preserve timeout through `watch` cleanup | timeout mapping 1 run, 8 assertions; transactions 32 runs, 54 assertions; distributed transactions 18 runs, 40 assertions; RuboCop clean | open, mergeable, clean; approved by maintainer; no fork check-runs |
+| [1438](https://github.com/redis/redis-rb/pull/1438) | [#1428](https://github.com/redis/redis-rb/issues/1428) | `redis/redis-rb` | Translate subscription socket errors, use cluster error translator, add `SubscribedClient#connected?` | subscription error and `connected?` tests 4 runs, 6 assertions; publish/subscribe 18 runs, 51 assertions (excluding shell-dependent timeout test); RuboCop clean | open, mergeable, clean; approved by maintainer; no fork check-runs |
+| [1439](https://github.com/redis/redis-rb/pull/1439) | [#1429](https://github.com/redis/redis-rb/issues/1429) | `redis/redis-rb` | Accept splatted keys in `zunionstore`, `zinterstore`, and `zdiffstore` | zset store tests 2 runs, 22 assertions | open, mergeable, clean; maintainer feedback addressed in `13b5846`; waiting re-review; no fork check-runs |
+| [1440](https://github.com/redis/redis-rb/pull/1440) | [#1430](https://github.com/redis/redis-rb/issues/1430) | `redis/redis-rb` | Add `Redis#lpos` and documented `Redis::Distributed#lpos` | lpos 1 run, 8 assertions; distributed lists 30 runs, 68 assertions; RuboCop clean | open, mergeable, clean; bot finding and maintainer feedback addressed in `d8f3ef6`; waiting re-review; no fork check-runs |
 | [1441](https://github.com/redis/redis-rb/pull/1441) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Track selected database and default typed keyspace subscriptions to it | selected-db tests 48 runs, 215 assertions under RESP3/RESP2; pipelining 34 runs, 79 assertions; transactions 33 runs, 56 assertions; cluster reply-block tests 4 runs, 5 assertions; RuboCop clean | **closed unmerged** 21 Dec 2026; maintainer said SELECT tracking was deliberately removed in 5.0 for core-path risk, narrowed #1431 to typed helper defaults; replaced by #1442 |
-| [1442](https://github.com/redis/redis-rb/pull/1442) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Default typed keyspace subscriptions to the client's configured database | manager tests 49 runs, 227 assertions; keyspace notification tests 10 runs, 40 assertions; full `test:redis` 1160 runs, 7778 assertions; RuboCop clean | open, mergeable, clean; 2 commits (head `3f000fa`); Codex review completed with no findings; waiting human review; no fork check-runs |
+| [1442](https://github.com/redis/redis-rb/pull/1442) | [#1431](https://github.com/redis/redis-rb/issues/1431) | `redis/redis-rb` | Default typed keyspace subscriptions to the client's configured database | manager tests 49 runs, 227 assertions; keyspace notification tests 10 runs, 40 assertions; full `test:redis` 1160 runs, 7778 assertions; RuboCop clean | open, mergeable, clean; 3 commits (head `e8650c8`); Codex review completed with no findings; maintainer feedback addressed; waiting re-review; no fork check-runs |
 | [799](https://github.com/ruby/rake/pull/799) | [#364](https://github.com/ruby/rake/issues/364) | `ruby/rake` | Show output redirection in verbose `sh` command echo, including `err:`, `2>&1`, and integer append modes | 43 tests, 66 assertions; syntax check | open, mergeable; unstable; no fork check-runs |
 | [800](https://github.com/ruby/rake/pull/800) | [#501](https://github.com/ruby/rake/issues/501) | `ruby/rake` | Quote arguments and environment values with spaces in `sh` command output | 34 tests, 55 assertions; syntax check | **closed unmerged**; duplicate of open PR #794 |
 | [2217](https://github.com/sinatra/sinatra/pull/2217) | [#2011](https://github.com/sinatra/sinatra/issues/2011) | `sinatra/sinatra` | Support `Forwarded` header in `Rack::Protection::IPSpoofing` | IPSpoofing spec 13 examples, 0 failures; syntax check | open, mergeable; AI disclosure |
+| [2221](https://github.com/sinatra/sinatra/pull/2221) | [#2196](https://github.com/sinatra/sinatra/issues/2196) (related) | `sinatra/sinatra` | Cover `allow_if` behavior for `HttpOrigin` requests without `Origin` | rack-protection `http_origin_spec.rb` 23 examples, 0 failures; syntax check | open, mergeable; unstable; no fork check-runs; AI disclosure |
 | [735](https://github.com/meilisearch/meilisearch-ruby/pull/735) | [#694](https://github.com/meilisearch/meilisearch-ruby/issues/694) | `meilisearch/meilisearch-ruby` | Document search limit behavior with client-side filtering | docs only; `ruby -c`; RuboCop clean; `git diff --check` | open, mergeable, blocked; docs only; CodeRabbit wording feedback addressed; 1 check in progress; AI disclosure |
-| [1443](https://github.com/redis/redis-rb/pull/1443) | [#955](https://github.com/redis/redis-rb/issues/955) | `redis/redis-rb` | Support `unwatch` in cluster mode | mock-cluster check 2 runs, 4 assertions; RuboCop clean; syntax check | open, mergeable, clean; Codex review clean; no fork check-runs |
-| [1444](https://github.com/redis/redis-rb/pull/1444) | [#909](https://github.com/redis/redis-rb/issues/909) | `redis/redis-rb` | Remember AUTH credentials and selected database across reconnects and forks; track pipeline and raw transaction state from raw replies | auth reconnect tests 29 runs, 111 assertions (4 Windows fork skips) under RESP3/RESP2; pipelining 33 runs, 78 assertions; transactions 30 runs, 50 assertions; RuboCop clean; `git diff --check` | open, mergeable, clean; 9 Codex findings fixed in `fcad939`, `f74cdee`, and `84c7929` and replied to; waiting re-review; no fork check-runs; AI disclosure |
+| [1443](https://github.com/redis/redis-rb/pull/1443) | [#955](https://github.com/redis/redis-rb/issues/955) | `redis/redis-rb` | Support `unwatch` in cluster mode | mock-cluster check 2 runs, 4 assertions; RuboCop clean; syntax check | open, mergeable, clean; approved by maintainer; Codex review clean; no fork check-runs |
+| [1444](https://github.com/redis/redis-rb/pull/1444) | [#909](https://github.com/redis/redis-rb/issues/909) | `redis/redis-rb` | Remember AUTH credentials and selected database across reconnects and forks; track pipeline and raw transaction state from raw replies | auth reconnect tests 29 runs, 111 assertions (4 Windows fork skips) under RESP3/RESP2; pipelining 33 runs, 78 assertions; transactions 30 runs, 50 assertions; RuboCop clean; `git diff --check` | **closed unmerged** 22 Dec 2026; maintainer said redis-rb does not track connection state changed by manual stateful commands (AUTH, SELECT), deliberate since 5.0; issue #909 closed |
 
 ## Rails batch
 
 | PR | Issue | Repository | Change | Local checks | GitHub status |
 | --- | --- | --- | --- | --- | --- |
-| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths; include engine initializer paths | paths 2 runs, 2 assertions; packager 23 runs, 49 assertions; npm 17 runs, 44 assertions; CI | open, mergeable; 44/45 checks pass; only failure is a live-service DNS error for `ga.jspm.io`; branch rebased on current `main` |
+| [339](https://github.com/rails/importmap-rails/pull/339) | [#292](https://github.com/rails/importmap-rails/issues/292) | `rails/importmap-rails` | Read and write all configured importmap paths; include engine initializer paths | paths 2 runs, 2 assertions; packager 23 runs, 49 assertions; npm 17 runs, 44 assertions; CI | open, mergeable, clean; 45/45 checks pass; earlier DNS failure resolved on rerun; branch rebased on current `main` |
 | [565](https://github.com/rails/sprockets-rails/pull/565) | [#519](https://github.com/rails/sprockets-rails/issues/519) | `rails/sprockets-rails` | Warn when no asset resolver is configured | warning test; base control run; CI dependency and isolation fixes | open, 12 checks passing |
 | [627](https://github.com/rails/jbuilder/pull/627) | [#428](https://github.com/rails/jbuilder/issues/428) | `rails/jbuilder` | Document callable `key_format!` examples | standalone example produced `{"userId":1,"created_at":"2026-12-21"}` | open, mergeable, clean; 25/25 checks pass; review comments addressed |
-| [567](https://github.com/rails/sprockets-rails/pull/567) | [#496](https://github.com/rails/sprockets-rails/issues/496) | `rails/sprockets-rails` | Ignore inline source maps and `.map` paths in `SourcemappingUrlProcessor` | syntax checks; standalone regression harness (normal rewrite, inline data URI, webpack `sourceURL`); CI test-suite jobs | open, mergeable; 5 checks pass, 8 pre-existing base failures (same as #566) |
-| [568](https://github.com/rails/sprockets-rails/pull/568) | [#398](https://github.com/rails/sprockets-rails/issues/398) | `rails/sprockets-rails` | Clarify `config.assets.resolve_with` defaults | docs only; verified against railtie code; `git diff --check` | **merged** 18 Dec 2026; 5 checks passing, 8 pre-existing base failures (same as #566) |
+| [567](https://github.com/rails/sprockets-rails/pull/567) | [#496](https://github.com/rails/sprockets-rails/issues/496) | `rails/sprockets-rails` | Ignore inline source maps and `.map` paths in `SourcemappingUrlProcessor` | `test_sourcemapping_url_processor.rb` 5 runs/5 assertions; `test_helper.rb` 103 runs/628 assertions; syntax checks | open, mergeable, clean; 12/12 checks pass; AI disclosure |
+| [568](https://github.com/rails/sprockets-rails/pull/568) | [#398](https://github.com/rails/sprockets-rails/issues/398) | `rails/sprockets-rails` | Clarify `config.assets.resolve_with` defaults | docs only; verified against railtie code; `git diff --check` | **merged** 18 Dec 2026; later shared CI fixes made #565/#567/#570 pass 12/12 |
 | [340](https://github.com/rails/importmap-rails/pull/340) | [#286](https://github.com/rails/importmap-rails/issues/286) | `rails/importmap-rails` | Document importmap pin paths and package specifiers | docs only; `git diff --check` | **merged** 18 Dec 2026; 45 checks passing |
 | [294](https://github.com/rails/propshaft/pull/294) | [#257](https://github.com/rails/propshaft/issues/257) | `rails/propshaft` | Resolve absolute and protocol-relative `sourceMappingURL` URLs, including nested paths and query/fragment suffixes | source-map tests 16 runs, 42 assertions (1 pre-existing Windows CRLF failure); `load_path_test` 12 runs, 18 assertions; syntax check | open, mergeable, clean; 16/16 checks pass |
 | [342](https://github.com/rails/importmap-rails/pull/342) | [#319](https://github.com/rails/importmap-rails/issues/319) | `rails/importmap-rails` | Sanitize leading `#` in vendored package filenames | packager 20 runs, 36 assertions; importmap 40 runs, 147 assertions (1 pre-existing Windows integrity failure) | open, mergeable; 45 checks reported; AI disclosure |
 | [343](https://github.com/rails/importmap-rails/pull/343) | [#293](https://github.com/rails/importmap-rails/issues/293) | `rails/importmap-rails` | Detect outdated versions for specific file pins and CDN URL pins | npm 18 runs, 50 assertions; `git diff --check` | open, mergeable; 45 checks reported; AI disclosure |
 | [344](https://github.com/rails/importmap-rails/pull/344) | [#276](https://github.com/rails/importmap-rails/issues/276) | `rails/importmap-rails` | Reject dot-relative pin paths and name missing pins in warnings | importmap 41 runs, 157 assertions (1 pre-existing Windows integrity failure); `git diff --check` | open, mergeable; 45 checks reported; AI disclosure |
 | [569](https://github.com/rails/sprockets-rails/pull/569) | [#548](https://github.com/rails/sprockets-rails/issues/548) | `rails/sprockets-rails` | Raise a narrow AssetNotFound for non-precompiled resolver lookups | helper tests 117 runs, 652 assertions; `git diff --check` | open, mergeable, clean; 12/12 checks pass; AI disclosure |
-| [570](https://github.com/rails/sprockets-rails/pull/570) | [#512](https://github.com/rails/sprockets-rails/issues/512) | `rails/sprockets-rails` | Register asset URL postprocessor after config initializers | railtie tests 29 runs, 111 assertions (2 unrelated Windows `/dev/null` errors); `git diff --check` | open, mergeable; 4 checks pass, 9 fail in bundle resolution because `railties` requires Ruby >= 3.3.5; AI disclosure |
+| [570](https://github.com/rails/sprockets-rails/pull/570) | [#512](https://github.com/rails/sprockets-rails/issues/512) | `rails/sprockets-rails` | Register asset URL postprocessor after config initializers | syntax checks; `git diff --check`; focused railtie test blocked locally on Windows session-store dependency | open, mergeable, clean; 12/12 checks pass; AI disclosure |
 | [628](https://github.com/rails/jbuilder/pull/628) | [#454](https://github.com/rails/jbuilder/issues/454) | `rails/jbuilder` | Strip UTF-8 BOM from jbuilder templates | template tests 41 runs, 96 assertions; `git diff --check` | open, mergeable; 25 checks reported; AI disclosure |
 | [629](https://github.com/rails/jbuilder/pull/629) | [#493](https://github.com/rails/jbuilder/issues/493) | `rails/jbuilder` | Add regression tests for serializing classes | jbuilder 81 runs, 130 assertions; template 41 runs, 96 assertions; `git diff --check` | open, mergeable; 25 checks reported; AI disclosure |
 | [60814](https://github.com/rails/rails/pull/60814) | [#60624](https://github.com/rails/rails/issues/60624) | `rails/rails` | Report failsafe errors raised by the exceptions app | show_exceptions tests 11 runs, 62 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
@@ -70,7 +72,7 @@ identity and recovery notes.
 | [60827](https://github.com/rails/rails/pull/60827) | [#46684](https://github.com/rails/rails/issues/46684) | `rails/rails` | Fix YAML serialized Hash attributes raising Psych::DisallowedClass when assigned a HashWithIndifferentAccess | yaml_column 28 runs/32 assertions; serialized_attribute 123 runs/223 assertions; nested_attributes 171 runs/366 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
 | [60828](https://github.com/rails/rails/pull/60828) | [#17887](https://github.com/rails/rails/issues/17887) | `rails/rails` | Evaluate through association source scopes with the through record | has_one_through tests 64 runs, 185 assertions; related suites pass (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
 | [60830](https://github.com/rails/rails/pull/60830) | [#42716](https://github.com/rails/rails/issues/42716) | `rails/rails` | Fix preloading scoped has_one through associations across databases | associations 142 runs/482 assertions; has_one_through 62 runs/183 assertions; has_many_through 189 runs/515 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
-| [60834](https://github.com/rails/rails/pull/60834) | [#41010](https://github.com/rails/rails/issues/41010) | `rails/rails` | Avoid join alias collision with joined table names | HABTM 98 runs/291 assertions; has_many_through 189 runs/515 assertions; relations 365 runs/1110 assertions; eager 233 runs/853 assertions (PR body) | open, mergeable, clean; 2/2 checks pass; AI disclosure added 22 Dec |
+| [60834](https://github.com/rails/rails/pull/60834) | [#41010](https://github.com/rails/rails/issues/41010) | `rails/rails` | Avoid join alias collision with joined table names | standalone SQLite harnesses: dot-notation joins, nested joins, hash conditions, eager `.references` regression; syntax checks | open, mergeable, clean; rebased on current `main` with dot-notation handling; Buildkite 140013 passed (74/74 steps); GitHub statuses success; AI disclosure |
 
 ## Notes on checks
 
@@ -142,24 +144,23 @@ identity and recovery notes.
   `test/dummy/lib/dummy_importmap_engine.rb` adds a test path and `test/commands_test.rb` verifies
   `packages` reads it. The branch was rebased onto current `main`, conflicts were resolved, all
   seven commit authors were normalized to `bindles <bindles@users.noreply.github.com>`, and the
-  README now documents multi-path CLI behavior. 44 of 45 CI checks pass; the only failure is the
-  live-service test `PackagerIntegrationTest#test_successful_downloads_from_live_service`, with a
-  DNS error for `ga.jspm.io` (the job needs a maintainer rerun).
-- Sprockets: a no-change control PR showed 8 of the 9 failing jobs also fail on `master`.
-  The PR pins JSON below 3 for Sprockets 3, loads `logger` before ActiveSupport, fixes the
-  `BroadcastLogger` test, and uses a per-test memory cache with separate asset prefixes. All 12
-  checks pass. The control PR #566 is closed.
+  README now documents multi-path CLI behavior. All 45 CI checks pass after a rerun; the earlier
+  failure was a transient DNS error for `ga.jspm.io` in
+  `PackagerIntegrationTest#test_successful_downloads_from_live_service`.
+- Sprockets: shared CI fixes pin JSON below 3 for Sprockets 3, load `logger` before ActiveSupport,
+  avoid `BroadcastLogger` stubs, isolate railtie test state and memory caches, and drop the Ruby 3.2
+  Rails main job that cannot resolve dependencies. PRs #565, #567, #569, and #570 now pass all 12
+  checks. The no-change control PR #566 is closed.
 - Jbuilder: the README example was updated to combine callable shorthand with a `:created_at`
   ternary, and the direct example produced the expected camelized key and date. Both review
   comments were replied to; all 25 checks pass.
 - Sprockets #496: a standalone harness using the changed processor checked the normal rewrite, an
   inline data URI source map, and a webpack `sourceURL` containing `.map.js`; `ruby -c` passed on
-  both changed Ruby files. The 5 passing CI jobs ran the test suite; the 8 failing jobs fail during
-  `bundle lock` on base `master` too (same as control PR #566) because current `railties` requires
-  Ruby >= 3.3.5.
+  both changed Ruby files. After the shared CI fixes, all 12 matrix jobs pass, including the older
+  Ruby and Sprockets 3 combinations.
 - Sprockets #568 and importmap #340: documentation-only changes checked with `git diff --check`;
-  no tests were run. Both were merged on 18 Dec 2026. PR #340 passed all 45 CI checks; PR
-  #568's 8 failing jobs are the same base failures as #567.
+  no tests were run. Both were merged on 18 Dec 2026. PR #340 passed all 45 CI checks, and
+  sprockets #567/#570 now pass all 12 after the shared CI fixes.
 - Sinatra #2208: `bundle exec rspec spec/lib/rack/protection/xss_header_spec.rb` in `rack-protection`
   passed with 15 examples and 0 failures; `ruby -c` passed on the changed file. The default header
   is now `0`, while `xss_mode: :block` keeps `1; mode=block`.
@@ -192,7 +193,8 @@ identity and recovery notes.
   #2217 (sinatra #2011), #735 (meilisearch-ruby docs), and #1443 (redis-rb cluster unwatch) are open
   and each PR body has an AI disclosure. Sinatra #2196 already has open PR #2195, so #2011 is the
   replacement issue. Importmap and jbuilder CI are fully green (45/45 and 25/25 checks). Sprockets
-  CI fails only on older Ruby matrix jobs because base `railties` requires Ruby >= 3.3.5. Redis
+  #567 and #570 also pass all 12 checks after the shared CI fixes; #570's focused test could not
+  run locally on Windows because of the session-store dependency. Redis
   #1443 passed Codex review with no findings; no live Redis Cluster was available, so it was
   checked with a mock cluster. Meilisearch #735 is docs only; CodeRabbit wording feedback was
   addressed.
@@ -205,22 +207,36 @@ identity and recovery notes.
   autosave 1 run/3 assertions) and the inheritance file had 86 runs/202 assertions with one unrelated
   Ractor subprocess error from the manual load-path run. For #60820, `Style/KeywordArgumentsMerging`
   passes on the changed line. AI disclosures were added to all 12 newer Rails PR bodies on 22 Dec.
+- Follow-up after CI and feedback: Sprockets #567/#570 and importmap #339 are fully green (12/12 and
+  45/45). Importmap #339's earlier failure was a transient DNS error resolved by rerunning CI.
+  Redis #1436, #1437, #1438, and #1443 are approved by the maintainer; #1439, #1440, and #1442
+  addressed feedback in `13b5846`, `d8f3ef6`, and `e8650c8` and await re-review. Redis #1444 was
+  closed unmerged on 22 Dec: the maintainer said redis-rb does not track connection state changed
+  by manual stateful commands (AUTH, SELECT), deliberate since 5.0; issue #909 was closed.
+  Rails #60834 was rebased onto current `main` with a marker that distinguishes dot-notation table
+  references from association hash references, preserving hash behavior while keeping real join
+  tables addressable. Local SQLite harnesses cover direct/nested dot joins, hash conditions, and
+  the eager `.references("author")` query that an earlier prototype broke. The first Buildkite run
+  failed that eager query; the marker fix is pushed as `f49a31b` and passed Buildkite build 140013
+  (74/74 steps, 6m42s) with both GitHub statuses green. Sinatra extra coverage was submitted as
+  PR #2221 (`043da526`); its HttpOrigin spec passes 23 examples/0 failures.
 
 ## Recoverable or preserved work
 
 - **Redis #1424**: all five commits remain on `Bindles/redis-rb` branch `audit-2026-12` at
   `3e98fe8`; its work has been split into open PRs #1436–#1440 and replacement #1442.
-- **Sinatra extra branch**: `Bindles/sinatra` branch `bindles/sinatra-http-origin-spec` at
-  `51e94e7e` adds one RSpec case for `allow_if` on requests without an Origin. It has no PR, and
-  its commit uses `bindles2@gmail.com`, so it would need an author fix before submission.
+- **Sinatra extra test**: submitted as PR #2221 from `Bindles/sinatra` branch
+  `fix/http-origin-missing-origin-spec` at `043da526`; the commit author email was normalized to
+  `bindles <bindles@users.noreply.github.com>`. The preserved branch `bindles/sinatra-http-origin-spec`
+  remains reachable on the fork at the old commit `51e94e7e`.
 - The once_cell #301 recovery and Rust local-clone check are in
   [README.md](README.md#recovered-or-preserved-work-18-dec-audit).
 
 ## AI disclosure
 
-All twenty-six Ruby PR descriptions and all twenty-six Rails PR descriptions state AI assistance.
+All twenty-seven Ruby PR descriptions and all twenty-six Rails PR descriptions state AI assistance.
 Missing disclosures on Jekyll #10080 and Redis #1425 were added on 18 December; #1424 was also
 updated. Missing disclosures on the newer Rails PRs #60814, #60816, #60817, #60819, #60820, #60823,
 #60824, #60825, #60827, #60828, #60830, and #60834 were added on 22 December. New PRs #2215, #799,
-#10096, #2216, #10097, #800, #294, #1436–#1444, #342–#344, #569–#570, #628–#629, #2217, and #735
-include disclosures.
+#10096, #2216, #10097, #800, #294, #1436–#1444, #342–#344, #569–#570, #628–#629, #2217, #2221, and
+#735 include disclosures.
